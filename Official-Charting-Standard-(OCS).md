@@ -69,6 +69,7 @@ This guideline generally applies to all difficulties. However, there are several
 ### Extra
 * The Extra difficulty, as the name implies, is extra space for chart authors to do anything they like. There is only one rule for Extra charts:
   * *Anything goes*. 
+* There are no restrictions on the patterns or note types that can be used in an Extra chart.
 * Possible uses for the Extra difficulty include:
   * Charts that have a difficulty in between two other difficulties (for example, between Medium and Hard)
   * Charts that are even more difficult than the Expert chart
