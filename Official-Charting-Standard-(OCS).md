@@ -13,26 +13,38 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
 ### Transfers
 A *Transfer* is defined as any part of a chart where one Hold note begins at the same time as another one ends, like this:
 
-[Image]
+![BandBoomBox_Transfers](https://github.com/thomeval/BandBoomBox/assets/11618454/ed6d5d37-7e7c-4c6e-9ebd-36e41bdc890e)
 
 Hitting a Transfer accurately is tricky, especially for less experienced players. For that reason, they should be used sparingly on lower difficulties (see the difficulty sections below for details).
 
 Note that a Tap note at the end of a Hold note is *not* considered a Transfer. It can still be tricky for less experienced players to hit patterns like these, but they are generally slightly easier than Transfers.
 
-[Image]
+![BandBoomBox_NoTransfer](https://github.com/thomeval/BandBoomBox/assets/11618454/6bab587f-3fec-4ad1-a8de-7d691a494083)
 
 ### One Hand Tapping
-*One Hand Tapping* refers to a note sequence that involves hitting multiple consecutive notes on the same lane. These are much more difficult for players to hit than notes on alternating lanes, especially on a controller so such sequences are not recommended:
+*One Hand Tapping* refers to a note sequence that involves hitting multiple consecutive notes on the same lane. These are much more difficult for players to hit than notes on alternating lanes, especially on a controller, so such sequences are not recommended:
 
-[Image]
+![BandBoomBox_OneHandTapping](https://github.com/thomeval/BandBoomBox/assets/11618454/ccbbf75c-1661-4823-b811-b31a697e6f5f)
+
+To avoid One Hand Tapping, the above note sequence should alternate between using using both lanes instead, like this:
+
+![BandBoomBox_TwoHandTapping](https://github.com/thomeval/BandBoomBox/assets/11618454/ef6499c9-cf83-4404-803a-fd619f9a2db3)
+
 This guideline generally applies to all difficulties. However, there are several exceptions, including:
-* When the exact same note is repeated multiple times
-[Image]
-* When one of the lanes is busy holding down a Hold note (especially on Medium and Hard difficulties).
-[Image]
-* When there is a large gap between two different notes on the same lane
-[Image]
+* When the exact same note is repeated multiple times:
 
+![BandBoomBox_OneHandTapping_Repeats](https://github.com/thomeval/BandBoomBox/assets/11618454/4ec05e3b-4c36-43b7-9332-408c9f5a4022)
+
+* When one of the lanes is busy holding down a Hold note (especially on Medium and Hard difficulties). However, there should be fewer notes than usual in this pattern to compensate for the One Hand Tapping:
+
+![BandBoomBox_OneHandTapping_Holds](https://github.com/thomeval/BandBoomBox/assets/11618454/a47eeae5-b36a-4d74-8545-6c57caafd63a)
+  * On Expert difficulty, the above pattern should instead avoid One Hand Tapping by having a Hold note on one lane, then alternating between the other two available lanes.
+
+* When there is a large gap between two different notes on the same lane
+
+* On Expert difficulty, alternating between LB and RB notes is acceptable, since these notes are not played with the same hand:
+
+![BandBoomBox_OneHandTapping_Expert](https://github.com/thomeval/BandBoomBox/assets/11618454/29d3f6f4-f3dd-4a0c-a9f4-08cd5f6659f3)
 
 ## Guidelines per Difficulty
 
@@ -63,7 +75,11 @@ This guideline generally applies to all difficulties. However, there are several
 
 * Although all three lanes are in use, three notes at the same time are not allowed. [Image]
 * This rule also applies to Transfers. Avoid having two Holds and a Release note at the same time (or similar).
-* All three lanes can be used at the same time, as long as the notes are staggered. For example, these patterns are OK: [Image x2]
+* All three lanes can be used at the same time, as long as the notes are staggered. For example, these patterns are OK:
+
+![BandBoomBox_ThreeLaneA](https://github.com/thomeval/BandBoomBox/assets/11618454/f04f51ba-7343-4e2b-aa40-9e2231f8dd54)
+![BandBoomBox_ThreeLaneB](https://github.com/thomeval/BandBoomBox/assets/11618454/84db3755-76fd-4be0-a9ce-984e5890855e)
+
 * Three Release notes at the same time are also OK, provided that the Hold notes don't *start* at the same time.
 
 ### Extra
