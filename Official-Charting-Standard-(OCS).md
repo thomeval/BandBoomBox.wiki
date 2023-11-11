@@ -22,12 +22,13 @@ Note that a Tap note at the end of a Hold note is *not* considered a Transfer. I
 [Image]
 
 ### One Hand Tapping
-*One Hand Tapping* refers to a note sequence that involves hitting multiple different notes on the same lane. These are much more difficult for players to hit than notes on alternating lanes, so such sequences should be avoided:
+*One Hand Tapping* refers to a note sequence that involves hitting multiple consecutive notes on the same lane. These are much more difficult for players to hit than notes on alternating lanes, especially on a controller so such sequences are not recommended:
 
+[Image]
 This guideline generally applies to all difficulties. However, there are several exceptions, including:
 * When the exact same note is repeated multiple times
 [Image]
-* When one of the lanes is busy holding down a Hold note (especially on Medium and Hard difficulties)
+* When one of the lanes is busy holding down a Hold note (especially on Medium and Hard difficulties).
 [Image]
 * When there is a large gap between two different notes on the same lane
 [Image]
@@ -41,19 +42,29 @@ This guideline generally applies to all difficulties. However, there are several
 
 ![NoteExamples_Beginner](https://github.com/thomeval/BandBoomBox/assets/11618454/4e549698-6c96-49a5-a96e-0225b8b37da6)
 
-
+* Avoid Transfers, even if they would accurately follow the song's melody. Instead, consider shortening the affected Hold notes, or converting them to Tap notes.
+ 
 ### Medium
 
 * Medium difficulty uses four note types: Left, Down, A and B. Do not use any other note types on this difficulty. 
 ![NoteExamples_Medium](https://github.com/thomeval/BandBoomBox/assets/11618454/6765e0d7-93ba-46d4-adff-1faacdd5be72)
 
+* Transfers are allowed, but they should be used sparingly, with plenty of gap on either side to allow players to focus on hitting them.
+
 ### Hard
 * Hard difficulty uses eight note types: Left, Down, Up, Right, A, B, X and Y. Do not place any notes on the top lane on this difficulty.
 ![NoteExamples_Hard](https://github.com/thomeval/BandBoomBox/assets/11618454/1df639b1-e244-4905-aa31-f8718f52700d)
 
+* Transfers are allowed, as are more complicated patterns directly before or after them. 
+
 ### Expert
 * Expert difficulty uses ten note types: Left, Down, Up, Right, A, B, X, Y, LB and RB. Expert charts should use all three lanes.
 ![NoteExamples_Expert](https://github.com/thomeval/BandBoomBox/assets/11618454/b9a222b3-cacf-45b5-b2c6-9c0e4f4fb7ed)
+
+* Although all three lanes are in use, three notes at the same time are not allowed. [Image]
+* This rule also applies to Transfers. Avoid having two Holds and a Release note at the same time (or similar).
+* All three lanes can be used at the same time, as long as the notes are staggered. For example, these patterns are OK: [Image x2]
+* Three Release notes at the same time are also OK, provided that the Hold notes don't *start* at the same time.
 
 ### Extra
 * The Extra difficulty, as the name implies, is extra space for chart authors to do anything they like. There is only one rule for Extra charts:
