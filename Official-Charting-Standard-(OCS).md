@@ -10,6 +10,10 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
 
 ### Note Types
 
+ * Charts in Band BoomBox use the following note types:
+
+[Image]
+
 ### Transfers
 A *Transfer* is defined as any part of a chart where one Hold note begins at the same time as another one ends, like this:
 
@@ -68,7 +72,7 @@ This guideline generally applies to all difficulties. However, there are several
 ![BandBoomBox_MediumComplex](https://github.com/thomeval/BandBoomBox/assets/11618454/aa7c9cda-3182-4fcb-8293-538c14310b50) Original (avoid)
 ![BandBoomBox_MediumSimplified](https://github.com/thomeval/BandBoomBox/assets/11618454/991d9753-54ac-4e35-83c7-d2a7bf15cc56) Simplified (recommended)
 
-* Note density: Medium charts should typically have one note per beat on songs with an average BPM, with the occasional break. A good rule of thumb is to have one break after a sequence of seven notes.
+* Note density: Medium charts should typically have one note per beat on songs with an average BPM, with the occasional break. A good rule of thumb is to have one break after a chain of seven notes.
 
 ### Hard
 * Hard difficulty uses eight note types: Left, Down, Up, Right, A, B, X and Y. Do not place any notes on the top lane on this difficulty.
