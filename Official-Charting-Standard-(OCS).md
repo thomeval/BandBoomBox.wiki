@@ -56,18 +56,26 @@ This guideline generally applies to all difficulties. However, there are several
 
 * Avoid Transfers, even if they would accurately follow the song's melody. Instead, consider shortening the affected Hold notes, or converting them to Tap notes.
  
+* Note density: Beginner charts should typically have one note per two beats on songs with an average BPM, with the occasional small chain of notes on every beat. Avoid placing notes that are not on beat, unless absolutely necessary.
+
 ### Medium
 
 * Medium difficulty uses four note types: Left, Down, A and B. Do not use any other note types on this difficulty. 
 ![NoteExamples_Medium](https://github.com/thomeval/BandBoomBox/assets/11618454/6765e0d7-93ba-46d4-adff-1faacdd5be72)
 
 * Transfers are allowed, but they should be used sparingly, with plenty of gap on either side to allow players to focus on hitting them.
+* Even though four note types are available, avoid using all four note types in a row. For example, the sequence below should be simplified like this:
+![BandBoomBox_MediumComplex](https://github.com/thomeval/BandBoomBox/assets/11618454/aa7c9cda-3182-4fcb-8293-538c14310b50) Original (avoid)
+![BandBoomBox_MediumSimplified](https://github.com/thomeval/BandBoomBox/assets/11618454/991d9753-54ac-4e35-83c7-d2a7bf15cc56) Simplified (recommended)
+
+* Note density: Medium charts should typically have one note per beat on songs with an average BPM, with the occasional break. A good rule of thumb is to have one break after a sequence of seven notes.
 
 ### Hard
 * Hard difficulty uses eight note types: Left, Down, Up, Right, A, B, X and Y. Do not place any notes on the top lane on this difficulty.
 ![NoteExamples_Hard](https://github.com/thomeval/BandBoomBox/assets/11618454/1df639b1-e244-4905-aa31-f8718f52700d)
 
 * Transfers are allowed, as are more complicated patterns directly before or after them. 
+* Note density: Hard charts should typically have small chains of 1/2 beat notes on songs with an average BPM. Chains with 7 or more 1/2 beat notes should be split into two. 1/3 beat notes are allowed as well if they follow the song's rhythm, but these should be used sparingly.
 
 ### Expert
 * Expert difficulty uses ten note types: Left, Down, Up, Right, A, B, X, Y, LB and RB. Expert charts should use all three lanes.
