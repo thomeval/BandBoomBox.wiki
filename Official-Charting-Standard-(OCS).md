@@ -59,6 +59,7 @@ This guideline generally applies to all difficulties. However, there are several
 ![NoteExamples_Beginner](https://github.com/thomeval/BandBoomBox/assets/11618454/4e549698-6c96-49a5-a96e-0225b8b37da6)
 
 * Avoid Transfers, even if they would accurately follow the song's melody. Instead, consider shortening the affected Hold notes, or converting them to Tap notes.
+* Avoid having to hit two notes at the same time
  
 * Note density: Beginner charts should typically have one note per two beats on songs with an average BPM, with the occasional small chain of notes on every beat. Avoid placing notes that are not on beat, unless absolutely necessary.
 
@@ -72,6 +73,8 @@ This guideline generally applies to all difficulties. However, there are several
 ![BandBoomBox_MediumComplex](https://github.com/thomeval/BandBoomBox/assets/11618454/aa7c9cda-3182-4fcb-8293-538c14310b50) Original (avoid)
 ![BandBoomBox_MediumSimplified](https://github.com/thomeval/BandBoomBox/assets/11618454/991d9753-54ac-4e35-83c7-d2a7bf15cc56) Simplified (recommended)
 
+* Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these should consist of simple, easy to hit sequences.
+
 * Note density: Medium charts should typically have one note per beat on songs with an average BPM, with the occasional break. A good rule of thumb is to have one break after a chain of seven notes.
 
 ### Hard
@@ -79,7 +82,8 @@ This guideline generally applies to all difficulties. However, there are several
 ![NoteExamples_Hard](https://github.com/thomeval/BandBoomBox/assets/11618454/1df639b1-e244-4905-aa31-f8718f52700d)
 
 * Transfers are allowed, as are more complicated patterns directly before or after them. 
-* Note density: Hard charts should typically have small chains of 1/2 beat notes on songs with an average BPM. Chains with 7 or more 1/2 beat notes should be split into two. 1/3 beat notes are allowed as well if they follow the song's rhythm, but these should be used sparingly.
+* Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these can use more complicated sequences than Medium charts.
+* Note density: Hard charts should typically have small chains of 1/2 beat notes on songs with an average BPM. A good rule of thumb is to split chains with 7 or more 1/2 beat notes into two. 1/3 beat notes are allowed as well if they follow the song's rhythm, but these should be used sparingly.
 
 ### Expert
 * Expert difficulty uses ten note types: Left, Down, Up, Right, A, B, X, Y, LB and RB. Expert charts should use all three lanes.
