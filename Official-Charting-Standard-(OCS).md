@@ -88,7 +88,7 @@ This guideline generally applies to all difficulties. However, there are several
 ![BandBoomBox_OneHandTapping_Holds](https://github.com/thomeval/BandBoomBox/assets/11618454/a47eeae5-b36a-4d74-8545-6c57caafd63a)
   * On Expert difficulty, the above pattern should instead avoid One Hand Tapping by having a Hold note on one lane, then alternating between the other two available lanes.
 
-* When there is a large gap between two different notes on the same lane
+* When there is a large gap between two different notes on the same lane.
 
 * On Expert difficulty, alternating between LB and RB notes is acceptable, since these notes are not played with the same hand:
 
@@ -103,7 +103,7 @@ This guideline generally applies to all difficulties. However, there are several
 ![NoteExamples_Beginner](https://github.com/thomeval/BandBoomBox/assets/11618454/4e549698-6c96-49a5-a96e-0225b8b37da6)
 
 * Avoid Transfers, even if they would accurately follow the song's melody. Instead, consider shortening the affected Hold notes, or converting them to Tap notes.
-* Avoid having to hit two notes at the same time
+* Avoid having to hit two notes at the same time.
  
 * Note density: Beginner charts should typically have one note per two beats on songs with an average BPM, with the occasional small chain of notes on every beat. Avoid placing notes that are not on beat, unless absolutely necessary.
 
