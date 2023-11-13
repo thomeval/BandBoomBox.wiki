@@ -1,5 +1,3 @@
-*Note: This page is a work in progress.*
-
 ## Introduction
 
 The Band BoomBox Official Charting Standard is a set of guidelines that provides recommendations and best practices on how song charts (note sequences) should be authored. All "official" songs - namely those included with the game itself - use this standard. The standard has been refined during development of Band BoomBox itself, making it very useful to anyone starting out authoring their own custom songs (referred to as "Customs" in the rest of this page), or to those wanting to author customs with a similar style to the official ones.
