@@ -10,9 +10,53 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
 
 ### Note Types
 
- * Charts in Band BoomBox use the following note types:
+ * Every note in a Band BoomBox chart is assigned a *type* and a *class*. A note's type determines which button is used to hit it. The following note types are available:
 
-[Image]
+<table>
+<tr>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-A.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-B.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-X.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Y.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-AnyB.png" height="100"/> </td>
+</tr>
+<tr>
+    <td>A</td>
+    <td>B</td>
+    <td>X</td>
+    <td>Y</td>
+    <td>AnyB</td>
+</tr>
+<tr>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Down.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Right.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Left.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Up.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-AnyD.png" height="100"/> </td>
+</tr>
+<tr>
+    <td>Down</td>
+    <td>Right</td>
+    <td>Left</td>
+    <td>Up</td>
+    <td>AnyD</td>
+</tr>
+<tr>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-LB.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-RB.png" height="100"/> </td>
+    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-AnyT.png" height="100"/> </td>
+</tr>
+<tr>
+    <td>LB</td>
+    <td>RB</td>
+    <td>AnyT</td>
+</tr>
+</table>
+
+ * In addition to a *note type*, each note is also assigned a *note class*. A note's class determines what action (if any) the player should take to hit it. The following note classes are available:
+   * Tap - This note is hit by pressing the appropriate button once
+   * Hold - This note is hit by holding down the appropriate button, until its corresponding Release note arrives. **Note: every Hold note must be followed by a Release note!**
+   * Release - This note marks the end of a Hold note. It is hit by releasing the appropriate button.
 
 ### Transfers
 A *Transfer* is defined as any part of a chart where one Hold note begins at the same time as another one ends, like this:
