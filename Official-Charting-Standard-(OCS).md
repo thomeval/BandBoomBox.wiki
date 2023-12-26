@@ -57,6 +57,14 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
    * Hold - This note is hit by holding down the appropriate button, until its corresponding Release note arrives. **Note: every Hold note must be followed by a Release note!**
    * Release - This note marks the end of a Hold note. It is hit by releasing the appropriate button.
 
+### Allowed Notes
+
+The term *Allowed Notes* refers to which note types are recommended for each difficulty in a chart. Each difficulty (Beginner, Medium, Hard, Expert, Extra) has its own set of allowed note types, which are detailed in the following sections. It is strongly recommended to use only these note types when authoring custom songs, as they have been specifically chosen to provide a smooth difficulty curve that can accommodate a wide range of player skill levels.
+
+By default, the built-in Chart Editor will prevent authors from adding note types into chart difficulties that fall outside of the allowed notes list for the current difficulty. However, this behaviour can be disabled by setting the "Allow All Note Types" option to "On" in the Editor Options menu. 
+
+Regardless of which note types are considered allowable in a given difficulty, any of them can nonetheless be used in any difficulty. Although using note types outside the allowed note list for the chart's difficulty is not recommended, doing so will not cause issues during gameplay.
+
 ### Transfers
 A *Transfer* is defined as any part of a chart where one Hold note begins at the same time as another one ends, like this:
 
