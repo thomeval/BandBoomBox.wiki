@@ -51,6 +51,7 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
 </tr>
 </table>
 
+ * Note that the *AnyT* note type is not typically used in any chart difficulty, but it is nonetheless present in the game.
  * In addition to a *note type*, each note is also assigned a *note class*. A note's class determines what action (if any) the player should take to hit it. The following note classes are available:
    * Tap - This note is hit by pressing the appropriate button once
    * Hold - This note is hit by holding down the appropriate button, until its corresponding Release note arrives. **Note: every Hold note must be followed by a Release note!**
@@ -102,7 +103,7 @@ This guideline generally applies to all difficulties. However, there are several
 
 * Avoid Transfers, even if they would accurately follow the song's melody. Instead, consider shortening the affected Hold notes, or converting them to Tap notes.
 * Avoid having to hit two notes at the same time.
- 
+* When creating Beginner charts, remember that they should be very easy. Beginner charts are intended for players with no prior experience with rhythm games. If in doubt, rather make a Beginner chart too easy instead of too difficult.
 * Note density: Beginner charts should typically have one note per two beats on songs with an average BPM, with the occasional small chain of notes on every beat. Avoid placing notes that are not on beat, unless absolutely necessary.
 
 ### Medium
@@ -125,7 +126,7 @@ This guideline generally applies to all difficulties. However, there are several
 
 * Transfers are allowed, as are more complicated patterns directly before or after them. 
 * Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these can use more complicated sequences than Medium charts.
-* Note density: Hard charts should typically have small chains of 1/2 beat notes on songs with an average BPM. A good rule of thumb is to split chains with 7 or more 1/2 beat notes into two. 1/3 beat notes are allowed as well if they follow the song's rhythm, but these should be used sparingly.
+* Note density: Hard charts should typically have small chains of 1/2 beat notes on songs with an average BPM. A good rule of thumb is to split chains with 7 or more 1/2 beat notes into two. Occasional 1/3 beat notes are allowed as well if they follow the song's rhythm, but these should be used sparingly.
 
 ### Expert
 * Expert difficulty uses ten note types: Left, Down, Up, Right, A, B, X, Y, LB and RB. Expert charts should use all three lanes.
