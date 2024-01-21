@@ -11,7 +11,13 @@
 
 
 ## v1.1.0
-- TODO
+
+- Introducing N.E.R.F. (Not Even Remotely Fair) difficulty! This insane difficulty level features twelve button gameplay (including RT and LT notes for the first time) along with even denser note charts - perfect for those that find Expert difficulty too easy. For your own safety, this difficulty is locked by default and must be unlocked, either by entering a secret code on the title screen, or by manually editing your settings file.
+  - This update also features a new N.E.R.F. difficulty chart for one of the included songs: "Medium Stakes Battle"
+- Added "Restart" and "Change Difficulty" options to the in-game pause menu.
+- Fixed note highway hit animation not triggering on the middle lane, and updated this animation to require a COOL hit or better.
+- Fixed grade sprites being visible out of bounds in the Difficulty Select screen.
+- Tweaked menu highlight sprite to be more visible.
 
 ## v1.0.3
 - Added additional sound effects for obtaining 6 or 7 stars
