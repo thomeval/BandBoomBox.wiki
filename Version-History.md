@@ -3,7 +3,7 @@
   - Games with more than 4 players are supported! The default maximum is 8, but this can be increased up to 32 if desired.
   - Up to two players can participate on each machine (6 players on 3 machines, etc).
   - Although online play is theoretically possible, this is not officially supported and has not been tested. 
-  - Note that this feature is highly experimental. Feel free to have fun, but expect plenty of bugs, unfinished features and other strange behaviour. Bug reports and contributions to fix network multiplayer bugs are welcome.
+  - Note that this feature is **highly experimental**. Feel free to have fun, but expect plenty of bugs, unfinished features and other strange behaviour. Bug reports and contributions to fix network multiplayer bugs are welcome.
 - Added confirmation message when selecting a N.E.R.F. difficulty chart for the first time.
 - Added new menu sound effects for player 2, and unique "selection confirmed" sound effects for each local player.
 - Slightly reduced the requirements for 7 stars when playing with 2 or more players.
