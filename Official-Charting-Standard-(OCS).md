@@ -63,7 +63,7 @@ The term *Allowed Notes* refers to which note types are recommended for each dif
 
 By default, the built-in Chart Editor will prevent authors from adding note types into chart difficulties that fall outside of the allowed notes list for the current difficulty. However, this behaviour can be disabled by setting the "Allow All Note Types" option to "On" in the Editor Options menu. 
 
-Regardless of which note types are considered allowable in a given difficulty, any of them can nonetheless be used in any difficulty. Although using note types outside the allowed note list for the chart's difficulty is not recommended, doing so will not cause issues during gameplay.
+Although the OCS defines which notes are valid for each difficulty in Band BoomBox, any note type can nonetheless be used in any difficulty. Although using note types outside the allowed note list for the chart's difficulty is not recommended, doing so will not cause issues during gameplay.
 
 ### Transfers
 A *Transfer* is defined as any part of a chart where one Hold note begins at the same time as another one ends, like this:
