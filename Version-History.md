@@ -1,3 +1,15 @@
+## v1.2.2
+- This updates includes numerous fixes and improvements for Network play, including:
+  - Renamed "Play Online" to "Network Play" in the main menu to better indicate its intended use.
+  - Completely revamped Network Play menu to be controller friendly as much as possible.
+  - Join IP, Join and Host Port, Max players and song selection rules are now saved to settings and remembered for subsequent network games.
+  - Added sound effects when a player joins or leaves a network game.
+  - Fixed stars not being calculated correctly in network games. Also fixed currently earned stars not being synced during a network game.
+- Fixed N.E.R.F. difficulty not displaying correctly on Evaluation screen.
+- Fixed EXP % bonuses not be formatted correctly on Evaluation screen.
+- ACE: Release notes can now be moved by placing another Release note before or after it on the same lane.
+- Fixed the game not starting up if settings.json file is corrupt.
+
 ## v1.2.0
 - Introducing LAN multiplayer! This allows multiple machines on the same local network to play together. 
   - Games with more than 4 players are supported! The default maximum is 8, but this can be increased up to 32 if desired.
