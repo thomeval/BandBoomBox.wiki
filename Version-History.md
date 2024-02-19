@@ -1,5 +1,11 @@
+## v1.2.3
+- This updates introduces a new option to Song Selection in Network play: Turns. With this option, players will take turns choosing the next song, and not be allowed to select a song unless its their turn.
+- Added a check to prevent players from selecting a song that the server doesn't have in Network play. This will be expanded later to check that *all* players in the current session have the selected song.
+- Fixed player duplication bug when P2 leaves and rejoins in a network game.
+- Fixed EXP bonus for a large number of players.
+
 ## v1.2.2
-- This updates includes numerous fixes and improvements for Network play, including:
+- This update includes numerous fixes and improvements for Network play, including:
   - Renamed "Play Online" to "Network Play" in the main menu to better indicate its intended use.
   - Completely revamped Network Play menu to be controller friendly as much as possible.
   - Join IP, Join and Host Port, Max players and song selection rules are now saved to settings and remembered for subsequent network games.
