@@ -1,5 +1,18 @@
+## v1.2.4
+- The main focus of this update is upgrading the version of the Unity engine that Band BoomBox runs on, from 2021.2 to 2022.3 LTS. There should be no noticeable changes to gameplay.
+- Fixed crash when selecting a song that doesn't have a "Main" chart group.
+- Profiles list in the Player Join screen is now sorted by when they last played, with the most recent players being shown first.
+- Added secret code to enable Extra difficulty in-game if it has been disabled somehow. To enable it, press Down, Down, Down on the title screen *before* pressing Start or Enter.
+- Player Join screen: Added a shortcut to select the [Guest] option in the profiles list: Yellow button (Y)
+- Evaluation screen now shows Chart Group as well as difficulty (if the player's Chart Group isn't "Main")
+- Fixed "Ready" state not being displayed in Evaluation frames when wide frames are used (1-2 players)
+- Fixed Turbo note highway background animation not scrolling correctly in 4 player games.
+- Player Join Screen: Renamed "Momentum" to "Momentum Speed" to be more clear.
+- Gameplay screen: Player name labels on the note highways are now much larger and harder to miss.
+
+
 ## v1.2.3
-- This updates introduces a new option to Song Selection in Network play: Turns. With this option, players will take turns choosing the next song, and not be allowed to select a song unless its their turn.
+- This update introduces a new option to Song Selection in Network play: Turns. With this option, players will take turns choosing the next song, and not be allowed to select a song unless its their turn.
 - Added a check to prevent players from selecting a song that the server doesn't have in Network play. This will be expanded later to check that *all* players in the current session have the selected song.
 - Fixed player duplication bug when P2 leaves and rejoins in a network game.
 - Fixed EXP bonus for a large number of players.
