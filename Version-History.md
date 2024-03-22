@@ -6,6 +6,7 @@
 - Note counts are now displayed for the selected chart in the Difficulty Select screen (Press X / Blue button to toggle) and in the ACE.
 - ACE: Added the ability to add AnyB, AnyD and AnyT notes (beginner notes) to any chart, provided that Allow Any Note Types is enabled. On keyboard, hold Ctrl then press a corresponding note key (1 to 0). On controller, hold LT and press a note button or direction.
 - ACE: Added the ability to add  LT or RT notes to a chart using a controller. Hold LT and press either LB or RB for LT or RT respectively.
+- ACE: Fixed being unable to hit AnyB, AnyD or AnyT notes (beginner notes) during playback.
 
 ## v1.2.4
 - The main focus of this update is upgrading the version of the Unity engine that Band BoomBox runs on, from 2021.2 to 2022.3 LTS. There should be no noticeable changes to gameplay.
