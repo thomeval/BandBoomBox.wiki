@@ -1,4 +1,4 @@
-## v1.2.5 (Unreleased)
+## v1.2.5
 - Full Combos, Semi Full Combos and Perfect Full Combos are now recorded to individual player scores, and will display as such when viewing individual high scores on the Song Select screen and Difficulty Select screen. Note that this will only apply to Full Combos earned after this update.
 - Added scale markings to Energy Meter to better indicate its capacity, since this changes depending on the number of players.
 - Evaluation screen now uses correct Sfx for players 2 to 4.
