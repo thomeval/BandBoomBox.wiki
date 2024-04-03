@@ -160,7 +160,10 @@ This guideline generally applies to all difficulties. However, there are several
 * Expert difficulty uses ten note types: Left, Down, Up, Right, A, B, X, Y, LB and RB. Expert charts should use all three lanes.
 ![NoteExamples_Expert](https://github.com/thomeval/BandBoomBox/assets/11618454/b9a222b3-cacf-45b5-b2c6-9c0e4f4fb7ed)
 
-* Although all three lanes are in use, three notes at the same time are not allowed. [Image]
+* Although all three lanes are in use, three notes at the same time are not allowed. 
+
+![BandBoomBox_ExpertTripleNotes](https://github.com/thomeval/BandBoomBox/assets/11618454/39ae87dc-c9ee-4c1d-9285-98ff4d69746d)
+
 * This rule also applies to Transfers. Avoid having two Holds and a Release note at the same time (or similar).
 * All three lanes can be used at the same time, as long as the notes are staggered. For example, these patterns are OK:
 
