@@ -76,8 +76,21 @@ Note that a Tap note at the end of a Hold note is *not* considered a Transfer. I
 
 ![BandBoomBox_NoTransfer](https://github.com/thomeval/BandBoomBox/assets/11618454/6bab587f-3fec-4ad1-a8de-7d691a494083)
 
+### One Button Tapping
+*One Button Tapping* refers to a note sequence that involves hitting the exact same input multiple times:
+[Image]
+
+One Button Tapping is particularly effective on Beginner and Medium difficulties due to the small number of note types available in those difficulties. Consider using patterns such as these to provide some variety to your Beginner and Medium charts:
+[Image]
+
+For higher difficulties, One Button Tapping works well and is recommended in cases where a song repeats the same musical note or percussion sound multiple times:
+[Image]
+
+A good guideline is to have no more than four identical notes in a row. After the fourth note, switch to a different lane, regardless of how many times the same musical note is repeated:
+[Image]
+
 ### One Hand Tapping
-*One Hand Tapping* refers to a note sequence that involves hitting multiple consecutive notes on the same lane. These are much more difficult for players to hit than notes on alternating lanes, especially on a controller, so such sequences are not recommended:
+*One Hand Tapping* refers to a note sequence that involves hitting multiple consecutive notes on the same lane. Unlike *One Button Tapping*, these patterns are much more difficult for players to hit than notes on alternating lanes, especially on a controller, so such sequences are not recommended:
 
 ![BandBoomBox_OneHandTapping](https://github.com/thomeval/BandBoomBox/assets/11618454/ccbbf75c-1661-4823-b811-b31a697e6f5f)
 
@@ -86,7 +99,7 @@ To avoid One Hand Tapping, the above note sequence should alternate between usin
 ![BandBoomBox_TwoHandTapping](https://github.com/thomeval/BandBoomBox/assets/11618454/ef6499c9-cf83-4404-803a-fd619f9a2db3)
 
 This guideline generally applies to all difficulties. However, there are several exceptions, including:
-* When the exact same note is repeated multiple times:
+* When the exact same note is repeated multiple times (One Button Tapping):
 
 ![BandBoomBox_OneHandTapping_Repeats](https://github.com/thomeval/BandBoomBox/assets/11618454/4ec05e3b-4c36-43b7-9332-408c9f5a4022)
 
