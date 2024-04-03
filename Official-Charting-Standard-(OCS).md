@@ -78,16 +78,23 @@ Note that a Tap note at the end of a Hold note is *not* considered a Transfer. I
 
 ### One Button Tapping
 *One Button Tapping* refers to a note sequence that involves hitting the exact same input multiple times:
-[Image]
+
+![BandBoomBox_OneButtonTapping](https://github.com/thomeval/BandBoomBox/assets/11618454/2714729f-5d40-45b9-93c0-06b372eb4767)
+
 
 One Button Tapping is particularly effective on Beginner and Medium difficulties due to the small number of note types available in those difficulties. Consider using patterns such as these to provide some variety to your Beginner and Medium charts:
-[Image]
+
+![BandBoomBox_OneButtonTappingMedium](https://github.com/thomeval/BandBoomBox/assets/11618454/4368c929-63a2-4333-a2cb-55d177e0b511)
+
 
 For higher difficulties, One Button Tapping works well and is recommended in cases where a song repeats the same musical note or percussion sound multiple times:
-[Image]
+
+![BandBoomBox_OneButtonTappingExpert](https://github.com/thomeval/BandBoomBox/assets/11618454/a4039573-89f6-4953-8835-ef44d4562607)
 
 A good guideline is to have no more than four identical notes in a row. After the fourth note, switch to a different lane, regardless of how many times the same musical note is repeated:
-[Image]
+
+![BandBoomBox_OneButtonTapping4xRule](https://github.com/thomeval/BandBoomBox/assets/11618454/2c3cb08e-4852-47db-80d7-49e8e746012c)
+
 
 ### One Hand Tapping
 *One Hand Tapping* refers to a note sequence that involves hitting multiple consecutive notes on the same lane. Unlike *One Button Tapping*, these patterns are much more difficult for players to hit than notes on alternating lanes, especially on a controller, so such sequences are not recommended:
