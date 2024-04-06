@@ -1,3 +1,15 @@
+## v1.3.0
+- This update adds a third free playable song to the game ("Lightseeker"), included in the main release! This new song demonstrates the Chart Group functionality available in Band BoomBox, by having two groups of four charts each, for a total of eight. In multiplayer games, each player is free to choose any chart from any group in the Difficulty Select screen.
+- Added a new variant of the menu music tune, used on the Network Play Screen.
+- Improved Create Profile page on the Player Join Screen. Moved numbers and symbols to separate line item to make selecting them (and letters) easier.
+  - B (red) button now acts as backspace if entered text is not empty, and Cancel if it is.
+  - Y (yellow) button now acts as Space. Added icons to indicate the above.
+- Fixed player status not being updated correctly in Network games when a player enters the Create Profile page.
+- Fixed all frames showing as P1 in Difficulty Select screen.
+- Added a Bar Chart to the Evaluation screen to display Momentum over the course of the song.
+- ACE: Refresh note counts when using any "Modify Selected Region" command, or when pasting from the clipboard.
+- Fixed SongCharts cloned in the Song Editor having no note counts.
+
 ## v1.2.5
 - Full Combos, Semi Full Combos and Perfect Full Combos are now recorded to individual player scores, and will display as such when viewing individual high scores on the Song Select screen and Difficulty Select screen. Note that this will only apply to Full Combos earned after this update.
 - Added scale markings to Energy Meter to better indicate its capacity, since this changes depending on the number of players.
