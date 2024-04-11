@@ -3,6 +3,7 @@
 - Fixed Full Combos not being displayed on the Evaluation Screen's player list in Network games.
 - Added a check when joining a Network game to ensure that the client and server are running the same game version.
 - Added NPS (Notes Per Second) to the note counts display on the Difficulty Select screen and in ACE.
+- New graphics for note counts display on the Difficulty Select screen and in ACE.
 
 ## v1.3.0
 - This update adds a third free playable song to the game ("Lightseeker"), included in the main release! This new song demonstrates the Chart Group functionality available in Band BoomBox, by having two groups of four charts each, for a total of eight. In multiplayer games, each player is free to choose any chart from any group in the Difficulty Select screen.
