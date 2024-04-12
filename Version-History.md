@@ -1,4 +1,4 @@
-## v1.3.1 (Unreleased)
+## v1.3.1
 - Fixed being able to change the selected song during a screen transition on the Song Select screen, which causes the wrong preview music to play on the Difficulty Select screen. This is especially noticeable in Network games, but affects local play as well.
 - Fixed Full Combos not being displayed on the Evaluation Screen's player list in Network games.
 - Added a check when joining a Network game to ensure that the client and server are running the same game version.
