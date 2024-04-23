@@ -1,3 +1,14 @@
+## v1.3.2 (Unreleased)
+- This release includes several fixes for Network games, namely:
+  - Fixed not being able to play a Network game with 3 or more players due to player list corruption.
+  - Reworked "Turns" Song Selection logic for Network games. Current turn is now incremented when leaving the Difficulty Select Screen.
+  - Reworked how the current song select turn is propagated to clients in Network games. This fixes the Song Select screen not displaying who should pick the next song when Song Selection is set to Turns.
+  - Turns Song Selection mode now provides turns in descending Net ID order, to prevent the host from getting two turns in a row.
+  - Fixed rankings including late joined players, which aren't participating in the current song, in Gameplay and Evaluation screen.
+  - Fixed IsParticipating flag not being cleared correctly when leaving a Network game. This fixes late-joined players being having a score percentage despite not participating in the current song.
+  - Fixed server settings (such as Max Players) not being propagated to clients in a Network game.
+- Fixed Extra Difficulty not being unlocked by default for new installations of the game. For existing installations, the current state will be loaded from the settings.json file.
+
 ## v1.3.1
 - Fixed being able to change the selected song during a screen transition on the Song Select screen, which causes the wrong preview music to play on the Difficulty Select screen. This is especially noticeable in Network games, but affects local play as well.
 - Fixed Full Combos not being displayed on the Evaluation Screen's player list in Network games.
