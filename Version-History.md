@@ -5,7 +5,7 @@
   - Reworked how the current song select turn is propagated to clients in Network games. This fixes the Song Select screen not displaying who should pick the next song when Song Selection is set to Turns.
   - Turns Song Selection mode now provides turns in descending Net ID order, to prevent the host from getting two turns in a row.
   - Fixed rankings including late joined players, which aren't participating in the current song, in Gameplay and Evaluation screen.
-  - Fixed IsParticipating flag not being cleared correctly when leaving a Network game. This fixes late-joined players being having a score percentage despite not participating in the current song.
+  - Fixed IsParticipating flag not being cleared correctly when leaving a Network game. This fixes late-joined players having a score percentage despite not participating in the current song.
   - Fixed server settings (such as Max Players) not being propagated to clients in a Network game.
 - Fixed Extra Difficulty not being unlocked by default for new installations of the game. For existing installations, the current state will be loaded from the settings.json file.
 
