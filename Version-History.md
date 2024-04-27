@@ -1,4 +1,4 @@
-## v1.3.2 (Unreleased)
+## v1.3.2
 - This release includes several fixes for Network games, namely:
   - Fixed not being able to play a Network game with 3 or more players due to player list corruption.
   - Reworked "Turns" Song Selection logic for Network games. Current turn is now incremented when leaving the Difficulty Select Screen.
