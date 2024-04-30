@@ -1,3 +1,12 @@
+## v1.3.3 (Unreleased)
+- In Network games, when the player whose turn it is to choose the next song leaves the game, the current turn will move to the next player. This fixes an issue where a player leaving a Network game would render the session unplayable for the remaining players.
+- Moved the Turbo Energy meter to the left edge of the screen to make it easier to monitor.
+- Changed the Turbo Energy meter's colour scheme to better match the rest of the UI. It also now pulses when Turbo is activated by any player. 
+- Added a new sound effect when a remote player activates Turbo in a Network game.
+- Team High Scores are now displayed correctly when a player joins or leaves in a Network game.
+- Enabled preloading for all menu music audio. This fixes menu music being out of sync when moving between game scenes.
+- Updated text explanations for some Player Options in Player Join Screen.
+
 ## v1.3.2
 - This release includes several fixes for Network games, namely:
   - Fixed not being able to play a Network game with 3 or more players due to player list corruption.
