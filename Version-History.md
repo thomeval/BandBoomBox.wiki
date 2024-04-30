@@ -16,7 +16,12 @@
   - Fixed rankings including late joined players, which aren't participating in the current song, in Gameplay and Evaluation screen.
   - Fixed IsParticipating flag not being cleared correctly when leaving a Network game. This fixes late-joined players having a score percentage despite not participating in the current song.
   - Fixed server settings (such as Max Players) not being propagated to clients in a Network game.
+  - Fixed Network player list not showing N.E.R.F. difficulty correctly.
 - Fixed Extra Difficulty not being unlocked by default for new installations of the game. For existing installations, the current state will be loaded from the settings.json file.
+- ACE: Added 4 beat and 2 beat step sizes.
+- ACE: Note counts are now incremented/decremented when a note is added/removed.
+- Full Combos are now saved to Team High Scores and displayed as such on the Song Select Screen.
+Fixed Max Combo text colour when no Team High Score exists for a song.
 
 ## v1.3.1
 - Fixed being able to change the selected song during a screen transition on the Song Select screen, which causes the wrong preview music to play on the Difficulty Select screen. This is especially noticeable in Network games, but affects local play as well.
