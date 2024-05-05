@@ -7,7 +7,7 @@
 - Enabled preloading for all menu music audio. This fixes menu music being out of sync when moving between game scenes.
 - Updated text explanations for some Player Options in Player Join Screen.
 - Note Highway Impact zone glyphs are now dynamic. They will use a different mid lane glyph when playing on Beginner difficulty, and only show the top lane glyph if there is at least one note in the top lane (or for certain difficulties in the ACE).
-- Fixed issue where one player cannot hit any notes in a Network game. This could theoretically occur for any number of players, but was most common in games where two or more machines have two local players.
+- Fixed issue where one player cannot hit any notes in a Network game. This could theoretically occur for any number of players, but was most common in games where two or more machines have two local players each.
 - Fixed player duplication bug on clients when their second local player leaves in a Network game (again).
 
 ## v1.3.2
