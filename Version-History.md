@@ -1,4 +1,4 @@
-## v1.3.3 (Unreleased)
+## v1.3.3
 - In Network games, when the player whose turn it is to choose the next song leaves the game, the current turn will move to the next player. This fixes an issue where a player leaving a Network game could render the session unplayable for the remaining players.
 - Moved the Turbo Energy meter to the left edge of the screen to make it easier to monitor.
 - Changed the Turbo Energy meter's colour scheme to better match the rest of the UI. It also now pulses when Turbo is activated by any player. 
