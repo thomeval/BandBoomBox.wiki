@@ -1,3 +1,17 @@
+## v1.4.0 (Unreleased)
+- This update introduces customizable keyboard controls! However, this comes with some major limitations, namely:
+  - Only keyboard controls can be customized. Controller controls will still use the default controls.
+  - There is no way to change keyboard controls in-game (yet). These must be changed by modifying the Controls.json file in your Save Data folder. 
+  - Although the controls can be changed, **note labels will still show the default WASD icons during gameplay.** It is recommended to change note labels to "None" on the Player Join screen when using customized keyboard controls. Commonly used alternate layouts may be added as selectable note labels in the future.
+  - The How To Play Screen now shows the *default* keyboard controls (and has been updated to indicate this).
+  - The Keyboard tab on the Options screen now shows the *current* keyboard controls.
+- Semi-Full Combos are now displayed in orange text instead of red.
+- Added "Auto Set Note Labels" option, under the Gameplay tab. If enabled, the player's note labels will be set automatically based on their current controller. This is the default, and matches the behaviour of previous versions of Band BoomBox. If disabled, Note Labels will be loaded from the player's profile instead. This is useful when a player prefers using a note labels setting that doesn't match their controller.
+- Added "Default Keyboard Note Labels" option, under the Gameplay tab. This sets the default note labels setting that should be used for keyboard players (assuming "Auto Set Note Labels" is On), and is useful for keyboard players using customized controls.
+- Network Play: It is now possible to cancel a selected song while on the Difficulty Select Screen and return everyone to the Song Select Screen. Only the host is allowed to do this.
+- Network Play: If a player leaves while everyone is on the Difficulty Select Screen, the game will now start if everyone else is ready.
+
+
 ## v1.3.3
 - In Network games, when the player whose turn it is to choose the next song leaves the game, the current turn will move to the next player. This fixes an issue where a player leaving a Network game could render the session unplayable for the remaining players.
 - Moved the Turbo Energy meter to the left edge of the screen to make it easier to monitor.
@@ -67,7 +81,6 @@ Fixed Max Combo text colour when no Team High Score exists for a song.
 - Player Join Screen: Renamed "Momentum" to "Momentum Speed" to be more clear.
 - Gameplay screen: Player name labels on the note highways are now much larger and harder to miss.
 
-
 ## v1.2.3
 - This update introduces a new option to Song Selection in Network play: Turns. With this option, players will take turns choosing the next song, and not be allowed to select a song unless its their turn.
 - Added a check to prevent players from selecting a song that the server doesn't have in Network play. This will be expanded later to check that *all* players in the current session have the selected song.
@@ -96,7 +109,6 @@ Fixed Max Combo text colour when no Team High Score exists for a song.
 - Added new menu sound effects for player 2, and unique "selection confirmed" sound effects for each local player.
 - Slightly reduced the requirements for 7 stars when playing with 2 or more players.
 - Evaluation screen now displays the ranking (1st, 2nd, etc) for each player.
-
 
 ## v1.1.0
 
