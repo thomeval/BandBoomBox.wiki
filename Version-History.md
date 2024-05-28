@@ -1,4 +1,4 @@
-## v1.4.0 (Unreleased)
+## v1.4.0
 - This update introduces customizable keyboard controls! However, this comes with some major limitations, namely:
   - Only keyboard controls can be customized. Controller controls will still use the default controls.
   - There is no way to change keyboard controls in-game (yet). These must be changed by modifying the Controls.json file in your Save Data folder. 
