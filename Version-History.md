@@ -1,7 +1,7 @@
 ## v1.4.1 (Unreleased)
 - Added a setting in Settings.json to change the path where player profiles are located.
 - Fixed Controls.json file not saving to the correct location on Linux systems.
-- Fixed "Open Logs Location" (in Advanced Options) not working for Linux systems (due to the path starting with "~")
+- Fixed "Open Logs Folder" (in Advanced Options) not working on Linux systems (due to the path starting with "~")
 
 ## v1.4.0
 - This update introduces customizable keyboard controls! However, this comes with some major limitations, namely:
