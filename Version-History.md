@@ -103,7 +103,7 @@ Fixed Max Combo text colour when no Team High Score exists for a song.
   - Added sound effects when a player joins or leaves a network game.
   - Fixed stars not being calculated correctly in network games. Also fixed currently earned stars not being synced during a network game.
 - Fixed N.E.R.F. difficulty not displaying correctly on Evaluation screen.
-- Fixed EXP % bonuses not be formatted correctly on Evaluation screen.
+- Fixed EXP % bonuses not being formatted correctly on Evaluation screen.
 - ACE: Release notes can now be moved by placing another Release note before or after it on the same lane.
 - Fixed the game not starting up if settings.json file is corrupt.
 
