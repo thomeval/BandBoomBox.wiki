@@ -2,6 +2,7 @@
 - Added a new "Calibration" screen to help with setting the Audio Latency setting accurately. This screen functions similarly to the Fine Tune page in the Song Editor, but adjusts the global Audio Latency instead of a specific song's offset. It can be accessed under Options -> Audio -> Calibration.
 - Added sorting the song list by difficulty (Beginner, Medium, Hard, Expert) to the Song Select Screen.
 - Added a setting in Settings.json to change the path where player profiles are located.
+- Added a "Full Combo" animation to the Note Highways that triggers at the end of a song, for players that achieve any type of Full Combo.
 - Fixed Controls.json file not saving to the correct location on Linux systems.
 - Fixed "Open Logs Folder" (in Advanced Options) not working on Linux systems (due to the path starting with "~")
 
