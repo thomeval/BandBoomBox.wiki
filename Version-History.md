@@ -1,4 +1,4 @@
-## v1.4.1 (Unreleased)
+## v1.4.1
 - Added a new "Calibration" screen to help with setting the Audio Latency setting accurately. This screen functions similarly to the Fine Tune page in the Song Editor, but adjusts the global Audio Latency instead of a specific song's offset. It can be accessed under Options -> Audio -> Calibration.
 - Added sorting the song list by difficulty (Beginner, Medium, Hard, Expert) to the Song Select Screen.
 - Added a setting in Settings.json to change the path where player profiles are located.
