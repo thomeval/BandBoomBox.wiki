@@ -1,3 +1,12 @@
+## v1.4.2
+- Added "Long Range Radar" display to the main gameplay screen. This displays a NPS (Notes Per Second) bar chart of the current and upcoming sections of the song during gameplay. Enabled by default when there are 1 or 2 players present, but can be disabled in the Options Screen. 
+- Added "Max NPS" statistic to the Note Counts display in the Difficulty Select screen. This can be viewed by pressing Blue (X) on this screen. "NPS" has been renamed to "Average NPS" for clarity.
+- Added "Ally Boost" mechanic, specifically for multiplayer games. Ally Boosts can be used to assist other players by "boosting" their COOL hits into PERFECT hits a limited number of times per song. This can be disabled per player in the Player Join Screen. Note that Ally Boosts are not supported for Network Games, and therefore will be disabled automatically when playing a Network Game.
+- Fixed the note highway graphic not displaying correctly for P2 to P4 on the Note Counts display.
+- Fixed being unable to join a local game using the keyboard when P1 has been assigned to a controller.
+- Added "Accuracy" statistic to Evaluation Screen, as an alternative to Deviation. To toggle between the two, press Yellow (Y).
+
+
 ## v1.4.1
 - Added a new "Calibration" screen to help with setting the Audio Latency setting accurately. This screen functions similarly to the Fine Tune page in the Song Editor, but adjusts the global Audio Latency instead of a specific song's offset. It can be accessed under Options -> Audio -> Calibration.
 - Added sorting the song list by difficulty (Beginner, Medium, Hard, Expert) to the Song Select Screen.
