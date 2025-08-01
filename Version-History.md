@@ -1,3 +1,7 @@
+## v1.5.0
+- This version introduces support for six local players on a single machine! Although only four player slots will be visible initially on the Player Join Screen, more are shown as player 4 and 5 join the game.
+- Added unique "Menu Cancelled" menu sound effects for all players, and new "Menu Confirmed" sound effects for player 5 and 6.
+
 ## v1.4.2
 - Added "Long Range Radar" display to the main gameplay screen. This displays a NPS (Notes Per Second) bar chart of the current and upcoming sections of the song during gameplay. Enabled by default when there are 1 or 2 players present, but can be disabled in the Options Screen. 
 - Added "Max NPS" statistic to the Note Counts display in the Difficulty Select screen. This can be viewed by pressing Blue (X) on this screen. "NPS" has been renamed to "Average NPS" for clarity.
