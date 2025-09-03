@@ -1,3 +1,8 @@
+## v1.5.1
+- Up to three players can now play on a single machine in network games, increased from two.
+- Fixed crash in Network Games when multiple local players are present, and one is playing on Keyboard.
+- Fixed scoring not working when joining a network game, leaving, then starting a local game.
+
 ## v1.5.0
 - This version introduces support for six local players on a single machine! Although only four player slots will be visible initially on the Player Join Screen, more are shown as player 4 and 5 join the game.
 - Added unique "Menu Cancelled" menu sound effects for all players, and new "Menu Confirmed" sound effects for player 5 and 6.
