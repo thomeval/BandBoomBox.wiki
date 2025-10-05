@@ -1,5 +1,5 @@
 ## v1.5.2
-IMPORTANT SECURITY UPDATE. This version updates the Unity engine to 2022.3.62f2. This resolves a high severity security vulnerability affecting all Unity games built with versions 2017 or newer. There should be no user-visible changes to the game itself. For more information, see: https://unity.com/security/sept-2025-01/remediation
+**IMPORTANT SECURITY UPDATE.** This version updates the Unity engine to 2022.3.62f2. This resolves a high severity security vulnerability affecting all Unity games built with versions 2017 or newer. There should be no user-visible changes to the game itself. For more information, see: https://unity.com/security/sept-2025-01/remediation
 
 ## v1.5.1
 - Up to three players can now play on a single machine in network games, increased from two.
