@@ -1,3 +1,12 @@
+## v1.5.3
+- Added "Section Bonus" mechanic. Performance during a song is now tracked per song section (such as "Verse", "Chorus" etc). At the end of each section, players are awarded bonus score multiplier based on how well they performed during that section. The maximum bonus awarded is +1 to multiplier per section, per player, for a "Superb" result, with worse results awarding less.
+- Section results are now shown on the Results screen for each player. Press Right on this screen to display it.
+- Added a "Strict" mode to Section Bonuses to make earning them more challenging. This mode must be unlocked using a secret code on the Title Screen.
+- Added new sprite for indicating when Ally Boosts are disabled for a player.
+- Improved the Boosts stats display on the Results screen. It now uses icons to denote boosts provided, received and left over, and will be hidden entirely if ally boosts have been turned off.
+- Added ability to reset keyboard bindings to their defaults from the Keyboard Options menu (using the mouse).
+- Added animation to score Multiplier meter during gameplay. Any changes to the current multiplier are now shown gradually.
+
 ## v1.5.2
 **IMPORTANT SECURITY UPDATE.** This version updates the Unity engine to 2022.3.62f2. This resolves a high severity security vulnerability affecting all Unity games built with versions 2017 or newer. There should be no user-visible changes to the game itself. For more information, see: https://unity.com/security/sept-2025-01/remediation
 
