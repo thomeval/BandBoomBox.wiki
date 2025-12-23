@@ -1,3 +1,13 @@
+## v1.5.4
+- Added a new set of note labels: "Arrows". Note: It is recommended to disable "Auto Set Note Labels" on the Options Screen if this is your preferred setting.
+- LAN IP Addresses are now hidden by default on the Network Play screen. They can be shown by pressing Blue (X).
+- Added lane reordering option, to change the order of the three lanes on the Note Highway. This option must be unlocked with a secret code.
+- Added a fade out effect for song audio with long outros. This takes effect on the Evaluation screen.
+- In Network games, fixed late-joining players causing Turbo to be activated, despite not participating, if they join while a song is being played.
+- Added a display for the selected song on the Difficulty Select screen.
+- Fixed turbo scrolling background effect scrolling inconsistently when Momentum Scroll Speed is enabled.
+- Added a minimum scroll speed (200) when Momentum Scroll Speed is enabled.
+
 ## v1.5.3
 - Added "Section Bonus" mechanic. Performance during a song is now tracked per song section (such as "Verse", "Chorus" etc). At the end of each section, players are awarded bonus score multiplier based on how well they performed during that section. The maximum bonus awarded is +1 to multiplier per section, per player, for a "Superb" result, with worse results awarding less.
 - Section results are now shown on the Results screen for each player. Press Right on this screen to display it.
