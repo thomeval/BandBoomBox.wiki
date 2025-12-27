@@ -4,6 +4,7 @@
 - The Pause menu can now be accessed during Network Games, and includes two new options specifically for Network games: "Disconnect" and "Abort Song"
   - "Disconnect" allows non-host players to leave the session mid-song, and return to the Main Menu.
   - "Abort Song" allows the host to end the current song prematurely, and return everyone to the Song Select screen.
+- During gameplay, hitting an input mapped to the top lane (LB, RB, etc), will no longer be penalized with a WRONG judgement if the top lane has no notes.
 
 ## v1.5.4
 - Added a new set of note labels: "Arrows". Note: It is recommended to disable "Auto Set Note Labels" on the Options Screen if this is your preferred setting.
