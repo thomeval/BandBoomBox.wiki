@@ -1,3 +1,10 @@
+## v1.6.0 (Unreleased)
+- Fixed note preview icons being displayed above the top of the menu when scrolling through options in the Player Join Screen.
+- ACE: Replaced "Remove all notes except current step" with "Ensure Minimum Spacing". This is a more useful version of the same idea that works better with charts that are off-beat.
+- Added new "Mild" difficulty (name subject to change), a difficulty that slots in between Medium and Hard, featuring six button gameplay. Note that none of the included songs have this difficulty charted yet.
+- Hard difficulty is now coloured orange on the Song Select and Difficulty Select screens.
+- Upgraded song "issues" display on Song Select screen to be harder to miss. It is now also hidden for songs that have no issues.
+
 ## v1.5.5
 - Fixed a crash that occurs when playing more than one song.
 - Added "Flawless" section result, awarded when every note in a section is hit perfectly. Note that for balance reasons, this result does not award a higher bonus than a "Superb" result.
