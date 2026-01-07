@@ -1,4 +1,5 @@
-## v1.6.0 (Unreleased)
+## v1.6.0
+- Revamped button prompt icons (usually displayed at the bottom of each screen) to make them more intuitive, especially for Keyboard players.
 - Fixed note preview icons being displayed above the top of the menu when scrolling through options in the Player Join Screen.
 - ACE: Replaced "Remove all notes except current step" with "Ensure Minimum Spacing". This is a more useful version of the same idea that works better with charts that are off-beat.
 - Added new "Mild" difficulty (name subject to change), a difficulty that slots in between Medium and Hard, featuring six button gameplay. Note that none of the included songs have this difficulty charted yet.
