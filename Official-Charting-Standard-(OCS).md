@@ -121,6 +121,37 @@ This guideline generally applies to all difficulties. However, there are several
 
 ![BandBoomBox_OneHandTapping_Expert](https://github.com/thomeval/BandBoomBox/assets/11618454/29d3f6f4-f3dd-4a0c-a9f4-08cd5f6659f3)
 
+## Sections
+Any chart that follows the OCS must include proper sections. These are used to partition the song into distinct regions, the boundaries of which are shown on the note highway like this:
+
+[Image]
+
+Prior to v1.5.3, sections did not have any significant impact on gameplay, other than displaying the current section name in the bottom left corner of the screen during gameplay, but they were still useful during the charting process. However, newer versions of Band BoomBox (v1.5.3 and later) introduced *section bonuses*, which require properly defined sections in the chart to function properly.
+
+Chart sections can be added or changed on the Song Charts screen in the Editor:
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/886f1d3d-011f-4c89-aebb-615baa460ac1" />
+
+Each section consists of a beat number, and a name. The beat number indicates where in the song chart the section begins, with the first *playable* beat being beat 0. Each section must have a unique name. While sections can be named however you like, officially charted songs generally use the following keywords:
+
+* Intro
+* Outro
+* Verse
+* Chorus
+* Prechorus
+* Drop
+* Bridge
+* Break
+
+In addition, the following guidelines are recommended:
+* The same keyword can be used multiple times. In such cases, add a sequence number to the end of the name to keep them unique. For example: *"Verse 1", "Verse 2", "Verse 3"*.
+* Even if a section keyword is only used once, it should *still* end in a number. For example: *"Bridge 1"*, instead of just *"Bridge"*. *Intro* and *Outro* are exceptions to this rule.
+* Sections can be of any length, but having a new section every 32 beats is generally a good guideline for songs of average BPM.
+  * If a song's section continues for much longer than the above guideline (for example, a Verse with 64 beats), consider splitting it into two or more sub-sections. Subsections are indicated with a letter at the end of the section's name. For example:  *"Verse 1a", "Verse 1b", "Verse 1c"*
+  * Shorter sections are perfectly fine, especially for small *Break* sections.
+ 
+Note that a section that doesn't contain at least 8 notes is **not** eligible for a Section Bonus. These will be shown as *N/A* in the Results screen.
+
 ## Guidelines per Difficulty
 
 ### Beginner
