@@ -1,3 +1,9 @@
+## v1.6.1 (Unreleased)
+- During Network games, song selection will now be limited to songs that all players have in common. Unavailable songs will be marked with red text on the Song Select screen.
+- Added a failsafe when a selecting a song with missing or corrupted audio, which typically occurs if files in the Songs folder are moved or deleted while the game is running. In such cases, the game will return to the Song Select screen, and mark the affected song as unavailable until the game is restarted.
+- Fixed overlap on the difficulty display on the Song Select screen if a song has more than five charts.
+- Added a new "Auto Turbo" player option. When enabled, Turbo will be activated automatically once the energy meter is full. This can be enabled or disabled per player. Note that even when this option is enabled, it is still possible to activate or deactivate Turbo manually using the Turbo button (default is Select on controller, or Space on keyboard).
+
 ## v1.6.0
 - Revamped button prompt icons (usually displayed at the bottom of each screen) to make them more intuitive, especially for Keyboard players.
 - Fixed note preview icons being displayed above the top of the menu when scrolling through options in the Player Join Screen.
