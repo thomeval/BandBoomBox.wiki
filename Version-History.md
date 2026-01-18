@@ -3,6 +3,8 @@
 - Added a failsafe when a selecting a song with missing or corrupted audio, which typically occurs if files in the Songs folder are moved or deleted while the game is running. In such cases, the game will return to the Song Select screen, and mark the affected song as unavailable until the game is restarted.
 - Fixed overlap on the difficulty display on the Song Select screen if a song has more than five charts.
 - Added a new "Auto Turbo" player option. When enabled, Turbo will be activated automatically once the energy meter is full. This can be enabled or disabled per player. Note that even when this option is enabled, it is still possible to activate or deactivate Turbo manually using the Turbo button (default is Select on controller, or Space on keyboard).
+- Fixed Full Combo animation sprite not being masked correctly on Player 3's note highway (and possibly other players).
+- Fixed Long Range Radar bar sprites not being masked correctly and drawing on top of the multiplier meter.
 
 ## v1.6.0
 - Revamped button prompt icons (usually displayed at the bottom of each screen) to make them more intuitive, especially for Keyboard players.
