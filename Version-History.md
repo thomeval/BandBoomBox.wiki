@@ -1,3 +1,11 @@
+## v1.6.2
+- Added new Mild difficulty charts for all thomeval songs, and a Beginner chart for Future Greatness.
+- Fixed Full Combos not being displayed correctly for remote players on the Results screen during Network games.
+- Added Full Combo animation on the gameplay screen for remote players during Network games.
+- Added option to speed up the scrolling on the credits screen.
+- ACE: Added "Clear Notes Outside Playable Area" modify option.
+- ACE: Added Long Range Radar (LRR) display.
+
 ## v1.6.1
 - Added new Mild difficulty charts for all Vospi songs in the official song collection.
 - Fixed crash when attempting to play a Mild difficulty chart.
