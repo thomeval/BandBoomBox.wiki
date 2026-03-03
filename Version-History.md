@@ -1,3 +1,13 @@
+## v1.6.3 (Unreleased)
+- Fixed crash on startup when loading a song with a blank chart, and several bugs in the ACE when loading a blank chart.
+- Added a new Player High Score list on the Song Select screen, which now shows the best result for all local profiles for the selected song. Press Turbo to toggle between Team and individual player high scores.
+- Added several more stats on player list in the Player Join screen during network games.
+- Songs can now be sorted by Mild difficulty rating on the Song Select Screen.
+- Fixed `MAX_BINDINGS_FOR_ACTION` being serialized to `controls.json` despite being a constant.
+- Auto Turbo is now enabled by default for Guest profiles
+- Implemented Trimmed Average NPS. This attempts to be a more realistic NPS rating compared to the true average, by discarding the lowest 25% of intervals.
+- Song Note Counts display now shows Trimmed Average NPS if available.
+
 ## v1.6.2
 - Added new Mild difficulty charts for all thomeval songs, and a Beginner chart for Future Greatness.
 - Fixed Full Combos not being displayed correctly for remote players on the Results screen during Network games.
