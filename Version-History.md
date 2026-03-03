@@ -9,7 +9,7 @@
 - Song Note Counts display now shows Trimmed Average NPS if available.
 
 ## v1.6.2
-- Added new Mild difficulty charts for all thomeval songs, and a Beginner chart for Future Greatness.
+- Added new Mild difficulty charts for all thomeval songs, and a Beginner chart for `Future Greatness`.
 - Fixed Full Combos not being displayed correctly for remote players on the Results screen during Network games.
 - Added Full Combo animation on the gameplay screen for remote players during Network games.
 - Added option to speed up the scrolling on the credits screen.
