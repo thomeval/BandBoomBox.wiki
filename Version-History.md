@@ -4,9 +4,11 @@
 - Added several more stats on player list in the Player Join screen during network games.
 - Songs can now be sorted by Mild difficulty rating on the Song Select Screen.
 - Fixed `MAX_BINDINGS_FOR_ACTION` being serialized to `controls.json` despite being a constant.
-- Auto Turbo is now enabled by default for Guest profiles
+- Auto Turbo is now enabled by default for Guest profiles.
 - Implemented Trimmed Average NPS. This attempts to be a more realistic NPS rating compared to the true average, by discarding the lowest 25% of intervals.
 - Song Note Counts display now shows Trimmed Average NPS if available.
+- Added basic support for displaying song jacket artwork on the Results screen.
+- ACE: Pasting now updates the note counts and LRR graph.
 
 ## v1.6.2
 - Added new Mild difficulty charts for all thomeval songs, and a Beginner chart for `Future Greatness`.
