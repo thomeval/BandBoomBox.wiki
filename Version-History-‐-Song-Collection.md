@@ -2,6 +2,7 @@
 - This release introduces a new artist to the game (Qloudpatch)!
   - Qloudpatch - Extraterrestrial Kobold from the Moon (thomeval + Geryon)
 - Added artwork for most Vospi songs, which will be displayed on the Results screen in v1.6.3 or later of Band BoomBox.
+- Significantly updated the difficulty ratings for all charts included in the game, as well as the Official Song Collection.
 
 ## v4
 - Added one new song:
