@@ -1,4 +1,4 @@
-## v1.6.3 (Unreleased)
+## v1.6.3
 - Fixed crash on startup when loading a song with a blank chart, and several bugs in the ACE when loading a blank chart.
 - Added a new Player High Score list on the Song Select screen, which now shows the best result for all local profiles for the selected song. Press Turbo to toggle between Team and individual player high scores.
 - Added several more stats on player list in the Player Join screen during network games.
@@ -8,6 +8,7 @@
 - Implemented Trimmed Average NPS. This attempts to be a more realistic NPS rating compared to the true average, by discarding the lowest 25% of intervals.
 - Song Note Counts display now shows Trimmed Average NPS if available.
 - Added basic support for displaying song jacket artwork on the Results screen.
+- Significantly updated the difficulty ratings for all charts included in the game, as well as the Official Song Collection.
 - ACE: Pasting now updates the note counts and LRR graph.
 
 ## v1.6.2
