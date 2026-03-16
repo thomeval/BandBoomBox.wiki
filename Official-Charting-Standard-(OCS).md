@@ -183,16 +183,21 @@ Note that a section that doesn't contain at least 8 notes is **not** eligible fo
 ### Mild
 
 * Mild difficulty uses six note types: Left, Down, Right,  A, B, and X. Do not use any other note types on this difficulty. 
-[Image]
+![NoteExamples_Mild](https://github.com/user-attachments/assets/816361f5-3cef-431e-9d1c-407f27a2ce75)
+
 
 * Transfers are allowed, with less gap needed on either side of them.
 * Unlike with *Medium* charts, try to use all six button types regularly.
 * Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these should consist of simple, easy to hit sequences.
 
 * Note density: Mild charts should mostly have one note per beat on songs with an average BPM. They should have 1/2 beat note patterns as well, but these should be rare, and consist of easy to hit patterns, like this:
-[Image]
+![MildHalfBeats](https://github.com/user-attachments/assets/a655520d-eeb1-4d20-a6cb-bebdadf2856d)
+
 * A sequence of 1/2 beat notes should have at most three notes. If a pattern has more, simplify it as follows:
-[Image]
+![MildSequenceBad](https://github.com/user-attachments/assets/407fb633-d474-4fc7-aee4-2db84f25977e)
+(Avoid)
+![MildSequenceGood](https://github.com/user-attachments/assets/0f58f042-840b-4217-ac55-1302c00b0bac)
+(Good)
 
 ### Hard
 * Hard difficulty uses eight note types: Left, Down, Up, Right, A, B, X and Y. Do not place any notes on the top lane on this difficulty.
@@ -205,6 +210,10 @@ Note that a section that doesn't contain at least 8 notes is **not** eligible fo
 ### Expert
 * Expert difficulty uses ten note types: Left, Down, Up, Right, A, B, X, Y, LB and RB. Expert charts should use all three lanes.
 ![NoteExamples_Expert](https://github.com/thomeval/BandBoomBox/assets/11618454/b9a222b3-cacf-45b5-b2c6-9c0e4f4fb7ed)
+
+* All three lanes should have roughly equal number of notes. Avoid cases where one lane is rarely used (usually the top lane, when converting from Hard charts).
+* For the purposes of avoiding One Hand Tapping, the top lane is considered a third "hand". Therefore, none of these patterns are considered One Hand Tapping, regardless of which hand is actually used to hit them: 
+![ExpertThreeHandTapping](https://github.com/user-attachments/assets/a883465b-979e-49de-9e45-f6dde8d09ebf)
 
 * Although all three lanes are in use, three notes at the same time are not allowed. 
 
