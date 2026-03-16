@@ -144,6 +144,7 @@ Each section consists of a beat number, and a name. The beat number indicates wh
 * Break
 
 In addition, the following guidelines are recommended:
+* The definitions of the above names aren't set in stone, so feel free to use them as you see fit when designating sections in your chart. Outside of Band BoomBox, terms such as *Verse*, *Chorus*, typically refer to songs that have lyrics, but these can be used in Band BoomBox charts regardless of whether they have lyrics or not.
 * The same keyword can be used multiple times. In such cases, add a sequence number to the end of the name to keep them unique. For example: *"Verse 1", "Verse 2", "Verse 3"*.
 * Even if a section keyword is only used once, it should *still* end in a number. For example: *"Bridge 1"*, instead of just *"Bridge"*. *Intro* and *Outro* are exceptions to this rule.
 * Sections can be of any length, but having a new section every 32 beats is generally a good guideline for songs of average BPM.
@@ -178,6 +179,20 @@ Note that a section that doesn't contain at least 8 notes is **not** eligible fo
 * Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these should consist of simple, easy to hit sequences.
 
 * Note density: Medium charts should typically have one note per beat on songs with an average BPM, with the occasional break. A good rule of thumb is to have one break after a chain of seven notes.
+
+### Mild
+
+* Mild difficulty uses six note types: Left, Down, Right,  A, B, and X. Do not use any other note types on this difficulty. 
+[Image]
+
+* Transfers are allowed, with less gap needed on either side of them.
+* Unlike with *Medium* charts, try to use all six button types regularly.
+* Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these should consist of simple, easy to hit sequences.
+
+* Note density: Mild charts should mostly have one note per beat on songs with an average BPM. They should have 1/2 beat note patterns as well, but these should be rare, and consist of easy to hit patterns, like this:
+[Image]
+* A sequence of 1/2 beat notes should have at most three notes. If a pattern has more, simplify it as follows:
+[Image]
 
 ### Hard
 * Hard difficulty uses eight note types: Left, Down, Up, Right, A, B, X and Y. Do not place any notes on the top lane on this difficulty.
