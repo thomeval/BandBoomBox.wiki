@@ -1,3 +1,13 @@
+## v1.6.4 (Unreleased)
+- Replaced Goal Meter with Pace Display during gameplay. This shows the performance of each player relative to their goal, and their personal best for the current chart.
+- Added basic support for Rivals. To enable this, select a profile to use as your rival in the Player Join screen. Once selected, your performance relative to your rival will be displayed on the Pace Display during gameplay (as "RB").
+- Beating your rival's score now awards bonus EXP, based on the grade your rival obtained.
+- Fixed chart author being cut off in Song Select screen.
+- Added song jacket artwork to the Song Select screen.
+- Updated Note Highway top background to be more readable.
+- Fixed Full Combo and Section Bonus notifications being masked incorrectly on the Gameplay screen during Network games.
+- Song Select screen now shows the *playable* length of each song (Length - Offset).
+
 ## v1.6.3
 - Fixed crash on startup when loading a song with a blank chart, and several bugs in the ACE when loading a blank chart.
 - Added a new Player High Score list on the Song Select screen, which now shows the best result for all local profiles for the selected song. Press Turbo to toggle between Team and individual player high scores.
