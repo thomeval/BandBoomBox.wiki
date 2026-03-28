@@ -6,13 +6,13 @@ Ally Boost is an optional cooperative multiplayer mechanic in Band BoomBox that 
 
 ### Building Boosts
 
-When you play notes accurately, you earn **Ally Boost Ticks**. As you accumulate ticks, you'll eventually earn an **Ally Boost Token** that can be used to help your teammates:
+As you play notes accurately during a song, you'll earn **Ally Boost Ticks**. As you accumulate ticks, you'll eventually earn an **Ally Boost Token** that can be used to help your teammates:
 
 - **Crit hits:** Earn 15 ticks per note (only possible when Turbo mode is active)
 - **Perfect hits:** Earn 10 ticks per note  
 - **Cool hits or lower:** Earn 0 ticks
 
-The first Ally Boost requires **200 ticks** to earn. Each subsequent boost requires **100 additional ticks** beyond the previous threshold (300 ticks total for the second boost, 400 for the third, etc.).
+The first Ally Boost Token requires **200 ticks** to earn. Each subsequent boost requires **100 additional ticks** beyond the previous threshold (300 ticks total for the second boost, 400 for the third, etc.).
 
 Your current Ally Boost progress and available Boost Tokens are displayed at the top of your Note Highway during gameplay.
 
