@@ -15,6 +15,7 @@ As you play notes accurately during a song, you'll earn **Ally Boost Ticks**. As
 The first Ally Boost Token requires **200 ticks** to earn. Each subsequent boost requires **100 additional ticks** beyond the previous threshold (300 ticks total for the second boost, 400 for the third, etc.).
 
 Your current Ally Boost progress and available Boost Tokens are displayed at the top of your Note Highway during gameplay.
+[Image]
 
 ### Using Boosts
 
@@ -29,6 +30,9 @@ When an Ally Boost is applied to a **Cool** hit, it is instead upgraded to a **P
 - **Better momentum** - Same multiplier gain as a Perfect hit (0.05x)
 - **Better performance points** - 3 points instead of 2 (counts as a Perfect for accuracy calculations)
 
+When an Ally Boost is applied to one of your Cool hits, this indicator will be displayed on the Note Highway:
+[Image]
+
 Note that Ally Boosts *only* apply to Cool hits. They will not have any effect on less accurate hits, misses, or "wrong" hits. You'll still need to stay somewhat close to the timing windows to benefit from them!
 
 ## Ally Boost Modes
@@ -37,5 +41,5 @@ Each player can configure how they participate in the Ally Boost system. On the 
 - **On (Default)** - Allows a player to both provide Ally Boosts from others, as well as receive them from others. This is the recommended setting for most multiplayer sessions.
 - **Receive Only** - Allows a player to receive Ally Boosts from others, but not provide them. 
 - **Provide Only** - Allows a player to provide Ally Boosts to others, but not receive them.
-- **Off** - Disables both providing and receiving Ally Boosts. This allows players to play completely independently without participating in the Ally Boost system.
+- **Off** - Disables both providing and receiving Ally Boosts. This allows players to play completely independently without participating in the Ally Boost system. Recommended for serious competitive multiplayer sessions.
 
