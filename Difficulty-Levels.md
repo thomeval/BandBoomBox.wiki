@@ -1,5 +1,3 @@
-# Difficulty Levels
-
 BandBoomBox features multiple difficulty levels to accommodate players of all skill levels. Each song typically includes charts for several difficulties, allowing you to choose the challenge that best suits your abilities. 
 
 To select a difficulty, first choose a song from the Song Select screen. Then, on the Difficulty Select screen, use the Up and Down buttons to cycle through the available difficulties for that song. To confirm your selection, press A or Start/Enter.
