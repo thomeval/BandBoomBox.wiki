@@ -40,7 +40,7 @@ Each player can configure how they participate in the Ally Boost system. On the 
 - **Provide Only** - Allows a player to provide Ally Boosts to others, but not receive them.
 - **Off** - Disables both providing and receiving Ally Boosts. This allows players to play completely independently without participating in the Ally Boost system. Recommended for serious competitive multiplayer sessions.
 
-Each player's select mode is displayed at the top of their Note Highway during gameplay, using the following icons:
+Each player's selected mode is displayed at the top of their Note Highway during gameplay, using the following icons:
 
 <table>
 <tr>
