@@ -25,16 +25,12 @@ Note that you *cannot* use your own accumulated Ally Boost Tokens - only those p
 
 ### Effects of Ally Boost
 
-When an Ally Boost is applied to a **Cool** hit, it is instead upgraded to a **Perfect** hit. This means:
-
-- **Full team score points** - Same score as a Perfect hit (50 points)
-- **Better momentum** - Same multiplier gain as a Perfect hit (0.05x)
-- **Better performance points** - 3 points instead of 2 (counts as a Perfect for accuracy calculations)
+When an Ally Boost is applied to a Cool hit, it is instead upgraded to a **Perfect** hit, providing the full benefits of hitting a note perfectly, such as individual performance points, team score points and multiplier gain.
 
 When an Ally Boost is applied to one of your Cool hits, this indicator will be displayed on the Note Highway:
 [Image]
 
-Note that Ally Boosts *only* apply to Cool hits. They will not have any effect on less accurate hits, misses, or "wrong" hits. You'll still need to stay somewhat close to the timing windows to benefit from them!
+Note that Ally Boosts *only* apply to Cool hits. They will not have any effect on less accurate hits, misses, or "wrong" button presses. You'll still need to stay somewhat close to the timing windows to benefit from them!
 
 ## Ally Boost Modes
 
