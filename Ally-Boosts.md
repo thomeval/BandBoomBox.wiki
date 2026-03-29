@@ -10,7 +10,8 @@ As you play notes accurately during a song, you'll earn **Ally Boost Ticks**. As
 
 - **Crit hits:** Earn 15 ticks per note (only possible when Turbo mode is active)
 - **Perfect hits:** Earn 10 ticks per note  
-- **Cool hits or lower:** Earn 0 ticks
+- **Cool, Ok, Bad, or Wrong hits:** Earn 0 ticks
+- **Misses:** Lose 5 ticks
 
 The first Ally Boost Token requires 200 ticks to earn. Each subsequent boost requires 100 additional ticks beyond the previous threshold (300 ticks total for the second boost, 400 for the third, etc.).
 
