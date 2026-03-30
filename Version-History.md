@@ -8,6 +8,7 @@
 - Fixed Full Combo and Section Bonus notifications being masked incorrectly on the Gameplay screen during Network games.
 - Song Select screen now shows the *playable* length of each song (Length - Offset).
 - Added better support for long song titles on the Song Select and Gameplay screens (up to a reasonable point - extremely long names will still get cut off).
+- Added basic support for customizing keyboard controls in-game. These controls can now be changed in the Keyboard section of the Options menu.
 - Updated graphics on several screens in the Chart Editor.
 
 ## v1.6.3
