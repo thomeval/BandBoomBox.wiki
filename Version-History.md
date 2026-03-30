@@ -1,4 +1,4 @@
-## v1.7.0 (Unreleased)
+## v1.7.0
 - Replaced Goal Meter with Pace Display during gameplay. This shows the performance of each player relative to their goal, and their personal best for the current chart.
 - Added basic support for Rivals. To enable this, select a profile to use as your rival in the Player Join screen. Once selected, your performance relative to your rival will be displayed on the Pace Display during gameplay (as "RB").
 - Beating your rival's score now awards bonus EXP, based on the grade your rival obtained.
