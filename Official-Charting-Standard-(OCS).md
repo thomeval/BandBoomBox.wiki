@@ -159,7 +159,7 @@ Note that a section that doesn't contain at least 8 notes is **not** eligible fo
 
 * Beginner difficulty uses only two note types: AnyD (Any Direction, on the middle lane) and AnyB (Any Button, on the bottom lane). Do not use any other note types on this difficulty. Likewise, avoid using the AnyD and AnyB note types on any difficulty other than Beginner.
 
-![NoteExamples_Beginner](https://github.com/thomeval/BandBoomBox/assets/11618454/4e549698-6c96-49a5-a96e-0225b8b37da6)
+![NoteExamples_Beginner](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Beginner.png)
 
 * Avoid Transfers, even if they would accurately follow the song's melody. Instead, consider shortening the affected Hold notes, or converting them to Tap notes.
 * Avoid having to hit two notes at the same time.
@@ -169,7 +169,7 @@ Note that a section that doesn't contain at least 8 notes is **not** eligible fo
 ### Medium
 
 * Medium difficulty uses four note types: Left, Down, A and B. Do not use any other note types on this difficulty. 
-![NoteExamples_Medium](https://github.com/thomeval/BandBoomBox/assets/11618454/6765e0d7-93ba-46d4-adff-1faacdd5be72)
+![NoteExamples_Medium](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Medium.png)
 
 * Transfers are allowed, but they should be used sparingly, with plenty of gap on either side to allow players to focus on hitting them.
 * Even though four note types are available, avoid using all four note types in a row. For example, the sequence below should be simplified like this:
@@ -183,8 +183,7 @@ Note that a section that doesn't contain at least 8 notes is **not** eligible fo
 ### Mild
 
 * Mild difficulty uses six note types: Left, Down, Right,  A, B, and X. Do not use any other note types on this difficulty. 
-![NoteExamples_Mild](https://github.com/user-attachments/assets/816361f5-3cef-431e-9d1c-407f27a2ce75)
-
+![NoteExamples_Mild](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Mild.png)
 
 * Transfers are allowed, with less gap needed on either side of them.
 * Unlike with *Medium* charts, try to use all six button types regularly.
@@ -201,7 +200,7 @@ Note that a section that doesn't contain at least 8 notes is **not** eligible fo
 
 ### Hard
 * Hard difficulty uses eight note types: Left, Down, Up, Right, A, B, X and Y. Do not place any notes on the top lane on this difficulty.
-![NoteExamples_Hard](https://github.com/thomeval/BandBoomBox/assets/11618454/1df639b1-e244-4905-aa31-f8718f52700d)
+![NoteExamples_Hard](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Hard.png)
 
 * Transfers are allowed, as are more complicated patterns directly before or after them. 
 * Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these can use more complicated sequences than Medium charts.
@@ -209,7 +208,7 @@ Note that a section that doesn't contain at least 8 notes is **not** eligible fo
 
 ### Expert
 * Expert difficulty uses ten note types: Left, Down, Up, Right, A, B, X, Y, LB and RB. Expert charts should use all three lanes.
-![NoteExamples_Expert](https://github.com/thomeval/BandBoomBox/assets/11618454/b9a222b3-cacf-45b5-b2c6-9c0e4f4fb7ed)
+![NoteExamples_Expert](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Expert.png)
 
 * All three lanes should have roughly equal number of notes. Avoid cases where one lane is rarely used (usually the top lane, when converting from Hard charts).
 * For the purposes of avoiding One Hand Tapping, the top lane is considered a third "hand". Therefore, none of these patterns are considered One Hand Tapping, regardless of which hand is actually used to hit them: 
