@@ -14,6 +14,8 @@ In multiplayer games, each player is free to select their own difficulty level f
 - **Controller:** Any of the A/B/X/Y buttons, plus any d-pad direction
 - **Keyboard:** Any of S/D/A/W keys, plus any arrow key
 
+![NoteExamples_Beginner](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Beginner.png)
+
 Beginner charts are designed to introduce you to the game's core mechanics without overwhelming you. These charts feature:
 - Simple note patterns that are easy to follow
 - Slower note sequences with plenty of time to react
@@ -30,6 +32,8 @@ If you're new to Band BoomBox or rhythm games in general, start here to get comf
 - **Controller:** A, B, Left, Down
 - **Keyboard:** S, D, Left, Down
 
+![NoteExamples_Medium](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Medium.png)
+
 Medium charts present a noticeable step up in complexity, introducing specific button requirements. Expect:
 - Increased note density and faster patterns
 - More varied rhythm structures
@@ -45,6 +49,8 @@ Medium is often considered the "standard" difficulty for most casual players.
 - **Controller:** A, B, X, Left, Down, Right
 - **Keyboard:** S, D, A, Left, Down, Right
 
+![NoteExamples_Mild](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Mild.png)
+
 Mild difficulty introduces additional buttons while maintaining moderate complexity. These charts offer:
 - More button variety than Medium with 6 different inputs
 - Moderately complex patterns
@@ -58,6 +64,8 @@ Don't be fooled by the name—Mild is actually more challenging than Medium!
 **Buttons Used:** 8 buttons
 - **Controller:** A, B, X, Y, Left, Down, Up, Right
 - **Keyboard:** S, D, A, W, Left, Down, Up, Right
+
+![NoteExamples_Hard](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Hard.png)
 
 Hard charts require solid rhythm game skills and quick reflexes. These charts feature:
 - Full face button and d-pad usage
@@ -73,7 +81,9 @@ Only tackle Hard difficulty once you're consistently performing well on Mild cha
 - **Controller:** A, B, X, Y, Left, Down, Up, Right, LB, RB
 - **Keyboard:** S, D, A, W, Q, Numpad 2, 4, 6 and 8 (for Down, Left, Right and Up) as well as Numpad 7
 
-Expert charts represent the pinnacle of difficulty in official song content. These charts add shoulder buttons to the mix:
+![NoteExamples_Expert](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Expert.png)
+
+Expert charts represent the pinnacle of difficulty in official song content. These charts add two shoulder buttons to the mix:
 - Very dense and complex note patterns
 - Requires mastery of all game mechanics including shoulder buttons
 - Fast reaction times and precise timing essential
