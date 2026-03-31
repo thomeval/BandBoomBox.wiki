@@ -1,3 +1,9 @@
+## v1.7.1
+- Fixed menu navigation interfering with rebinding keyboard controls on the Options screen
+- Fixed ESC key not cancelling keyboard rebinding.
+- Increased the maximum number of keyboard bindings for each action to 3. Attempting to set more than this will now erase the oldest binding.
+- Fixed rival EXP bonuses not being awarded correctly during Network play, when a player's rival is playing with them.
+
 ## v1.7.0
 - Replaced Goal Meter with Pace Display during gameplay. This shows the performance of each player relative to their goal, and their personal best for the current chart.
 - Added basic support for Rivals. To enable this, select a profile to use as your rival in the Player Join screen. Once selected, your performance relative to your rival will be displayed on the Pace Display during gameplay (as "RB").
@@ -10,6 +16,7 @@
 - Added better support for long song titles on the Song Select and Gameplay screens (up to a reasonable point - extremely long names will still get cut off).
 - Added basic support for customizing keyboard controls in-game. These controls can now be changed in the Keyboard section of the Options menu.
 - Updated graphics on several screens in the Chart Editor.
+- Added a new "M" Grade, which requires a score of at least 98% to obtain. Existing individual high scores will automatically reflect this new grade when appropriate.
 
 ## v1.6.3
 - Fixed crash on startup when loading a song with a blank chart, and several bugs in the ACE when loading a blank chart.
