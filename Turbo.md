@@ -23,7 +23,7 @@ Instead of activating Turbo manually, it is also possible to have Turbo automati
 The main benefit of using Turbo is a **significantly increased momentum gain**, allowing your team to rack up a massive score multiplier much faster.
 
 Other benefits of activating Turbo include:
-- **Faster Ally Boost Tokens:** Playing well during Turbo grants more Ally Boost ticks, allowing you to charge your Ally Boost Tokens faster. See the [Ally Boost page](Ally-Boost.md) for more information.    
+- **Faster Ally Boost Tokens:** Playing well during Turbo grants more Ally Boost ticks, allowing you to charge your Ally Boost Tokens faster. See the [Ally Boost page](https://github.com/thomeval/BandBoomBox/wiki/Ally-Boosts) for more information.    
 - **Crit Hits:** Turbo allows getting a new type of hit, called the **Crit** hit. Crits demand even tighter timing precision than Perfect hits, and reward you with even more momentum and Ally Boost ticks for being exactly on the beat.
 
 *Note: Turbo does not have any impact on competitive play or your individual score. It only benefits the collective team score and multipliers.*
