@@ -20,7 +20,7 @@ Instead of activating Turbo manually, it is also possible to have Turbo automati
 
 ### Benefits of Turbo
 
-The main benefit of using Turbo is a **significantly increased momentum gain**, allowing your team to rack up a massive score multiplier much faster.
+The main benefit of using Turbo is a significantly increased momentum gain, allowing your team to rack up a massive score multiplier much faster.
 
 Other benefits of activating Turbo include:
 - **Faster Ally Boost Tokens:** Playing well during Turbo grants more Ally Boost ticks, allowing you to charge your Ally Boost Tokens faster. See the [Ally Boost page](https://github.com/thomeval/BandBoomBox/wiki/Ally-Boosts) for more information.    
