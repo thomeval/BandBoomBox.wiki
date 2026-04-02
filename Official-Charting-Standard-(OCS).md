@@ -153,6 +153,46 @@ In addition, the following guidelines are recommended:
  
 Note that a section that doesn't contain at least 8 notes is **not** eligible for a Section Bonus. These will be shown as *N/A* in the Results screen.
 
+## Recommended Difficulty Ratings
+
+The following table lists the recommended difficulty ratings for charts. This rating is primarily based on the chart's difficulty (Medium, Mild, Hard etc), and its average NPS (Notes Per Second), as displayed in-game and in the Chart Editor. For Extra charts, use whichever difficulty has the same number of buttons that the chart uses.
+
+Difficulty | Rating | Min NPS | Max NPS
+-- | -- | -- | --
+Beginner | 1 | 0.01 | 1.20
+  | 2 | 1.20 | 1.80
+  | 3 | 1.81 | 2.50
+  |   |   |  
+Medium | 2 | 1.00 | 1.30
+  | 3 | 1.30 | 1.55
+  | 4 | 1.56 | 1.90
+  | 5 | 1.91 | 2.30
+  | 6 | 2.31 | 3.00
+  |   |   |  
+Mild | 4 | 1.30 | 1.80
+  | 5 | 1.81 | 2.30
+  | 6 | 2.31 | 2.60
+  | 7 | 2.61 | 3.00
+  | 8 | 3.01 | 3.50
+  |   |   |  
+Hard | 6 | 1.60 | 2.00
+  | 7 | 2.00 | 2.60
+  | 8 | 2.60 | 2.90
+  | 9 | 2.91 | 3.30
+  | 10 | 3.31 | 3.70
+  | 11 | 3.70 | 4.50
+  | 12 | 4.51 | 5.10
+  | 13 | 5.11 | 5.70
+  |   |   |  
+Expert | 10 | 2.01 | 2.50
+  | 11 | 2.51 | 3.10
+  | 12 | 3.11 | 3.70
+  | 13 | 3.71 | 4.20
+  | 14 | 4.21 | 5.00
+  | 15 | 5.01 | 5.50
+  | 16 | 5.51 | 6.20
+  | 17 | 6.21 | 6.90
+
 ## Guidelines per Difficulty
 
 ### Beginner
