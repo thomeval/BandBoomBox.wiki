@@ -4,7 +4,7 @@ The **Turbo** mechanic in Band BoomBox gives you a significant advantage during 
 
 ## How it Works
 
-As you successfully hit notes during a song, you will build up Turbo energy in your **Energy Meter**, located one the left side of the Gameplay screen.
+As you successfully hit notes during a song, you will build up Turbo energy in your Energy Meter, located one the left side of the Gameplay screen.
 
 Turbo can be activated at any time during a song, provided that the Energy Meter is not empty, by pressing the Turbo button.
 - **Controller:** Mapped to Select.
