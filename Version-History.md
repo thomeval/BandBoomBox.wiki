@@ -6,6 +6,7 @@
 - Added page for Mild difficulty in How to Play screen
 - Although Ally Boosts are still not functional during Network games, they can now be accumulated. Each player's current Ally Boost tokens are now displayed on the Player list during gameplay.
 - Fixed canceling Rival selection in Player Join screen causing that player to leave entirely
+- Added one more secret code.
 
 ## v1.7.0
 - Replaced Goal Meter with Pace Display during gameplay. This shows the performance of each player relative to their goal, and their personal best for the current chart.
