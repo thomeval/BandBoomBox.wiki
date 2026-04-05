@@ -1,8 +1,11 @@
 ## v1.7.1
-- Fixed menu navigation interfering with rebinding keyboard controls on the Options screen
+- Fixed menu navigation interfering with rebinding keyboard controls on the Options screen.
 - Fixed ESC key not cancelling keyboard rebinding.
 - Increased the maximum number of keyboard bindings for each action to 3. Attempting to set more than this will now erase the oldest binding.
 - Fixed rival EXP bonuses not being awarded correctly during Network play, when a player's rival is playing with them.
+- Added page for Mild difficulty in How to Play screen
+- Although Ally Boosts are still not functional during Network games, they can now be accumulated. Each player's current Ally Boost tokens are now displayed on the Player list during gameplay.
+- Fixed canceling Rival selection in Player Join screen causing that player to leave entirely
 
 ## v1.7.0
 - Replaced Goal Meter with Pace Display during gameplay. This shows the performance of each player relative to their goal, and their personal best for the current chart.
