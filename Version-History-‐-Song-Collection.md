@@ -1,3 +1,8 @@
+## v6
+- This release introduces a new artist to the game (Daison)!
+  - Daison - Funk Emotions
+  - Daison - R3TROSP3CT
+
 ## v5
 - This release introduces a new artist to the game (Qloudpatch)!
   - Qloudpatch - Extraterrestrial Kobold from the Moon (thomeval + Geryon)
