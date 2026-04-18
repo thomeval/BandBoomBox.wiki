@@ -1,3 +1,6 @@
+## v7
+- Added one new song:
+  - Daison - Luminescent (2022 Rework)
 ## v6
 - This release introduces a new artist to the game (Daison)!
   - Daison - Funk Emotions
