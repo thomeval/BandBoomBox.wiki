@@ -1,4 +1,3 @@
-## Development
 Compiling Band BoomBox requires the following tools:
 
 - Unity 2022.3 LTS, which can be downloaded from here: https://unity.com/releases/editor/qa/lts-releases . The free Unity Personal Edition will suffice, but note that this will require a free Unity account.
