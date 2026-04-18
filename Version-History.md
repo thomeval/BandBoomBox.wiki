@@ -1,11 +1,11 @@
-## v1.7.1 (Unreleased)
+## v1.7.1
 - Fixed menu navigation interfering with rebinding keyboard controls on the Options screen.
 - Fixed ESC key not cancelling keyboard rebinding.
 - Increased the maximum number of keyboard bindings for each action to 3. Attempting to set more than this will now erase the oldest binding.
 - Fixed rival EXP bonuses not being awarded correctly during Network play, when a player's rival is playing with them.
 - Added page for Mild difficulty in How to Play screen
 - Although Ally Boosts are still not functional during Network games, they can now be accumulated. Each player's current Ally Boost tokens are now displayed on the Player list during gameplay.
-- Fixed canceling Rival selection in Player Join screen causing that player to leave entirely
+- Fixed canceling Rival selection in Player Join screen causing that player to leave entirely.
 - Added one more secret code.
 - Lane Order player option no longer requires a secret code to unlock.
 - Network Player screen can now display public (WAN) IP address as well as LAN IP addresses.
