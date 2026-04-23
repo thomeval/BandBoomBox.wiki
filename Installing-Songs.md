@@ -1,4 +1,4 @@
-The Band BoomBox Official Song Collection, as the name suggests, is a collection of free playable Band BoomBox songs, available as a free download from the official website. This is made possible thanks to the generous contribution of a number of song authors, and chart authors.
+The Band BoomBox Official Song Collection, as the name suggests, is a collection of playable Band BoomBox songs, available as a free download from the official website. This is made possible thanks to the generous contribution of a number of song authors, and chart authors.
 
 While it is not strictly necessary to install the Official Song Collection to play Band BoomBox, it is highly recommended, as it greatly expands the number of songs to play with, and is a great way to get started with the game.
 
