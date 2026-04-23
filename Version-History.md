@@ -1,3 +1,8 @@
+## v1.7.2 (Unreleased)
+- Added a confirmation subscreen to the Network Play screen when joining or hosting a Network game, allowing the players to confirm which controller (or keyboard) they want to use for Player 1. Fixes issues where the player would be forced to use the Keyboard, after using the Keyboard to enter settings on this screen.
+- Added "Website" option to the Main Menu, which opens the game's Github home page.
+- Significant changes to the game's documentation on the Wiki
+
 ## v1.7.1
 - Fixed menu navigation interfering with rebinding keyboard controls on the Options screen.
 - Fixed ESC key not cancelling keyboard rebinding.
