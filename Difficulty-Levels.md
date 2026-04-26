@@ -114,7 +114,7 @@ Unlike the other difficulty levels, Extra charts have no restrictions or standar
 
 ## Chart Groups
 
-Some songs feature multiple **chart groups**, which means they have multiple charts for the same difficulty level. This allows for:
+Some songs feature multiple *chart groups*, which means they have multiple charts for the same difficulty level. This allows for:
 - Different interpretations of the same song
 - Charts focused on cooperative multiplayer play
 - Varied chart styles (technical vs. flow-focused, etc.)
