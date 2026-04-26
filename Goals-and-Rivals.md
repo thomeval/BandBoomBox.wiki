@@ -1,8 +1,8 @@
-Goals and Rivals are optional personal challenge mechanics in Band BoomBox that let you measure your performance against three different benchmarks: your previous best score, another player's best score, a target grade of your choosing. These are configured before a song begins and are tracked live during gameplay via the *Pace Display*. All three of these benchmarks can be active simultaneously.
+Goals and Rivals are optional personal challenge mechanics in Band BoomBox that let you measure your performance against three different benchmarks: your previous best score (PB), another player's best score (RB), a target grade of your choosing. These are configured before a song begins and are tracked live during gameplay via the *Pace Display*. All three of these benchmarks can be active simultaneously.
 
 ## The Pace Display
 
-[Screenshot]
+![Pace Display Diagram](https://github.com/user-attachments/assets/86e5766b-4995-4498-a636-b304fe4e4f0c)
 
 The Pace Display is shown on your Note Highway during gameplay and gives you a real-time view of how your current performance compares to up to three benchmarks:
 
@@ -65,9 +65,9 @@ A Rival is another player profile whose best score is used as a live comparison 
 
 ### How Rivals Work During Gameplay
 
-When you confirm your difficulty on the **Difficulty Select** screen, the game looks up your rival's best score on the chosen chart and difficulty. That score is used as the *RB* baseline on the Pace Display.
+When you confirm your difficulty on the **Difficulty Select** screen, the game looks up your rival's best score on the chosen chart and difficulty. That score is used as the *RB (Rival's Best)* baseline on the Pace Display.
 
-If your rival has never played that chart, or if you have no rival set, the *RB* column will show `--`.
+If your rival has never played that chart, or if you have no rival set, the RB column will show `--`.
 
 ### Rival EXP Effects
 
