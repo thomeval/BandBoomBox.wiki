@@ -55,7 +55,7 @@ Mild difficulty introduces additional buttons while maintaining moderate complex
 - More button variety than Medium with 6 different inputs
 - Moderately complex patterns
 
-Don't be fooled by the name—Mild is actually more challenging than Medium!
+Don't be fooled by the name - Mild is actually more challenging than Medium!
 
 ### Hard
 
