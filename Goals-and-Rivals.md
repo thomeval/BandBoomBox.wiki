@@ -1,4 +1,4 @@
-Goals and Rivals are optional personal challenge mechanics in Band BoomBox that let you measure your performance against three different metrics: your previous best score, another player's best score, a target grade of your choosing. These are configured before a song begins and are tracked live during gameplay via the *Pace Display*.
+Goals and Rivals are optional personal challenge mechanics in Band BoomBox that let you measure your performance against three different benchmarks: your previous best score, another player's best score, a target grade of your choosing. These are configured before a song begins and are tracked live during gameplay via the *Pace Display*. All three of these benchmarks can be active simultaneously.
 
 ## The Pace Display
 
@@ -25,31 +25,30 @@ Goals and Rivals are independent of each other - you can use either, both, or ne
 
 ## Goals
 
-A Goal is a target grade you set for yourself. If you set a goal, the game will track whether you are on pace to achieve it and reward or penalize your experience gain at the end of the song based on the outcome.
+A Goal is a target grade you set for yourself. If you set a goal, the game will track whether you are on pace to achieve it and reward or penalize your experience gain at the end of the song based on the outcome. To set a goal, go to the Player Options screen before selecting a song, scroll to the `Goal` option, and press left or right to cycle through the available target grades. Alternatively, you can select `No Goal` to play without one. This selection will be saved to your profile and remain selected until you decide to change it.
 
-### Setting a Goal
+![Goal Player Option](https://github.com/user-attachments/assets/c21308fd-a482-4dde-bbde-6df40acb197e)
 
-On the *Player Options* screen before selecting a song, scroll to the **Goal** option and press left or right to cycle through the available target grades. Alternatively, you can select *No Goal* to play without one.
-
-[Screenshot]
+> NOTE: In multiplayer games, every player is free to select their own goal.
 
 ### Goal EXP Effects
 
 At the end of a song, your chosen goal will award you bonus experience points, with higher grades awarding a bigger bonus, *but only if you actually meet or exceed the target grade*. If, however, you fail to meet your goal, you will receive a significant EXP penalty instead.
 
-| Target Grade | EXP Bonus |
-|--------------|-----------|
-| D | ×1.00 (no bonus) |
-| D+ | ×1.02 |
-| C | ×1.05 |
-| C+ | ×1.07 |
-| B | ×1.10 |
-| B+ | ×1.15 |
-| A | ×1.20 |
-| A+ | ×1.30 |
-| S | ×1.40 |
-| S+ | ×1.45 |
-| SS / M | ×1.50 |
+| Target Grade | Requirement | EXP Bonus |
+|--------------|-----------|-----------|
+| D | 50% | x1.00 (no bonus) |
+| D+ | 55% | x1.02 |
+| C | 60% | x1.05 |
+| C+ | 65% | x1.07 |
+| B | 70% | x1.10 |
+| B+ | 75% | x1.15 |
+| A | 80% | x1.20 |
+| A+ | 85% | x1.30 |
+| S | 90% | x1.40 |
+| S+ | 93% | x1.45 |
+| SS | 96% | x1.50 | 
+| M | 98% | x1.50 |
 
 [Screenshot]
 
@@ -57,15 +56,12 @@ At the end of a song, your chosen goal will award you bonus experience points, w
 
 ## Rivals
 
-A Rival is another player profile whose best score is used as a live comparison target during gameplay. Competing against a rival also influences the EXP you earn at the end of a song.
+A Rival is another player profile whose best score is used as a live comparison target during gameplay. Competing against a rival also influences the EXP you earn at the end of a song. To set a rival, go to the Player Options screen before selecting a song, then choose `Select Rival` to open the Rival Select screen. From there, pick any profile from the list, or choose `No Rival` to play without one. Your selected rival is saved to your profile and will be used automatically in future sessions until you decide to change it.
 
-### Setting a Rival
-
-On the *Player Options* screen before selecting a song, choose *Select Rival* to open the Rival Select screen. From there, pick any profile from the list, or choose *No Rival* to play without one.
+![Rival Player Option](https://github.com/user-attachments/assets/fae67fec-f84c-4bbe-ad1c-a328c611dc3a)
 
 > **Note:** You cannot select your own profile as a rival.
 
-Your selected rival is saved to your profile and will be used automatically in future sessions until you change it.
 
 ### How Rivals Work During Gameplay
 
@@ -80,7 +76,6 @@ At the end of a song, beating (or losing to) your rival affects the experience y
 When playing a game together with your rival (either locally or in a Network game), your individual score is compared to your rival's score, *regardless of which difficulty they are playing on*. The higher percentage is declared the winner.
 
 When playing a game without your rival present, but with a rival set, your score is compared to your rival's stored best score on the same chart and difficulty. The higher percentage is declared the winner.
-
 
 | Outcome | EXP Modifier |
 |---------|-------------|
