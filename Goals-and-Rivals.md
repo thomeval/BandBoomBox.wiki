@@ -50,8 +50,6 @@ At the end of a song, your chosen goal will award you bonus experience points, w
 | SS | 96% | x1.50 | 
 | M | 98% | x1.50 |
 
-[Screenshot]
-
 ---
 
 ## Rivals
