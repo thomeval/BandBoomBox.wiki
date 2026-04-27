@@ -63,7 +63,7 @@ A Rival is another player profile whose best score is used as a live comparison 
 
 ### How Rivals Work During Gameplay
 
-When you confirm your difficulty on the **Difficulty Select** screen, the game looks up your rival's best score on the chosen chart and difficulty. That score is used as the *RB (Rival's Best)* baseline on the Pace Display.
+When you confirm your difficulty on the Difficulty Select screen, the game looks up your rival's best score on the chosen chart and difficulty. That score is used as the *RB (Rival Best)* baseline on the Pace Display.
 
 If your rival has never played that chart, or if you have no rival set, the RB column will show `--`.
 
