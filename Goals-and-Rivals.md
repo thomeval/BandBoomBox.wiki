@@ -79,9 +79,9 @@ When playing a game without your rival present, but with a rival set, your score
 |---------|-------------|
 | No rival set | No change |
 | No rival score available | No change |
-| Rival defeated | Bonus EXP (scales with rival's grade; up to ×1.50) |
+| Rival defeated | Bonus EXP (scales with rival's grade; up to x1.50) |
 | Tied with rival | Same bonus as defeating them |
-| Rival victorious | ×0.95 (-5% penalty) |
+| Rival victorious | x0.95 (-5% penalty) |
 
 > **Note:** that the bonus for defeating a rival scales with the rival's score grade. The higher the grade your rival achieved, the more EXP you earn for beating them. In addition, if your rival is currently playing with you, the bonus for defeating them is doubled compared to when you beat their stored high score without them present.
 
