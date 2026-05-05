@@ -14,7 +14,7 @@ Opens the rival selection screen, where you can choose another player's profile 
 
 ## Scroll Speed
 
-Controls how fast notes scroll down your Note Highway during gameplay. Higher values mean notes travel faster, giving you less time to react but also more visual space between notes. The default scroll speed is 500.
+Controls how fast notes scroll down your Note Highway during gameplay. Higher values mean notes travel faster, giving you less time to react in exchange for more visual space between notes. The default scroll speed is 500.
 
 ## Timing Display
 
@@ -47,7 +47,7 @@ See the [Goals and Rivals](Goals-and-Rivals) page for full details on how goals 
 
 Controls whether an audible sound effect is played when you press the wrong button during gameplay (in other words, `WRONG` judgements). Set this to Off if you prefer a quieter experience or find the sound distracting.
 
-- On (default) - A sound effect plays on each miss or wrong press.
+- On (default) - A sound effect plays on each wrong press.
 - Off - No sound effect is played on mistakes.
 
 > **NOTE:** To change the volume of the mistake sound effect without disabling it entirely, adjust the "Mistake Sfx Volume" option in the Audio Options menu.
