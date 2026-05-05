@@ -2,6 +2,8 @@ Before heading into Song Select, each player can configure a range of personal o
 
 Use Left and Right on the menu to cycle through the available values for each option. Some options open a separate screen when selected.
 
+![Player Join Options](https://github.com/user-attachments/assets/f9884bc9-09ac-4ac4-b5ca-96c444f81eae)
+
 ## Select Profile
 
 Opens the profile selection screen, where you can load an existing saved profile or continue as a guest. Selecting a profile restores all of your saved settings, your personal best scores, your chosen rival, and your accumulated experience.
@@ -30,6 +32,8 @@ Controls the text labels printed on the face of each note button. This is a visu
 | 8BitDo | Usually BAYX, but varies by model |
 | Keyboard | WASD, when using default controls |
 | Others | Arrows or None |
+
+![Note Labels Examples](https://github.com/user-attachments/assets/54d1c276-63a0-436a-b17c-734808dd85c5)
 
 > **NOTE:** The game will attempt to automatically detect your controller type and set the Note Labels option to the recommended setting for that controller, but this will fail for unrecognized controllers, or when using controller remapping software such as Steam Input. In these cases, it will be necessary to override the chosen setting manually.
 
