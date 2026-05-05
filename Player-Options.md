@@ -67,7 +67,7 @@ See the [Turbo](Turbo) page for more information on how Turbo works.
 
 This controls how you participate in the Ally Boost cooperative mechanic during multiplayer sessions. This option has no effect in single-player games.
 
-See the [Ally Boost](Ally-Boost) page for full details on how Ally Boost works.
+See the [Ally Boosts](Ally-Boosts) page for full details on how Ally Boost works.
 
 ## Lane Order
 
