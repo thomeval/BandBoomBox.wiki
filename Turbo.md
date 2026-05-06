@@ -16,7 +16,7 @@ Instead of activating Turbo manually, it is also possible to have Turbo automati
 
 > **NOTE:** Even with Auto Turbo enabled, you can still manually activate or deactivate Turbo at any time by pressing the Turbo button.
 
-*Note: Auto Turbo is enabled by default for new player profiles as well as guests.* You can toggle the Auto Turbo setting on the Player Join screen. Look for the "Auto Turbo" option to switch it "On" or "Off" depending on your preference.
+> **NOTE:** Auto Turbo is enabled by default for new player profiles as well as guests. You can toggle the Auto Turbo setting on the Player Join screen. Look for the "Auto Turbo" option to switch it "On" or "Off" depending on your preference.
 
 ### Benefits of Turbo
 
