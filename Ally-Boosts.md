@@ -21,7 +21,7 @@ Your current Ally Boost progress and available Boost Tokens are displayed at the
 
 ### Using Boosts
 
-Ally Boosts are used automatically—you don't need to press any special buttons to activate them. When a teammate is about to get a Cool judgment (a slightly mistimed hit), the game will automatically consume one Ally Boost token from another player, if one is available. 
+Ally Boosts are used automatically - you don't need to press any special buttons to activate them. When a player is about to get a Cool judgment (a slightly mistimed hit), the game will automatically consume one Ally Boost token from another player, if one is available. 
 Note that you *cannot* use your own accumulated Ally Boost Tokens - only those provided by your teammates are available to you.
 
 ### Effects of Ally Boost
