@@ -7,7 +7,7 @@ The collection is provided as a .zip archive, which contains a "Songs" folder wi
 
 ## Installing the Song Collections
 
-*NOTE: The instructions below apply both to installing the Official Song Collection, as well as any other custom song collections from other sources.*
+> **NOTE:** The instructions below apply both to installing the Official Song Collection, as well as any other custom song collections from other sources.
 
 To install additional songs to Band BoomBox, first extract the archive using any compatible application, then copy the contained "Songs" folder to one of the supported locations. Band BoomBox supports loading songs from three different locations:
 
@@ -19,9 +19,9 @@ See the sections below for detailed instructions on how to install to these loca
 
 Note that the Official Song Collection will typically receive updates from time to time. To update an existing song installation with a newer version, simply extract and copy the "Songs" folder over the existing one, overwriting any existing files.
 
-*NOTE: Although having songs in more than one of the above locations will work as expected, be sure to avoid having duplicate copies of the same song installed in different folders. Doing this will result in the game only loading one copy of each duplicate song, which may result in inconsistent and unexpected behaviour.*
+> **NOTE:** Although having songs in more than one of the above locations will work as expected, be sure to avoid having duplicate copies of the same song installed in different folders. Doing this will result in the game only loading one copy of each duplicate song, which may result in inconsistent and unexpected behaviour.
 
-*NOTE: The game scans the above song folders when starting up. When adding new songs, make sure that you close the game and restart it for any changes to take effect.*
+> **NOTE:** The game scans the above song folders when starting up. When adding new songs, make sure that you close the game and restart it for any changes to take effect.
 
 ## Method 1: Installing to the Save Data folder
 First, make sure that you have run Band BoomBox at least once, as the Save Data folder is created when the game starts up.
@@ -36,7 +36,7 @@ Alternatively, to access this folder easily, go to the Options screen while the 
 
 Copy the Songs folder in the .zip archive to this folder. If a Songs folder already exists here, overwrite any existing files.
 
-*NOTE: On Windows 11, this folder is synced to Microsoft Onedrive's cloud service by default unless you have manually opted out. If you're currently using Onedrive, it is not recommended to install a large number of custom songs to this location, as it will count towards your Onedrive usage quota.*
+> **NOTE:** On Windows 11, this folder is synced to Microsoft Onedrive's cloud service by default unless you have manually opted out. If you're currently using Onedrive, it is not recommended to install a large number of custom songs to this location, as it will count towards your Onedrive usage quota.
 
 ## Method 2: Installing to the game install folder
 The default Songs folder for the install folder is located at:
@@ -47,7 +47,8 @@ Where `[Installed Folder]` refers to the folder that the game itself was install
 Copy the Songs folder in the .zip archive to this folder. There should already be a Songs folder in this location, as this is where the songs bundled with the game are stored. Overwrite any existing files.
 
 ## Method 3: Installing to a custom folder
-*NOTE: This method is not recommended for novice users, as it requires editing a configuration file. If you are not comfortable with this, please use one of the other two methods above.*
+
+> **NOTE:** This method is not recommended for novice users, as it requires editing a configuration file. If you are not comfortable with this, please use one of the other two methods above.*
 
 First, make sure that you have run Band BoomBox at least once, as the Save Data folder is created when the game starts up.
 
