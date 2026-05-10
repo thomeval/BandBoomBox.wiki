@@ -1,3 +1,7 @@
+## v8
+- Added one new song, charted by Geryon:
+  - Daison - Risen
+
 ## v7
 - Added one new song:
   - Daison - Luminescent (2022 Rework)
