@@ -48,7 +48,7 @@ Copy the Songs folder in the .zip archive to this folder. There should already b
 
 ## Method 3: Installing to a custom folder
 
-> **NOTE:** This method is not recommended for novice users, as it requires editing a configuration file. If you are not comfortable with this, please use one of the other two methods above.*
+> **NOTE:** This method is not recommended for novice users, as it requires editing a configuration file. If you are not comfortable with this, please use one of the other two methods above.
 
 First, make sure that you have run Band BoomBox at least once, as the Save Data folder is created when the game starts up.
 
