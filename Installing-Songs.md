@@ -42,7 +42,7 @@ Copy the Songs folder in the .zip archive to this folder. If a Songs folder alre
 The default Songs folder for the install folder is located at:
 `[Installed Folder]\Band BoomBox_Data\StreamingAssets\Songs`
 
-Where `[Installed Folder]` refers to the folder that the game itself was installed to (the one that contains Band BoomBox.exe).
+Where `[Installed Folder]` refers to the folder that the game itself was installed to (the one that contains `Band BoomBox.exe`).
 
 Copy the Songs folder in the .zip archive to this folder. There should already be a Songs folder in this location, as this is where the songs bundled with the game are stored. Overwrite any existing files.
 
