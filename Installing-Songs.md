@@ -72,5 +72,5 @@ Note that each entry in this list must be surrounded with "", and separated with
 
 Once you're finished editing the file, save your changes, and then copy the Songs folder in the .zip archive to the folder you specified.
 
-There is no limit to the number of custom song folder that can be added to this list - add as many as you like. The game will scan all of them for songs when starting up.
+There is no limit to the number of custom song folders that can be added to this list - add as many as you like. The game will scan all of them for songs when starting up.
 
