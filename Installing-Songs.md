@@ -60,7 +60,7 @@ On Linux, this folder is located at:
 
 Alternatively, to access this folder easily, go to the Options screen while the game is running, and select Advanced -> Open Save Data Folder.
 
-Open the `Settings.json` file contained in this folder with any text editor. Look for the `SongFolders` section, and add your desired custom folder to that section. For example:
+Open the `Settings.json` file contained in this folder with any text editor, such as Notepad. Look for the `SongFolders` section, and add your desired custom folder to that section. For example:
 
     "SongFolders": [
         "%StreamingAssetsFolder%/Songs",
