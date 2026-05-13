@@ -1,3 +1,6 @@
+## v1.7.3 (Unreleased)
+- Added a special ending screen, shown to those players that manage to reach the maximum experience level (50).
+
 ## v1.7.2
 - Ally Boosts are now fully functional in Network games!
 - Added a confirmation subscreen to the Network Play screen when joining or hosting a Network game, allowing the players to confirm which controller (or keyboard) they want to use for Player 1. Fixes issues where the player would be forced to use the Keyboard, after using the Keyboard to enter settings on this screen.
