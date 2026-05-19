@@ -71,7 +71,7 @@ If your rival has never played that chart, or if you have no rival set, the RB c
 
 At the end of a song, beating (or losing to) your rival affects the experience you earn. However, this works differently depending on whether your rival is currently playing with you or not.
 
-When playing a game together with your rival (either locally or in a Network game), your individual score is compared to your rival's score, *regardless of which difficulty they are playing on*. The higher percentage is declared the winner.
+When playing a game together with your rival (either locally or in a Network game), your individual score percentage is compared to your rival's score percentage, *regardless of which difficulty they are playing on*. The higher percentage is declared the winner.
 
 When playing a game without your rival present, but with a rival set, your score is compared to your rival's stored best score on the same chart and difficulty. The higher percentage is declared the winner.
 
