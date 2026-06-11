@@ -24,4 +24,4 @@ The main benefit of using Turbo is a significantly increased momentum gain, allo
 
 Turbo also unlocks the ability to earn *Crit Hits* while active. These demand even tighter timing precision than Perfect hits, and provide even more momentum for being exactly on the beat. In addition, Crit Hits also provide more Ally Boost ticks than Perfect hits, allowing you to generate Ally Boost Tokens faster than normal.
 
->**Note:** Turbo does not have any impact on competitive play or your individual score. It only benefits the collective team score and multipliers.
+>**NOTE:** Turbo does not have any impact on competitive play or your individual score. It only benefits the collective team score and multipliers.
