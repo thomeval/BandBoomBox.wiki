@@ -117,6 +117,8 @@ This guideline generally applies to all difficulties. However, there are several
 
 * When there is a large gap between two different notes on the same lane.
 
+* Double notes (notes on two lanes at the same time) inevitably involve One Hand Tapping with the notes just before and after them, which is acceptable. However, consider using One Button Tapping in such cases instead to make them easier to hit, especially on lower difficulties.
+
 * On Expert difficulty, alternating between LB and RB notes is acceptable, since these notes are not played with the same hand:
 
 ![BandBoomBox_OneHandTapping_Expert](https://github.com/thomeval/BandBoomBox/assets/11618454/29d3f6f4-f3dd-4a0c-a9f4-08cd5f6659f3)
