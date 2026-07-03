@@ -1,5 +1,8 @@
-## v1.7.3 (Unreleased)
-- Added a special ending screen, shown to those players that manage to reach the maximum experience level (50).
+## v1.7.3
+- Added a special ending screen, shown to those players that manage to reach the maximum experience level (50). Once shown, this screen can be accessed later from the Options menu.
+- Added support for marking songs as favourites. Each player has their own list of favourites, which can be added to or removed from in the Song Select Screen.
+- Song list in the Song Select screen now displays songs with issues with a different text colour.
+- ACE: Exiting now returns to the chart list, instead of the Editor main menu.
 
 ## v1.7.2
 - Ally Boosts are now fully functional in Network games!
