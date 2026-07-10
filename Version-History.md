@@ -1,3 +1,9 @@
+## v1.7.4 (Unreleased)
+- Fixed NPS graph being incorrect during gameplay and in Editor when a song chart contains empty regions.
+- Added Auto Difficulty option to chart list in Editor, which automatically populates suggested difficulty ratings for all charts based on Trimmed Average NPS.
+- Added background to Credits screen, and refactored the song credits to populate from a JSON file instead of being hard-coded.
+- ACE: Added "Note Clap" feature, which plays a clap sound effect for every note during playback, to assist with timing.
+
 ## v1.7.3
 - Added a special ending screen, shown to those players that manage to reach the maximum experience level (50). Once shown, this screen can be accessed later from the Options menu.
 - Added support for marking songs as favourites. Each player has their own list of favourites, which can be added to or removed from in the Song Select Screen.
