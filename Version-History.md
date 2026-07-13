@@ -1,4 +1,5 @@
 ## v1.7.4 (Unreleased)
+- Song favourites are now supported in Network Games. During a Network game, the song list will now show favourites for local players as well as remote players.
 - Fixed NPS graph being incorrect during gameplay and in Editor when a song chart contains empty regions.
 - Added Auto Difficulty option to chart list in Editor, which automatically populates suggested difficulty ratings for all charts based on Trimmed Average NPS.
 - Added background to Credits screen, and refactored the song credits to populate from a JSON file instead of being hard-coded.
