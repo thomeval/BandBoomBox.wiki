@@ -1,9 +1,11 @@
 ## v1.7.4 (Unreleased)
-- Song favourites are now supported in Network Games. During a Network game, the song list will now show favourites for local players as well as remote players.
+- Song favourites are now supported in Network Games! During a Network game, the song list will now show favourites for local players as well as remote players.
 - Fixed NPS graph being incorrect during gameplay and in Editor when a song chart contains empty regions.
 - Added Auto Difficulty option to chart list in Editor, which automatically populates suggested difficulty ratings for all charts based on Trimmed Average NPS.
 - Added background to Credits screen, and refactored the song credits to populate from a JSON file instead of being hard-coded.
-- ACE: Added "Note Clap" feature, which plays a clap sound effect for every note during playback, to assist with timing.
+- Fixed incorrect ordering of difficulties on Song Select screen, when a song has all seven difficulties.
+- Song issues are now displayed on the Difficulty Select screen, if applicable.
+- ACE: Added "Note Clap" feature, which plays a clap sound effect for every note during playback, to assist with timing. The timing of the sound effect can be adjusted by changing its offset in the Editor Options menu.
 
 ## v1.7.3
 - Added a special ending screen, shown to those players that manage to reach the maximum experience level (50). Once shown, this screen can be accessed later from the Options menu.
