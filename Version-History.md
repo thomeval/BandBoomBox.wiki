@@ -1,4 +1,5 @@
-## v1.7.4 (Unreleased)
+## v1.7.4
+- Band BoomBox is now available as a "Full" download, which contains the Official Song Collection bundled with the game. Note that players updating from older versions are encouraged to keep using the separate downloads instead, in order to avoid issues that can occur when having duplicate songs in different song folders.
 - Song favourites are now supported in Network Games! During a Network game, the song list will now show favourites for local players as well as remote players.
 - Fixed NPS graph being incorrect during gameplay and in Editor when a song chart contains empty regions.
 - Added Auto Difficulty option to chart list in Editor, which automatically populates suggested difficulty ratings for all charts based on Trimmed Average NPS.
