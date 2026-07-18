@@ -1,8 +1,8 @@
 ## v9
 - This release introduces a new artist to the game (Sanxion7)!
- - Sanxion7 - EternuS
- - Sanxion7 - Last Day Alive (Geryon)
- - Sanxion7 - Terminal
+  - Sanxion7 - EternuS
+  - Sanxion7 - Last Day Alive (Geryon)
+  - Sanxion7 - Terminal
 
 ## v8
 - Added one new song, charted by Geryon:
