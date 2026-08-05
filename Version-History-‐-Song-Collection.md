@@ -1,3 +1,8 @@
+## v10
+- Added two more songs, by Sanxion7:
+  - Sanxion7 - Concerto (thomeval)
+  - Sanxion7 - Rainspark (Geryon)
+
 ## v9
 - This release introduces a new artist to the game (Sanxion7)!
   - Sanxion7 - EternuS
