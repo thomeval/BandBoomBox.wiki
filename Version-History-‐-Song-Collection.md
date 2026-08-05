@@ -1,3 +1,9 @@
+## v11 (Unreleased)
+- Added one more song, by Sanxion7:
+  - Sanxion7 - Gargoyle (thomeval vs Geryon)
+
+This release brings the total number of songs in the Official Song Collection to 20!
+
 ## v10
 - Added two more songs, by Sanxion7:
   - Sanxion7 - Concerto (thomeval)
