@@ -1,4 +1,4 @@
-## v11 (Unreleased)
+## v11
 - Added one more song, by Sanxion7:
   - Sanxion7 - Gargoyle (thomeval vs Geryon)
 
