@@ -1,3 +1,10 @@
+## v1.8.0 (Unreleased)
+- Added Autoplay feature, which can be enabled per-player, allowing players to play with bots if desired. Note that doing so will prevent both individual and team high scores from being saved. Autoplay players are identified with a red text colour wherever their player names are shown.
+- Added option to allow or disallow Autoplay during Network Games.
+- Added three indicator icons to the currently selected song in the Song Select screen: "New" (shown if song has no team high score), "Multi" (shown if song has multiple chart groups), "Broken" (shown if song has failed to load).
+- Tweaked individual high scores to favour Perf Points instead of Perf Percent (useful if a chart is modified to have more notes)
+- ACE: Improved Clamp Notes to Current Difficulty transform option, especially to Mild (avoids excessive Down or A Notes)
+
 ## v1.7.4
 - Band BoomBox is now available as a "Full" download, which contains the Official Song Collection bundled with the game. Note that players updating from older versions are encouraged to keep using the separate downloads instead, in order to avoid issues that can occur when having duplicate songs in different song folders.
 - Song favourites are now supported in Network Games! During a Network game, the song list will now show favourites for local players as well as remote players.
