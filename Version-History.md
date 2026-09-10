@@ -3,6 +3,8 @@
 - Added option to allow or disallow Autoplay during Network Games.
 - Added three indicator icons to the currently selected song in the Song Select screen: "New" (shown if song has no team high score), "Multi" (shown if song has multiple chart groups), "Broken" (shown if song has failed to load).
 - Tweaked individual high scores to favour Performance Points instead of Performance Percent (useful if a chart is modified to have more notes after a high score is saved)
+- Fixed menu item display issue when changing chart groups in Difficulty Select Screen.
+- Fixed menu scrolling incorrectly when it is scaled down (typically when more than 4 players are present).
 - ACE: Improved Clamp Notes to Current Difficulty transform option, especially to Mild (avoids excessive Down or A Notes)
 
 ## v1.7.4
