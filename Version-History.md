@@ -2,7 +2,7 @@
 - Added Autoplay feature, which can be enabled per-player, allowing players to play with bots if desired. Note that doing so will prevent both individual and team high scores from being saved. Autoplay players are identified with a red text colour wherever their player names are shown.
 - Added option to allow or disallow Autoplay during Network Games.
 - Added three indicator icons to the currently selected song in the Song Select screen: "New" (shown if song has no team high score), "Multi" (shown if song has multiple chart groups), "Broken" (shown if song has failed to load).
-- Tweaked individual high scores to favour Perf Points instead of Perf Percent (useful if a chart is modified to have more notes)
+- Tweaked individual high scores to favour Performance Points instead of Performance Percent (useful if a chart is modified to have more notes after a high score is saved)
 - ACE: Improved Clamp Notes to Current Difficulty transform option, especially to Mild (avoids excessive Down or A Notes)
 
 ## v1.7.4
