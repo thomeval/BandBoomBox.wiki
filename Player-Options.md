@@ -94,7 +94,7 @@ This option increases the note scroll speed dynamically based on the current sco
 
 Controls the thresholds used to grade your performance at the end of each song section, which affects section bonuses. A stricter setting requires a higher hit accuracy to achieve the same section grades.
 
-- Off — Section bonuses are disabled entirely.
-- Normal (default) — Standard grade thresholds are used (90% = "Superb", etc).
-- Strict — Stricter grade thresholds are used (95% = "Superb", etc), making it more difficult to earn section bonuses.
+- Off - Section bonuses are disabled entirely.
+- Normal (default) - Standard grade thresholds are used (90% = "Superb", etc).
+- Strict - Stricter grade thresholds are used (95% = "Superb", etc), making it more difficult to earn section bonuses.
 
