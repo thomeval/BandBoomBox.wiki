@@ -4,7 +4,7 @@ The **.sjson** (Song JSON) file format is used by Band BoomBox to store song met
 
 ## File Location and Naming
 
-Each song in Band BoomBox resides in its own folder within a supported `Songs` directory (such as `StreamingAssets/Songs/<author>/<song_name>/`). A typical song folder contains:
+Each song in Band BoomBox resides in a subfolder within a configured `Songs` directory (such as `StreamingAssets/Songs/<artist>/`). A typical song folder contains the following files for each song:
 
 - **`<SongName>.sjson`**: The song data file containing chart and timing information.
 - **`<AudioFile>.ogg`** (or `.wav` / `.mp3` /`.flac`): The audio track.
