@@ -47,7 +47,7 @@ At the root level, an `.sjson` file is a single JSON object with the following t
 
 | Field | Type | Description |
 |---|---|---|
-| `ID` | string | A unique identifier (UUID/GUID string) for the song. Automatically set the Song Editor when a song is first created. |
+| `ID` | string | A unique identifier (UUID/GUID string) for the song. Automatically set by the Song Editor when a song is first created. |
 | `Version` | integer | The version of the song. Increment this to reset individual and team high scores if the song receives significant changes later on.|
 | `Title` | string | The display title of the song (e.g., `"Lightseeker"`). |
 | `Subtitle` | string | Optional subtitle or remix detail (e.g., `"Band Version"` or `""`). |
