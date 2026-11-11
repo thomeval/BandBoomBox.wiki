@@ -1,3 +1,11 @@
+## v1.8.1 (Unreleased)
+- ACE: Added an AutoFill option to the Modify menu, which clears the currently selected region and populates it with generated note patterns. Two patterns are available: Beginner and Medium.
+- Song Editor: The Auto Difficulty option in the Charts list now supports Extra difficulty charts. These will be evaluated using either the Hard or Expert table, depending on whether they use the top lane.
+- Song Editor: Allow entering 2 decimal points for BPM. Note that 1 decimal point is still displayed on the Song Select Screen, which will be rounded off as needed.
+- Multiplier meter now updates faster when above 20x.
+- Fixed Autoplay not working at all for Beginner charts, and causing issues for other autoplay players when a Beginner player is present.
+- Added documentation for the .sjson file format.
+
 ## v1.8.0
 - Added Autoplay feature, which can be enabled per-player, allowing players to play with bots if desired. Note that doing so will prevent both individual and team high scores from being saved. Autoplay players are identified with a red text colour wherever their player names are shown.
 - Added option to allow or disallow Autoplay during Network Games.
