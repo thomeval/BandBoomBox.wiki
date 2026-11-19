@@ -70,7 +70,7 @@ At the root level, an `.sjson` file is a single JSON object with the following t
 
 ### Sections
 
-`Sections` is a JSON object mapping beat positions (as numeric strings) to section names. These section names are displayed in-game during gameplay, as well as in the Chart Editor. See ![Official Charting Standard] for more details on adding Sections.
+`Sections` is a JSON object mapping beat positions (as numeric strings) to section names. These section names are displayed in-game during gameplay, as well as in the Chart Editor. See [Official Charting Standard (OCS)](https://github.com/thomeval/BandBoomBox/wiki/Official-Charting-Standard-(OCS)) for more details on adding Sections.
 
 Example from *Lightseeker*:
 ```json
