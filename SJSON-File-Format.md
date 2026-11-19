@@ -1,4 +1,4 @@
-The **.sjson** (Song JSON) file format is used by Band BoomBox to store song metadata, audio timing information, section markers, and chart note data. Although `.sjson` uses a custom file extension, files are standard JSON documents. They can be read, created, edited, and validated using any standard JSON tool, library, or text editor. However, when creating custom songs, this is generally not necessary, as the Band BoomBox includes full song editing functionality.
+The **.sjson** (Song JSON) file format is used by Band BoomBox to store song metadata, audio timing information, section markers, and chart note data. Although `.sjson` uses a custom file extension, these files are standard JSON documents. They can be read, created, edited, and validated using any standard JSON tool, library, or text editor. However, when creating custom songs, this is generally not necessary, as the Band BoomBox includes full song editing functionality.
 
 ---
 
