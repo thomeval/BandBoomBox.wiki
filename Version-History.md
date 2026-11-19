@@ -1,4 +1,4 @@
-## v1.8.1 (Unreleased)
+## v1.8.1
 - ACE: Added an AutoFill option to the Modify menu, which clears the currently selected region and populates it with generated note patterns. Three patterns are available: Beginner, Medium 4ths, and Mild 4ths.
 - ACE: Expand to Expert transform will no longer move notes to the inside of Hold notes on the top lane.
 - Song Editor: The Auto Difficulty option in the Charts list now supports Extra difficulty charts. These will be evaluated using either the Hard or Expert table, depending on whether they use the top lane.
