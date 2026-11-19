@@ -52,8 +52,8 @@ At the root level, an `.sjson` file is a single JSON object with the following t
 | `Title` | string | The display title of the song (e.g., `"Lightseeker"`). |
 | `Subtitle` | string | Optional subtitle or remix detail (e.g., `"Band Version"` or `""`). |
 | `Artist` | string | Name of the song's musical artist/creator (e.g., `"thomeval"`). |
-| `ChartAuthor` | string | Name of the chart creator who mapped the note notes for Band BoomBox. |
-| `Issues` | string | Optional notes regarding chart/audio issues or maintainer comments. |
+| `ChartAuthor` | string | Name of the chart creator who mapped the playable notes for Band BoomBox. |
+| `Issues` | string | Optional notes regarding chart/audio issues or maintainer comments. Displayed on the Song Select and Difficulty Select screens if not blank. |
 | `Url` | string | Optional URL link to the artist or song source page. |
 
 ### Audio and Timing Properties
