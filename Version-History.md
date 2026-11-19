@@ -1,5 +1,5 @@
 ## v1.8.1
-- ACE: Added an AutoFill option to the Modify menu, which clears the currently selected region and populates it with generated note patterns. Three patterns are available: Beginner, Medium 4ths, and Mild 4ths.
+- ACE: Added an AutoFill option to the Modify menu, which clears the currently selected region and populates it with generated note patterns. Four patterns are available: Beginner, Medium 4ths, Mild 4ths and Hard 4ths.
 - ACE: Expand to Expert transform will no longer move notes to the inside of Hold notes on the top lane.
 - Song Editor: The Auto Difficulty option in the Charts list now supports Extra difficulty charts. These will be evaluated using either the Hard or Expert table, depending on whether they use the top lane.
 - Song Editor: Allow entering 2 decimal points for BPM. Note that 1 decimal point is still displayed on the Song Select Screen, which will be rounded off as needed.
@@ -7,6 +7,7 @@
 - Fixed Autoplay not working at all for Beginner charts, and causing issues for other Autoplay players when a Beginner player is present.
 - When using Autoplay, individual scores are no longer considered invalid for non-Autoplay players in the same session, provided that they have Ally Boosts turned off.
 - Added documentation for the .sjson file format.
+- Fixed "ChartGroups" and "IsMultiGroup" properties being incorrectly saved to .sjson files despite being read-only.
 
 ## v1.8.0
 - Added Autoplay feature, which can be enabled per-player, allowing players to play with bots if desired. Note that doing so will prevent both individual and team high scores from being saved. Autoplay players are identified with a red text colour wherever their player names are shown.
