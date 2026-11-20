@@ -2,7 +2,7 @@
 
 In Band BoomBox chart composition, *One Hand Tapping* refers to placing multiple consecutive notes within the same lane, forcing the player to hit a sequence of notes using only one hand while the other hand remains idle. When composing custom charts, One Hand Tapping should generally be avoided. This page explains in detail what One Hand Tapping is, how to avoid it, as well as exceptions where it is considered acceptable.
 
-> Unless noted otherwise, everything written on this page is considered part of the Official Charting Standard (see [this page]() ), and should be followed when charting notes that use this standard. For custom charts not using this standard, feel free to experiment and treat the concepts here as suggestions instead.
+> Unless noted otherwise, everything written on this page is considered part of the Official Charting Standard (see [this page](../Official-Charting-Standard-(OCS)) ), and should be followed when charting notes that use this standard. For custom charts not using this standard, feel free to experiment and treat the concepts here as suggestions instead.
 
 ---
 
@@ -24,7 +24,7 @@ This forces the player to make multiple quick movements with the same hand, whic
 
 ![Example 2](Img/OneHandTapping/OHT-BadFixed.jpg)
 
-**NOTE: There are several exceptions to this rule. See the Exceptions section below.**
+> **NOTE: There are several exceptions to this rule. See the Exceptions section below.**
 
 ---
 
@@ -49,9 +49,7 @@ When charting an Extra difficulty chart, following the Official Charting Standar
 
 ### Holds
 
-[Todo]
-
-All three of these examples are correct:
+When a note sequence involves holds, determining which lane to use for the next note directly after a hold ends can be tricky. As a general rule, ignore the Hold Release note, and consider the note preceding it (which might be the beginning of the Hold note itself). The next note should be placed on a different lane. All three of these examples are correct:
 
 ![Example 7](Img/OneHandTapping/OHT-Hold-Example1.jpg) <br/>
 
@@ -64,15 +62,15 @@ All three of these examples are correct:
 
 ## Exceptions
 
-While One Hand Tapping (consecutive *different* notes in the same lane) should generally be avoided when composing a standard chart, there are specific exceptions to this rule where single-lane patterns are acceptable or even encouraged:
+While One Hand Tapping should generally be avoided when composing a standard chart, there are specific exceptions to this rule where single-lane patterns are acceptable or even encouraged:
 
 ### 1. One Button Tapping (Repeated Notes)
 
-**One Button Tapping** refers to patterns where the **exact same note** is repeated multiple times in succession. For example:
+*One Button Tapping* refers to patterns where the **exact same note** is repeated multiple times in succession. For example:
 
 ![Example 10](Img/OneHandTapping/OHT-Basic.jpg)
 
-Unlike One Hand Tapping across multiple different buttons, repeating the same note does not require the player's thumb to reposition across the controller. The player can comfortably maintain their thumb on the exact same button and tap along with the rhythm. One Button Tapping is especially useful on lower difficulty levels such as Medium, which utilize a limited set of buttons. This allows for a greater variety of note patterns, while also being relatively simple for novice players to play.
+Unlike One Hand Tapping across multiple different buttons, repeating the same note does not require the player's thumb to reposition across the controller, and are therefore safe to use in a standard chart. The player can comfortably maintain their thumb on the exact same button and tap along with the rhythm. One Button Tapping is especially useful on lower difficulty levels such as Medium, which utilize a limited set of buttons. This allows for a greater variety of note patterns, while also being relatively simple for novice players to play.
 
 ![Example 11](Img/OneHandTapping/OHT-Medium.jpg)
 
@@ -99,14 +97,14 @@ A double note occupies both available lanes simultaneously. Consequently, regard
 ![Example 15](Img/OneHandTapping/OHT-Double-2Lane.jpg)
 
 #### In 3-Lane Charts
-Because three lanes are available and a double note only occupies two of them, a third lane is left free. The note preceding or following the double note should ideally be in the *lane that is not part of the double note* the adjacent notes should be placed in the Middle lane. Alternatively, consider using *One Hand Tapping* to alleviate difficulty spikes where it makes sense.
+Because three lanes are available and a double note only occupies two of them, a third lane is left free. Therefore, the note preceding or following the double note should ideally be in the *lane that is not part of the double note*. Alternatively, consider using *One Hand Tapping* to alleviate difficulty spikes where it makes sense.
 
 ![Example 16](Img/OneHandTapping/OHT-Double-3Lane.jpg) <br/>
 
 
 ### 3. Active Hold Notes (Held Lanes)
 
-When a chart requires the player to sustain a **Hold Note** in one lane, the corresponding hand/finger is occupied holding down that input. Note placement rules during active holds depend on the chart's lane count:
+When a chart requires the player to sustain a Hold Note in one lane, the corresponding hand/finger is occupied holding down that input. Note placement rules during active holds depend on the chart's lane count:
 
 #### In 2-Lane Charts:
 When one lane is occupied by an active hold note, there is no room to place additional notes in that lane. Consequently, One Hand Tapping is acceptable on the remaining free lane. However, because one hand is pinned holding a button, notes charted on the free lane during the hold should have a lower note density to compensate for this.
@@ -123,6 +121,12 @@ If two lanes are held down simultaneously, One Hand Tapping is acceptable on the
 ![Example 19](Img/OneHandTapping/OHT-Hold-3Lane2.jpg)
 
 
-### 4. LB/LT/RB/RT notes
+### 4. Top Lane notes
 
-TODO
+On Expert charts, three lanes are used, and note sequences can freely alternate between them to avoid One Hand Tapping. In addition, alternating between LB and RB notes is allowed, and *not* considered One Hand Tapping. This is due to the fact that these notes are played with different hands:
+
+![Example 20](Img/OneHandTapping/OHT-TopLane1.jpg)
+
+However, alternating between LB and LT notes, or RB and RT notes, *is* considered One Hand Tapping, and should be avoided.
+
+![Example 21](Img/OneHandTapping/OHT-TopLane2.jpg)

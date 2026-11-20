@@ -12,11 +12,11 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
 
 <table>
 <tr>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-A.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-B.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-X.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Y.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-AnyB.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-A.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-B.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-X.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Y.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-AnyB.png" height="100"/> </td>
 </tr>
 <tr>
     <td>A</td>
@@ -26,11 +26,11 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
     <td>AnyB</td>
 </tr>
 <tr>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Down.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Right.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Left.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-Up.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-AnyD.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Down.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Right.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Left.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Up.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-AnyD.png" height="100"/> </td>
 </tr>
 <tr>
     <td>Down</td>
@@ -40,9 +40,9 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
     <td>AnyD</td>
 </tr>
 <tr>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-LB.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-RB.png" height="100"/> </td>
-    <td><img src="https://github.com/thomeval/BandBoomBox/blob/master/Wiki/NoteIcon-AnyT.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-LB.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-RB.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-AnyT.png" height="100"/> </td>
 </tr>
 <tr>
     <td>LB</td>
@@ -76,52 +76,12 @@ Note that a Tap note at the end of a Hold note is *not* considered a Transfer. I
 
 ![BandBoomBox_NoTransfer](https://github.com/thomeval/BandBoomBox/assets/11618454/6bab587f-3fec-4ad1-a8de-7d691a494083)
 
-### One Button Tapping
-*One Button Tapping* refers to a note sequence that involves hitting the exact same input multiple times:
-
-![BandBoomBox_OneButtonTapping](https://github.com/thomeval/BandBoomBox/assets/11618454/2714729f-5d40-45b9-93c0-06b372eb4767)
-
-
-One Button Tapping is particularly effective on Beginner and Medium difficulties due to the small number of note types available in those difficulties. Consider using patterns such as these to provide some variety to your Beginner and Medium charts:
-
-![BandBoomBox_OneButtonTappingMedium](https://github.com/thomeval/BandBoomBox/assets/11618454/4368c929-63a2-4333-a2cb-55d177e0b511)
-
-
-For higher difficulties, One Button Tapping works well and is recommended in cases where a song repeats the same musical note or percussion sound multiple times:
-
-![BandBoomBox_OneButtonTappingExpert](https://github.com/thomeval/BandBoomBox/assets/11618454/a4039573-89f6-4953-8835-ef44d4562607)
-
-A good guideline is to have no more than four identical notes in a row. After the fourth note, switch to a different lane, regardless of how many times the same musical note is repeated:
-
-![BandBoomBox_OneButtonTapping4xRule](https://github.com/thomeval/BandBoomBox/assets/11618454/2c3cb08e-4852-47db-80d7-49e8e746012c)
-
-
 ### One Hand Tapping
-*One Hand Tapping* refers to a note sequence that involves hitting multiple consecutive notes on the same lane. Unlike *One Button Tapping*, these patterns are much more difficult for players to hit than notes on alternating lanes, especially on a controller, so such sequences are not recommended:
+*One Hand Tapping* refers to a note sequence that involves multiple consecutive notes on the same lane, which should generally be avoided. See the [One Hand Tapping page](../One-Hand-Tapping) for details.
 
-![BandBoomBox_OneHandTapping](https://github.com/thomeval/BandBoomBox/assets/11618454/ccbbf75c-1661-4823-b811-b31a697e6f5f)
+### One Button Tapping
+*One Button Tapping* refers to a note sequence that involves hitting the exact same input multiple times. See the [One Hand Tapping page](../One-Hand-Tapping) for details.
 
-To avoid One Hand Tapping, the above note sequence should alternate between using using both lanes instead, like this:
-
-![BandBoomBox_TwoHandTapping](https://github.com/thomeval/BandBoomBox/assets/11618454/ef6499c9-cf83-4404-803a-fd619f9a2db3)
-
-This guideline generally applies to all difficulties. However, there are several exceptions, including:
-* When the exact same note is repeated multiple times (One Button Tapping):
-
-![BandBoomBox_OneHandTapping_Repeats](https://github.com/thomeval/BandBoomBox/assets/11618454/4ec05e3b-4c36-43b7-9332-408c9f5a4022)
-
-* When one of the lanes is busy holding down a Hold note (especially on Medium and Hard difficulties). However, there should be fewer notes than usual in this pattern to compensate for the One Hand Tapping:
-
-![BandBoomBox_OneHandTapping_Holds](https://github.com/thomeval/BandBoomBox/assets/11618454/a47eeae5-b36a-4d74-8545-6c57caafd63a)
-  * On Expert difficulty, the above pattern should instead avoid One Hand Tapping by having a Hold note on one lane, then alternating between the other two available lanes.
-
-* When there is a large gap between two different notes on the same lane.
-
-* Double notes (notes on two lanes at the same time) inevitably involve One Hand Tapping with the notes just before and after them, which is acceptable. However, consider using One Button Tapping in such cases instead to make them easier to hit, especially on lower difficulties.
-
-* On Expert difficulty, alternating between LB and RB notes is acceptable, since these notes are not played with the same hand:
-
-![BandBoomBox_OneHandTapping_Expert](https://github.com/thomeval/BandBoomBox/assets/11618454/29d3f6f4-f3dd-4a0c-a9f4-08cd5f6659f3)
 
 ## Sections
 Any chart that follows the OCS must include proper sections. These are used to partition the song into distinct regions, the boundaries of which are shown on the note highway like this:
