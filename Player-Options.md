@@ -10,7 +10,7 @@ Opens the profile selection screen, where you can load an existing saved profile
 
 ## Select Rival
 
-Opens the rival selection screen, where you can choose another player's profile to compete against. See the [Goals and Rivals](../Goals-and-Rivals) page for full details on how rivals work.
+Opens the rival selection screen, where you can choose another player's profile to compete against. See the [Goals and Rivals](Goals-and-Rivals) page for full details on how rivals work.
 
 ## Scroll Speed
 
@@ -41,7 +41,7 @@ Controls the text labels printed on the face of each note button. This is a visu
 
 Sets a target grade to aim for during a song.
 
-See the [Goals and Rivals](../Goals-and-Rivals) page for full details on how goals work, including the EXP bonus table.
+See the [Goals and Rivals](Goals-and-Rivals) page for full details on how goals work, including the EXP bonus table.
 
 ## Mistake Sfx
 
@@ -63,7 +63,7 @@ Controls whether your controller will vibrate (rumble) during gameplay. This opt
 
 Controls whether Turbo activates automatically once your Energy Meter is completely full, rather than requiring you to press the Turbo button manually. This option is enabled by default for new profiles and guests. 
 
-See the [Turbo](../Turbo) page for more information on how Turbo works.
+See the [Turbo](Turbo) page for more information on how Turbo works.
 
 > **NOTE:** Even with Auto Turbo enabled, you can still press the Turbo button at any time to activate or deactivate it manually.
 
@@ -71,7 +71,7 @@ See the [Turbo](../Turbo) page for more information on how Turbo works.
 
 This controls how you participate in the Ally Boost cooperative mechanic during multiplayer sessions. This option has no effect in single-player games.
 
-See the [Ally Boosts](../Ally-Boosts) page for full details on how Ally Boost works.
+See the [Ally Boosts](Ally-Boosts) page for full details on how Ally Boost works.
 
 ## Lane Order
 

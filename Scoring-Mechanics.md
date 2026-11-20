@@ -20,7 +20,7 @@ Each player's individual score shown as a percentage above the Note Highway. Thi
 | Wrong | 0 |
 | Miss | 0 |
 
-> NOTE: Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see [Ally-Boosts](../Ally-Boosts).
+> NOTE: Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see [Ally-Boosts](Ally-Boosts).
 
 A player's current score percentage is simply their current Performance Points, divided by the maximum possible Performance Points for the current song. This grade is then used to calculate the player's Performance Grade, which is displayed on the Song Results Screen. 
 
@@ -48,7 +48,7 @@ Each note hit contributes a base team score value based on how accurately it was
 | Wrong | 0 |
 | Miss | 0 |
 
-> Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see [Ally-Boosts](../Ally-Boosts).
+> Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see [Ally-Boosts](Ally-Boosts).
 
 These points are then multiplied by the current score multiplier.
 
@@ -70,7 +70,7 @@ The amount of multiplier gained or lost depends on the judgment:
 | Wrong | -0.05 |
 | Miss | -0.25 |
 
-> Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see [Ally-Boosts](../Ally-Boosts).
+> Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see [Ally-Boosts](Ally-Boosts).
 Any increase to the multiplier is _itself_ boosted by the Multiplier Gain Rate, displayed above the Turbo Energy meter on the left side of the screen. This gain rate is usually 0%, but is significantly increased whenever one or more players have Turbo activated. For more details, see [Turbo.md](Turbo.md).
 
 ### Team Combo
