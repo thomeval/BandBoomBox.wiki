@@ -8,13 +8,13 @@ In multiplayer games, each player is free to select their own difficulty level f
 
 ### Beginner
 
-**Recommended for:** First-time players and those new to rhythm games
+Recommended for first-time players and those new to rhythm games.
 
 **Buttons Used:** 2 Buttons, one for each lane. Press any button in the corresponding lane to hit that note.
 - **Controller:** Any of the A/B/X/Y buttons, plus any d-pad direction
 - **Keyboard:** Any of S/D/A/W keys, plus any arrow key
 
-![NoteExamples_Beginner](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Beginner.png)
+![NoteExamples_Beginner](Img/Notes/NoteExamples_Beginner.png)
 
 Beginner charts are designed to introduce you to the game's core mechanics without overwhelming you. These charts feature:
 - Simple note patterns that are easy to follow
@@ -26,13 +26,13 @@ If you're new to Band BoomBox or rhythm games in general, start here to get comf
 
 ### Medium
 
-**Recommended for:** Most casual players, and those with some rhythm game experience
+Recommended for most casual players, and those with some rhythm game experience
 
 **Buttons Used:** 4 buttons
 - **Controller:** A, B, Left, Down
 - **Keyboard:** S, D, Left, Down
 
-![NoteExamples_Medium](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Medium.png)
+![NoteExamples_Medium](Img/Notes/NoteExamples_Medium.png)
 
 Medium charts present a noticeable step up in complexity, introducing specific button requirements. Expect:
 - Increased note density and faster patterns
@@ -43,13 +43,13 @@ Medium is often considered the "standard" difficulty for most casual players.
 
 ### Mild
 
-**Recommended for:** Players that have mastered Medium, or those with significant rhythm game experience
+Recommended for players that have mastered Medium, or those with significant rhythm game experience
 
 **Buttons Used:** 6 buttons
 - **Controller:** A, B, X, Left, Down, Right
 - **Keyboard:** S, D, A, Left, Down, Right
 
-![NoteExamples_Mild](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Mild.png)
+![NoteExamples_Mild](Img/Notes/NoteExamples_Mild.png)
 
 Mild difficulty introduces additional buttons while maintaining moderate complexity. These charts offer:
 - More button variety than Medium with 6 different inputs
@@ -59,13 +59,13 @@ Don't be fooled by the name - Mild is actually more challenging than Medium!
 
 ### Hard
 
-**Recommended for:** Experienced players seeking a challenge
+Recommended for experienced players seeking a challenge.
 
 **Buttons Used:** 8 buttons
 - **Controller:** A, B, X, Y, Left, Down, Up, Right
 - **Keyboard:** S, D, A, W, Left, Down, Up, Right
 
-![NoteExamples_Hard](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Hard.png)
+![NoteExamples_Hard](Img/Notes/NoteExamples_Hard.png)
 
 Hard charts require solid rhythm game skills and quick reflexes. These charts feature:
 - Full face button and d-pad usage
@@ -75,13 +75,13 @@ Only tackle Hard difficulty once you're consistently performing well on Mild cha
 
 ### Expert
 
-**Recommended for:** Highly skilled players that find Hard difficulty too easy
+Recommended for highly skilled players that find Hard difficulty too easy
 
 **Buttons Used:** 10 buttons
 - **Controller:** A, B, X, Y, Left, Down, Up, Right, LB, RB
 - **Keyboard:** S, D, A, W, Q, Numpad 2, 4, 6 and 8 (for Down, Left, Right and Up) as well as Numpad 7
 
-![NoteExamples_Expert](https://github.com/thomeval/BandBoomBox/blob/master/Assets/Textures/HowToPlay/NoteExamples_Expert.png)
+![NoteExamples_Expert](Img/Notes/NoteExamples_Expert.png)
 
 Expert charts represent the pinnacle of difficulty in official song content. These charts add two shoulder buttons to the mix:
 - Very dense and complex note patterns
@@ -93,15 +93,13 @@ Expert difficulty is designed for players who have mastered all other difficulti
 
 ### Extra
 
-**Recommended for:** Custom content and special challenges
+Recommended for custom content and special challenges.
 
 **Buttons Used:** Varies according to charter's design. May use all buttons, including trigger buttons, or may use far fewer than 10 buttons. There are no restrictions on button usage for Extra charts.
 - **Controller:** A, B, X, Y, Left, Down, Up, Right, LB, RB, LT, RT
 - **Keyboard:** S, D, A, W, Q, E, Numpad 2, 4, 6 and 8 (for Down, Left, Right and Up) as well as Numpad 7 and 9.
 
-Extra is a special difficulty level that is rarely used in official game content. It is primarily available for creators of custom songs who want to go beyond the standard difficulty progression. 
-
-Unlike the other difficulty levels, Extra charts have no restrictions or standards. Creators have complete freedom to design whatever they envision. This can result in charts that are:
+Extra is a special difficulty level that is rarely used in official game content. It is primarily available for creators of custom songs who want to go beyond the standard difficulty progression. Unlike the other difficulty levels, Extra charts have no restrictions or standards. Creators have complete freedom to design whatever they envision. This can result in charts that are:
 - Experimental or unconventional
 - Extremely difficult, potentially harder than Expert
 - Focused on specific gimmicks or mechanics
