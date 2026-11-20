@@ -10,7 +10,7 @@ Opens the profile selection screen, where you can load an existing saved profile
 
 ## Select Rival
 
-Opens the rival selection screen, where you can choose another player's profile to compete against. See the [Goals and Rivals](Goals-and-Rivals) page for full details on how rivals work.
+Opens the rival selection screen, where you can choose another player's profile to compete against. See the [Goals and Rivals](../Goals-and-Rivals) page for full details on how rivals work.
 
 ## Scroll Speed
 
@@ -33,7 +33,7 @@ Controls the text labels printed on the face of each note button. This is a visu
 | Keyboard | WASD, when using default controls |
 | Others | Arrows or None |
 
-![Note Labels Examples](https://github.com/user-attachments/assets/54d1c276-63a0-436a-b17c-734808dd85c5)
+![Note Labels Examples](Img/Notes/NoteLabelsExamples.png)
 
 > **NOTE:** The game will attempt to automatically detect your controller type and set the Note Labels option to the recommended setting for that controller, but this will fail for unrecognized controllers, or when using controller remapping software such as Steam Input. In these cases, it will be necessary to override the chosen setting manually.
 
@@ -41,7 +41,7 @@ Controls the text labels printed on the face of each note button. This is a visu
 
 Sets a target grade to aim for during a song.
 
-See the [Goals and Rivals](Goals-and-Rivals) page for full details on how goals work, including the EXP bonus table.
+See the [Goals and Rivals](../Goals-and-Rivals) page for full details on how goals work, including the EXP bonus table.
 
 ## Mistake Sfx
 
@@ -63,7 +63,7 @@ Controls whether your controller will vibrate (rumble) during gameplay. This opt
 
 Controls whether Turbo activates automatically once your Energy Meter is completely full, rather than requiring you to press the Turbo button manually. This option is enabled by default for new profiles and guests. 
 
-See the [Turbo](Turbo) page for more information on how Turbo works.
+See the [Turbo](../Turbo) page for more information on how Turbo works.
 
 > **NOTE:** Even with Auto Turbo enabled, you can still press the Turbo button at any time to activate or deactivate it manually.
 
@@ -71,7 +71,7 @@ See the [Turbo](Turbo) page for more information on how Turbo works.
 
 This controls how you participate in the Ally Boost cooperative mechanic during multiplayer sessions. This option has no effect in single-player games.
 
-See the [Ally Boosts](Ally-Boosts) page for full details on how Ally Boost works.
+See the [Ally Boosts](../Ally-Boosts) page for full details on how Ally Boost works.
 
 ## Lane Order
 

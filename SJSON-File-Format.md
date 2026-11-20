@@ -70,7 +70,7 @@ At the root level, an `.sjson` file is a single JSON object with the following t
 
 ### Sections
 
-`Sections` is a JSON object mapping beat positions (as numeric strings) to section names. These section names are displayed in-game during gameplay, as well as in the Chart Editor. See [Official Charting Standard (OCS)](https://github.com/thomeval/BandBoomBox/wiki/Official-Charting-Standard-(OCS)) for more details on adding Sections.
+`Sections` is a JSON object mapping beat positions (as numeric strings) to section names. These section names are displayed in-game during gameplay, as well as in the Chart Editor. See [Official Charting Standard (OCS)](../Official-Charting-Standard-(OCS)) for more details on adding Sections.
 
 Example from *Lightseeker*:
 ```json
@@ -183,7 +183,7 @@ Supported subdivision block counts per beat are: `1, 2, 3, 4, 6, 8, 12, 24`.
 
 Each individual block consists of 4 characters, one for each lane: 
 
-![Note Lanes Example](https://github.com/thomeval/BandBoomBox/blob/master/Docs/NoteLanes.jpg)
+![Note Lanes Example](Img/Notes/NoteLanes.jpg)
 
 - Lane 0: Triggers / Shoulder controls (`LB`, `LT`, `RB`, `RT`, or `AnyT`).
 - Lane 1: Directional D-Pad controls (`Left`, `Down`, `Up`, `Right`, or `AnyD`).
@@ -231,7 +231,7 @@ Consider the opening 8 beats of the Primary Expert chart (`"Difficulty": 3`) fro
 ]
 ```
 
-![SJSON Breakdown Example](https://github.com/thomeval/BandBoomBox/blob/master/Docs/SjsonBreakdownExample.png)
+![SJSON Breakdown Example](Img/SjsonBreakdownExample.png)
 
 Step-by-step breakdown:
 

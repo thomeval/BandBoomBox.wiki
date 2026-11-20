@@ -2,7 +2,7 @@ Goals and Rivals are optional personal challenge mechanics in Band BoomBox that 
 
 ## The Pace Display
 
-![Pace Display Diagram](https://github.com/user-attachments/assets/86e5766b-4995-4498-a636-b304fe4e4f0c)
+![Pace Display Diagram](Img/PaceMeter.png)
 
 The Pace Display is shown on your Note Highway during gameplay and gives you a real-time view of how your current performance compares to up to three benchmarks:
 

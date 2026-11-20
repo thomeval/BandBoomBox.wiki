@@ -17,7 +17,7 @@ The first Ally Boost Token requires 200 ticks to earn. Each subsequent boost req
 
 Your current Ally Boost progress and available Boost Tokens are displayed at the top of your Note Highway during gameplay.
 
-<img width="300" alt="AllyBoostHUD" src="https://github.com/user-attachments/assets/a253aff5-66e6-4f72-824d-7e6deac86eaa" />
+<img width="300" alt="AllyBoostHUD" src="Img/AllyBoost/AllyBoostHUD.png" />
 
 ### Using Boosts
 
@@ -30,7 +30,7 @@ When an Ally Boost is applied to a Cool hit, it is instead upgraded to a Perfect
 
 When an Ally Boost is applied to one of your Cool hits, this indicator will be displayed on the Note Highway:
 
-![](https://github.com/user-attachments/assets/e68a8276-e24b-427b-8502-37f67db1502e)
+![Ally Boost Applied Example](Img/AllyBoost/AllyBoostAppliedExample.png)
 
 Note that Ally Boosts *only* apply to Cool hits. They will not have any effect on less accurate hits, misses, or "wrong" button presses. You'll still need to stay somewhat close to the timing windows to benefit from them!
 
@@ -47,16 +47,16 @@ Each player's selected mode is displayed at the top of their Note Highway during
 <table>
 <tr>
 <td>
-<img width="100" alt="AllyBoostIndicator" src="https://github.com/user-attachments/assets/a12e6f68-6420-4a24-879e-d0cf987dce35" />
+<img width="100" alt="AllyBoostIndicator" src="Img/AllyBoost/AllyBoostIcon-On.png" />
 </td>
 <td>
-<img width="100"alt="AllyBoostIndicator_ProvideOnly" src="https://github.com/user-attachments/assets/cec98277-87b1-496a-bad4-069196cfb889" />
+<img width="100"alt="AllyBoostIndicator_ProvideOnly" src="Img/AllyBoost/AllyBoostIcon-ProvideOnly.png" />
 </td>
 <td>
-<img width="100" alt="AllyBoostIndicator_ReceiveOnly" src="https://github.com/user-attachments/assets/9d3d8282-8e3d-40dc-81fe-b1afface6630" />
+<img width="100" alt="AllyBoostIndicator_ReceiveOnly" src="Img/AllyBoost/AllyBoostIcon-ReceiveOnly.png" />
 </td>
 <td>
-<img width="100"alt="AllyBoostIndicator_Off" src="https://github.com/user-attachments/assets/687ccd97-6576-4ff7-b5d0-6981be30b7da" />
+<img width="100"alt="AllyBoostIndicator_Off" src="Img/AllyBoost/AllyBoostIcon-Off.png" />
 </td>
 </tr>
 <tr>
