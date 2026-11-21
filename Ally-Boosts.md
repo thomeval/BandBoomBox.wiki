@@ -1,4 +1,4 @@
-Ally Boost is an optional cooperative multiplayer mechanic in Band BoomBox that allows players to help each other during a song. When playing with others, skilled players can build up boosts by playing well and share them with teammates who need assistance. In single player games, Ally Boost has no effect.
+*Ally Boost* is an optional cooperative multiplayer mechanic in Band BoomBox that allows players to help each other during a song. When playing with others, skilled players can build up boosts by playing well and share them with teammates who need assistance. In single player games, Ally Boost has no effect.
 
 > **Note:** Ally Boosts are fully functional in Network games as of version 1.7.2 or later. In earlier versions, they will only be available during local multiplayer games.
 
@@ -13,9 +13,7 @@ As you play notes accurately during a song, you'll earn Ally Boost Ticks. As you
 - **Cool, Ok, Bad, or Wrong hits:** Earn 0 ticks
 - **Misses:** Lose 5 ticks
 
-The first Ally Boost Token requires 200 ticks to earn. Each subsequent boost requires 100 additional ticks beyond the previous threshold (300 ticks total for the second boost, 400 for the third, etc.).
-
-Your current Ally Boost progress and available Boost Tokens are displayed at the top of your Note Highway during gameplay.
+The first Ally Boost Token requires 200 ticks to earn. Each subsequent boost requires 100 additional ticks beyond the previous threshold (300 ticks total for the second boost, 400 for the third, etc.). Your current Ally Boost progress and available Boost Tokens are displayed at the top of your Note Highway during gameplay.
 
 <img width="300" alt="AllyBoostHUD" src="Img/AllyBoost/AllyBoostHUD.png" />
 
@@ -47,16 +45,16 @@ Each player's selected mode is displayed at the top of their Note Highway during
 <table>
 <tr>
 <td>
-<img width="100" alt="AllyBoostIndicator" src="Img/AllyBoost/AllyBoostIcon-On.png" />
+<img width="75" alt="AllyBoostIndicator" src="Img/AllyBoost/AllyBoostIcon-On.png" />
 </td>
 <td>
-<img width="100"alt="AllyBoostIndicator_ProvideOnly" src="Img/AllyBoost/AllyBoostIcon-ProvideOnly.png" />
+<img width="75"alt="AllyBoostIndicator_ProvideOnly" src="Img/AllyBoost/AllyBoostIcon-ProvideOnly.png" />
 </td>
 <td>
-<img width="100" alt="AllyBoostIndicator_ReceiveOnly" src="Img/AllyBoost/AllyBoostIcon-ReceiveOnly.png" />
+<img width="75" alt="AllyBoostIndicator_ReceiveOnly" src="Img/AllyBoost/AllyBoostIcon-ReceiveOnly.png" />
 </td>
 <td>
-<img width="100"alt="AllyBoostIndicator_Off" src="Img/AllyBoost/AllyBoostIcon-Off.png" />
+<img width="75"alt="AllyBoostIndicator_Off" src="Img/AllyBoost/AllyBoostIcon-Off.png" />
 </td>
 </tr>
 <tr>

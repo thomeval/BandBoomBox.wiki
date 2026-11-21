@@ -86,13 +86,13 @@ Note that a Tap note at the end of a Hold note is *not* considered a Transfer. I
 ## Sections
 Any chart that follows the OCS must include proper sections. These are used to partition the song into distinct regions, the boundaries of which are shown on the note highway like this:
 
-[Image]
+![Image](Img/OCS/OCS-SectionBoundary.png)
 
 Prior to v1.5.3, sections did not have any significant impact on gameplay, other than displaying the current section name in the bottom left corner of the screen during gameplay, but they were still useful during the charting process. However, newer versions of Band BoomBox (v1.5.3 and later) introduced *section bonuses*, which require properly defined sections in the chart to function properly.
 
 Chart sections can be added or changed on the Song Charts screen in the Editor:
 
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/886f1d3d-011f-4c89-aebb-615baa460ac1" />
+![Song Charts Screen](Img/OCS/OCS-SongChartsScreen.png)
 
 Each section consists of a beat number, and a name. The beat number indicates where in the song chart the section begins, with the first *playable* beat being beat 0. Each section must have a unique name. While sections can be named however you like, officially charted songs generally use the following keywords:
 
@@ -194,10 +194,10 @@ Expert | 10 | 2.01 | 2.50
 * Note density: Mild charts should mostly have one note per beat on songs with an average BPM. They should have 1/2 beat note patterns as well, but these should be rare, and consist of easy to hit patterns, like this:
 ![MildHalfBeats](Img/OCS/OCS-MildHalfBeats.png)
 
-* A sequence of 1/2 beat notes should have at most three notes. If a pattern has more, simplify it as follows:
-![MildSequenceBad](https://github.com/user-attachments/assets/407fb633-d474-4fc7-aee4-2db84f25977e)
-(Avoid)
-![MildSequenceGood](https://github.com/user-attachments/assets/0f58f042-840b-4217-ac55-1302c00b0bac)
+* A sequence of 1/2 beat notes should have at most three notes, and should not use more than two different buttons. If a sequence has more than three notes, simplify it by removing some. Which notes should be removed will vary depending on what "feels" better to play. <br/>
+![MildSequenceBad](Img/OCS/OCS-MildSequenceBad.png) <br/>
+(Avoid) </br>
+![MildSequenceGood](Img/OCS/OCS-MildSequenceSimplified.png) <br/>
 (Good)
 
 ### Hard
@@ -216,10 +216,11 @@ Expert | 10 | 2.01 | 2.50
 * Since Expert charts use all three lanes, the guidelines for avoiding One Hand Tapping are slightly different compared to other difficulties that use two lanes. See the [One Hand Tapping page](One-Hand-Tapping) for details.
 * Although all three lanes are in use, three notes at the same time are not allowed. 
 
-![BandBoomBox_ExpertTripleNotes](https://github.com/thomeval/BandBoomBox/assets/11618454/39ae87dc-c9ee-4c1d-9285-98ff4d69746d)
+![BandBoomBox_ExpertTripleNotes](Img/OCS/OCS-ExpertTripleNotes.png)
 
 * This rule also applies to Transfers. Avoid having two Holds and a Release note at the same time (or similar).
-[Image]
+
+![BandBoomBox_ThreeLaneA](Img/OCS/OCS-ExpertBadTransfer.png)
 
 * All three lanes can be used at the same time, as long as the notes are staggered. For example, these patterns are acceptable:
 
