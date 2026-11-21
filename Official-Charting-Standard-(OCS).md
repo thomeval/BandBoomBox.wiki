@@ -194,10 +194,14 @@ Expert | 10 | 2.01 | 2.50
 * Note density: Mild charts should mostly have one note per beat on songs with an average BPM. They should have 1/2 beat note patterns as well, but these should be rare, and consist of easy to hit patterns, like this:
 ![MildHalfBeats](Img/OCS/OCS-MildHalfBeats.png)
 
-* A sequence of 1/2 beat notes should have at most three notes, and should not use more than two different buttons. If a sequence has more than three notes, simplify it by removing some. Which notes should be removed will vary depending on what "feels" better to play. <br/>
-![MildSequenceBad](Img/OCS/OCS-MildSequenceBad.png) <br/>
-(Avoid) </br>
-![MildSequenceGood](Img/OCS/OCS-MildSequenceSimplified.png) <br/>
+* A sequence of 1/2 beat notes should have at most three notes, and should not use more than two different buttons. If a sequence has more than three notes, simplify it by removing some. Which notes should be removed will vary depending on what "feels" better to play.
+
+![MildSequenceBad](Img/OCS/OCS-MildSequenceBad.png) 
+
+(Avoid)
+
+![MildSequenceGood](Img/OCS/OCS-MildSequenceSimplified.png)
+
 (Good)
 
 ### Hard
