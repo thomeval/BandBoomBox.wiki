@@ -1,5 +1,3 @@
-# One Hand Tapping
-
 In Band BoomBox chart composition, *One Hand Tapping* refers to placing multiple consecutive notes within the same lane, forcing the player to hit a sequence of notes using only one hand while the other hand remains idle. When composing custom charts, One Hand Tapping should generally be avoided. This page explains in detail what One Hand Tapping is, how to avoid it, as well as exceptions where it is considered acceptable.
 
 > Unless noted otherwise, everything written on this page is considered part of the Official Charting Standard (see [this page](Official-Charting-Standard-(OCS)) ), and should be followed when charting notes that use this standard. For custom charts not using this standard, feel free to experiment and treat the concepts here as suggestions instead.

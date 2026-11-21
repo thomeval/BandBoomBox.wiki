@@ -27,7 +27,7 @@ Goals and Rivals are independent of each other - you can use either, both, or ne
 
 A Goal is a target grade you set for yourself. If you set a goal, the game will track whether you are on pace to achieve it and reward or penalize your experience gain at the end of the song based on the outcome. To set a goal, go to the Player Options screen before selecting a song, scroll to the `Goal` option, and press left or right to cycle through the available target grades. Alternatively, you can select `No Goal` to play without one. This selection will be saved to your profile and remain selected until you decide to change it.
 
-![Goal Player Option](https://github.com/user-attachments/assets/c21308fd-a482-4dde-bbde-6df40acb197e)
+![Goal Player Option](Img/GoalsAndRivals/GoalPlayerOption.png)
 
 > NOTE: In multiplayer games, every player is free to select their own goal.
 
@@ -56,7 +56,7 @@ At the end of a song, your chosen goal will award you bonus experience points, w
 
 A Rival is another player profile whose best score is used as a live comparison target during gameplay. Competing against a rival also influences the EXP you earn at the end of a song. To set a rival, go to the Player Options screen before selecting a song, then choose `Select Rival` to open the Rival Select screen. From there, pick any profile from the list, or choose `No Rival` to play without one. Your selected rival is saved to your profile and will be used automatically in future sessions until you decide to change it.
 
-![Rival Player Option](https://github.com/user-attachments/assets/fae67fec-f84c-4bbe-ad1c-a328c611dc3a)
+![Rival Player Option](Img/GoalsAndRivals/RivalPlayerOption.png)
 
 > **Note:** You cannot select your own profile as a rival.
 

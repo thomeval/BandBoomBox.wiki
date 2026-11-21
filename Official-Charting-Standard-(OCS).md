@@ -68,13 +68,13 @@ Although the OCS defines which notes are valid for each difficulty in Band BoomB
 ### Transfers
 A *Transfer* is defined as any part of a chart where one Hold note begins at the same time as another one ends, like this:
 
-![BandBoomBox_Transfers](https://github.com/thomeval/BandBoomBox/assets/11618454/ed6d5d37-7e7c-4c6e-9ebd-36e41bdc890e)
+![BandBoomBox_Transfers](Img/OCS/OCS-Transfer.png)
 
 Hitting a Transfer accurately is tricky, especially for less experienced players. For that reason, they should be used sparingly on lower difficulties (see the difficulty sections below for details).
 
 Note that a Tap note at the end of a Hold note is *not* considered a Transfer. It can still be tricky for less experienced players to hit patterns like these, but they are generally slightly easier than Transfers.
 
-![BandBoomBox_NoTransfer](https://github.com/thomeval/BandBoomBox/assets/11618454/6bab587f-3fec-4ad1-a8de-7d691a494083)
+![BandBoomBox_NoTransfer](Img/OCS/OCS-NoTransfer.png)
 
 ### One Hand Tapping
 *One Hand Tapping* refers to a note sequence that involves multiple consecutive notes on the same lane, which should generally be avoided. See the [One Hand Tapping page](One-Hand-Tapping) for details.
@@ -175,8 +175,8 @@ Expert | 10 | 2.01 | 2.50
 
 * Transfers are allowed, but they should be used sparingly, with plenty of gap on either side to allow players to focus on hitting them.
 * Even though four note types are available, avoid using all four note types in a row. For example, the sequence below should be simplified like this:
-![BandBoomBox_MediumComplex](https://github.com/thomeval/BandBoomBox/assets/11618454/aa7c9cda-3182-4fcb-8293-538c14310b50) Original (avoid)
-![BandBoomBox_MediumSimplified](https://github.com/thomeval/BandBoomBox/assets/11618454/991d9753-54ac-4e35-83c7-d2a7bf15cc56) Simplified (recommended)
+![BandBoomBox_MediumComplex](Img/OCS/OCS-MediumComplex.png) Original (avoid)
+![BandBoomBox_MediumSimplified](Img/OCS/OCS-MediumSimplified.png) Simplified (recommended)
 
 * Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these should consist of simple, easy to hit sequences.
 
@@ -192,7 +192,7 @@ Expert | 10 | 2.01 | 2.50
 * Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these should consist of simple, easy to hit sequences.
 
 * Note density: Mild charts should mostly have one note per beat on songs with an average BPM. They should have 1/2 beat note patterns as well, but these should be rare, and consist of easy to hit patterns, like this:
-![MildHalfBeats](https://github.com/user-attachments/assets/a655520d-eeb1-4d20-a6cb-bebdadf2856d)
+![MildHalfBeats](Img/OCS/OCS-MildHalfBeats.png)
 
 * A sequence of 1/2 beat notes should have at most three notes. If a pattern has more, simplify it as follows:
 ![MildSequenceBad](https://github.com/user-attachments/assets/407fb633-d474-4fc7-aee4-2db84f25977e)
@@ -219,10 +219,12 @@ Expert | 10 | 2.01 | 2.50
 ![BandBoomBox_ExpertTripleNotes](https://github.com/thomeval/BandBoomBox/assets/11618454/39ae87dc-c9ee-4c1d-9285-98ff4d69746d)
 
 * This rule also applies to Transfers. Avoid having two Holds and a Release note at the same time (or similar).
-* All three lanes can be used at the same time, as long as the notes are staggered. For example, these patterns are OK:
+[Image]
 
-![BandBoomBox_ThreeLaneA](https://github.com/thomeval/BandBoomBox/assets/11618454/f04f51ba-7343-4e2b-aa40-9e2231f8dd54)
-![BandBoomBox_ThreeLaneB](https://github.com/thomeval/BandBoomBox/assets/11618454/84db3755-76fd-4be0-a9ce-984e5890855e)
+* All three lanes can be used at the same time, as long as the notes are staggered. For example, these patterns are acceptable:
+
+![BandBoomBox_ThreeLaneA](Img/OCS/OCS-ThreeLaneA.png)
+![BandBoomBox_ThreeLaneB](Img/OCS/OCS-ThreeLaneB.png)
 
 * Three Release notes at the same time are also allowed, provided that the Hold notes don't *start* at the same time.
 

@@ -2,7 +2,7 @@ Before heading into Song Select, each player can configure a range of personal o
 
 Use Left and Right on the menu to cycle through the available values for each option. Some options open a separate screen when selected.
 
-![Player Join Options](https://github.com/user-attachments/assets/f9884bc9-09ac-4ac4-b5ca-96c444f81eae)
+![Player Join Options](Img/PlayerJoinOptions.png)
 
 ## Select Profile
 
