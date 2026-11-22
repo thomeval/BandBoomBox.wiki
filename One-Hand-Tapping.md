@@ -54,7 +54,7 @@ When a note sequence involves holds, determining which lane to use for the next 
 ![Example 8](Img/OneHandTapping/OHT-Hold-Example2.jpg) <br/>
 
 ![Example 9](Img/OneHandTapping/OHT-Hold-Example3.jpg) <br/>
-*This last example uses One Hand Tapping. See the Exceptions section below.*
+*This last example uses One Button Tapping. See the Exceptions section below.*
 
 ---
 
