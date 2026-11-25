@@ -2,7 +2,7 @@ Welcome to the BandBoomBox wiki!
 
 ## What's New?
 
-Details on what's new in Band BoomBox can be found on the [Version history page](). For details on what's new in the Official Song Collection, check out the [Version history (Song Collection) page](Version-History-‐-Song-Collection).
+Details on what's new in Band BoomBox can be found on the [Version history page](Version-History). For details on what's new in the Official Song Collection, check out the [Version history (Song Collection) page](Version-History-‐-Song-Collection).
 
 ## Basics
 
