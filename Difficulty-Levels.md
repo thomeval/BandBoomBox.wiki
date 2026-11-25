@@ -2,7 +2,7 @@ Band BoomBox features multiple difficulty levels to accommodate players of all s
 
 To select a difficulty, first choose a song from the Song Select screen. Then, on the Difficulty Select screen, use the Up and Down buttons to cycle through the available difficulties for that song. To confirm your selection, press A or Start/Enter.
 
-[image]
+![Difficulty Select Screen](Img/DifficultySelect.png)
 
 > **NOTE:** In multiplayer games, each player is free to select their own difficulty level for the same song, allowing for a shared experience that caters to different skill levels.
 
