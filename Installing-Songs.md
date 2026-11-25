@@ -2,6 +2,8 @@ The Band BoomBox Official Song Collection, as the name suggests, is a collection
 
 While it is not strictly necessary to install the Official Song Collection to play Band BoomBox, it is highly recommended, as it greatly expands the number of songs to play with, and is a great way to get started with the game.
 
+> **NOTE:** When installing the "Full" release of Band BoomBox, you do not need to install the Official Song Collection separately, as it is already included in the game (using Method 2). The instructions below are only necessary if you are installing the song collection separately, or if you want to install additional songs from other sources. 
+
 ## Downloading the Official Song Collection
 The collection is provided as a .zip archive, which contains a "Songs" folder with all of the songs included in the collection. To download it, go to the latest release on the Releases Github page, available here: [https://github.com/thomeval/BandBoomBox/releases](https://github.com/thomeval/BandBoomBox/releases). The Song Collection will be one of the entries listed under the "Assets" heading.
 

@@ -58,7 +58,7 @@ A Rival is another player profile whose best score is used as a live comparison 
 
 ![Rival Player Option](Img/GoalsAndRivals/RivalPlayerOption.png)
 
-> **Note:** You cannot select your own profile as a rival.
+> **NOTE:** You cannot select your own profile as a rival.
 
 
 ### How Rivals Work During Gameplay
@@ -83,5 +83,5 @@ When playing a game without your rival present, but with a rival set, your score
 | Tied with rival | Same bonus as defeating them |
 | Rival victorious | x0.95 (-5% penalty) |
 
-> **Note:** The bonus for defeating a rival scales with the rival's score grade. The higher the grade your rival achieved, the more EXP you earn for beating them. In addition, if your rival is currently playing with you, the bonus for defeating them is doubled compared to when you beat their stored high score without them present.
+> **NOTE:** The bonus for defeating a rival scales with the rival's score grade. The higher the grade your rival achieved, the more EXP you earn for beating them. In addition, if your rival is currently playing with you, the bonus for defeating them is doubled compared to when you beat their stored high score without them present.
 

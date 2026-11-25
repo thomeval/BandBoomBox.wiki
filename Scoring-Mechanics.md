@@ -3,6 +3,8 @@ Band BoomBox uses two different scoring systems at the same time:
 - A player score that measures an individual player's performance.
 - A team score that measures the overall performance of the whole team.
 
+[Image]
+
 ---
 
 ## Player Scoring
@@ -20,13 +22,13 @@ Each player's individual score shown as a percentage above the Note Highway. Thi
 | Wrong | 0 |
 | Miss | 0 |
 
-> NOTE: Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see the [Ally Boosts page](Ally-Boosts).
+> **NOTE:** Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see the [Ally Boosts page](Ally-Boosts).
 
 A player's current score percentage is simply their current Performance Points, divided by the maximum possible Performance Points for the current song. This grade is then used to calculate the player's Performance Grade, which is displayed on the Song Results Screen. 
 
 The individual score also tracks each player's current combo, defined as the number of notes this player has successfully hit without making a mistake. This combo is incremented whenever the player hits a note successfully, and resets when they make a mistake. At the end of the song, each player's *Max Combo* will be displayed on the Song Results Screen.
 
-> NOTE: Turbo has no effect on individual scores, since Crit hits award the same number of Performance Points as Perfect hits.
+> **NOTE:** Turbo has no effect on individual scores, since Crit hits award the same number of Performance Points as Perfect hits.
 
 ---
 
@@ -48,7 +50,7 @@ Each note hit contributes a base team score value based on how accurately it was
 | Wrong | 0 |
 | Miss | 0 |
 
-> Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see the [Ally Boosts page](Ally-Boosts).
+> **NOTE:** Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see the [Ally Boosts page](Ally-Boosts).
 
 These points are then multiplied by the current score multiplier.
 
@@ -70,7 +72,7 @@ The amount of multiplier gained or lost depends on the judgment:
 | Wrong | -0.05 |
 | Miss | -0.25 |
 
-> Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see the  [Ally Boosts page](Ally-Boosts).
+> **NOTE:** Cool hits are counted as Perfect hits whenever Ally Boosts are applied. For more details, see the  [Ally Boosts page](Ally-Boosts).
 Any increase to the multiplier is _itself_ boosted by the Multiplier Gain Rate, displayed above the Turbo Energy meter on the left side of the screen. This gain rate is usually 0%, but is significantly increased whenever one or more players have Turbo activated. For more details, see the [Turbo page](Turbo).
 
 ### Team Combo
@@ -81,19 +83,19 @@ Similar to individual combos, the team score also tracks a shared combo across t
 
 The team's overall performance is primarily tracked using Stars. During gameplay, the current number of stars earned, as well as progress to the next one, will be shown next to the Team Score, on the bottom of the screen. The better the team performs, the more Stars awarded. Note that the amount of Team Score required for each star is dynamically adjusted based on the number of players present, and the total number of notes each player needs to hit. Therefore, a star rating of five stars is _always_ attainable, regardless of the number of players present, or their selected difficulties. The maximum possible stars is determined by the number of players present, as indicated in the next section.
 
-> NOTE: Although it is possible to earn more than 5 stars, only 5 stars will actually be drawn in this case. The game will indicate more than 5 stars by changing their colour instead.
+> **NOTE:** Although it is possible to earn more than 5 stars, only 5 stars will actually be drawn in this case. The game will indicate more than 5 stars by changing their colour instead.
 
 ### High Score Categories
 
 Team scores are stored separately depending on how many players were in the session. The categories are as follows:
 
-| Category | Players | Max Team Stars |
-|----------|--------:|---------------:|
-| Solo | 1 | ![6 Stars](Img/Stars/Stars-6.png) 6 |
-| Duet | 2 | ![6 Stars](Img/Stars/Stars-7.png)  7 |
-| Squad | 3-4 | ![6 Stars](Img/Stars/Stars-8.png)  8 |
-| Crowd | 5-8 | ![6 Stars](Img/Stars/Stars-9.png)  9 |
-| Legion | 9+ | ![6 Stars](Img/Stars/Stars-10.png)  10 |
+| Category | Icon |  Players | Max Team Stars |
+|----------|-----|--------:|---------------:|
+| Solo | . | 1 | ![6 Stars](Img/Stars/Stars-6.png) 6 |
+| Duet | . | 2 | ![6 Stars](Img/Stars/Stars-7.png)  7 |
+| Squad | . | 3-4 | ![6 Stars](Img/Stars/Stars-8.png)  8 |
+| Crowd | . | 5-8 | ![6 Stars](Img/Stars/Stars-9.png)  9 |
+| Legion | . | 9+ | ![6 Stars](Img/Stars/Stars-10.png)  10 |
 
 In the Song Select screen, only team scores matching the current category (based on the number of players currently joined in) will be displayed.
 

@@ -1,6 +1,6 @@
 *Ally Boost* is an optional cooperative multiplayer mechanic in Band BoomBox that allows players to help each other during a song. When playing with others, skilled players can build up boosts by playing well and share them with teammates who need assistance. In single player games, Ally Boost has no effect.
 
-> **Note:** Ally Boosts are fully functional in Network games as of version 1.7.2 or later. In earlier versions, they will only be available during local multiplayer games.
+> **NOTE:** Ally Boosts are fully functional in Network games as of version 1.7.2 or later. In earlier versions, they will only be available during local multiplayer games.
 
 ## How Ally Boost Works
 
