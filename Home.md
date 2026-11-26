@@ -23,7 +23,7 @@ Details on what's new in Band BoomBox can be found on the [Version history page]
 
 ## Custom Content / Editor
 
-Getting started with authoring your own charts? Start by consulting the [Official Charting Standard page](Official-Charting-Standard-(OCS)).
+Getting started with authoring your own charts? Start by consulting the [Creating Custom Songs](Creating-Custom-Songs-Part-1) guide, and then check out the [Official Charting Standard (OCS)](Official-Charting-Standard-(OCS)) page for guidelines on best practices.
 
 Additional resources:
 

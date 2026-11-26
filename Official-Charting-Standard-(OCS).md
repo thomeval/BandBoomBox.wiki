@@ -113,7 +113,7 @@ In addition, the following guidelines are recommended:
   * If a song's section continues for much longer than the above guideline (for example, a Verse with 64 beats), consider splitting it into two or more sub-sections. Subsections are indicated with a letter at the end of the section's name. For example:  *"Verse 1a", "Verse 1b", "Verse 1c"*
   * Shorter sections are perfectly fine, especially for small *Break* sections.
  
-Note that a section that doesn't contain at least 8 notes is **not** eligible for a Section Bonus. These will be shown as *N/A* in the Results screen.
+> **NOTE:** A section that doesn't contain at least 8 notes is **not** eligible for a Section Bonus. These will be shown as *N/A* in the Results screen.
 
 ## Recommended Difficulty Ratings
 
