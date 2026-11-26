@@ -1,3 +1,10 @@
+## v12 (Unreleased)
+- This release introduces a new artist to the game (Kyle Ward, also known as KaW, ☺, Oscillator X, inspector K)!
+  - KaW - Esperanza (thomeval)
+  - ☺ - Xuxa (thomeval)
+  - Oscillator X - Dynamo (thomeval)
+  - Oscillator X - DJ Superstar (thomeval)
+
 ## v11
 - Added one more song, by Sanxion7:
   - Sanxion7 - Gargoyle (thomeval vs Geryon)
@@ -11,9 +18,9 @@ This release brings the total number of songs in the Official Song Collection to
 
 ## v9
 - This release introduces a new artist to the game (Sanxion7)!
-  - Sanxion7 - EternuS
+  - Sanxion7 - EternuS (thomeval)
   - Sanxion7 - Last Day Alive (Geryon)
-  - Sanxion7 - Terminal
+  - Sanxion7 - Terminal (thomeval)
 
 ## v8
 - Added one new song, charted by Geryon:

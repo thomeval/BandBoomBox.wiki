@@ -4,7 +4,7 @@ Creating a custom song is split into two parts:
 1. The *Song Editor* (covered in this guide), where you set up the song's audio file, metadata, timing (BPM and offset), sections, and chart list.
 2. The *Chart Editor*, where you place and edit the actual note sequences on the note highway for each difficulty. This is covered in [Creating Custom Songs Part 2](Creating-Custom-Songs-Part-2).
 
-> **NOTE:** Please use a **Keyboard and Mouse** when navigating the Song Editor screens, as a keyboard is required for text input. Controllers are supported once you enter the Chart Editor to compose individual charts.
+> **NOTE:** Please use a Keyboard and Mouse when navigating the Song Editor screens, as a keyboard is required for text input. Controllers are supported once you enter the Chart Editor to compose individual charts.
 
 Before authoring your own charts, it is also recommended to read the [Official Charting Standard (OCS)](Official-Charting-Standard-(OCS)) for best practices and charting guidelines. For technical details on how songs are stored on disk, see the [SJSON File Format](SJSON-File-Format) page.
 
@@ -65,15 +65,14 @@ The Details screen is where you enter the song's metadata and synchronize its ti
 Getting the **BPM** and **Offset** accurate is essential for making sure notes line up with the music during gameplay. The editor provides built-in measurement and calibration tools for each timing setting:
 
 - **BPM** *(Required)*: The tempo of the song in Beats Per Minute (between `1` and `999`).
-  - If you know the song's BPM, you can enter it directly. Otherwise, click `Measure...` to open the interactive BPM measurement tool. While the audio plays, click the `Beat` button (or press `Enter`) along to every beat of the song. The tool displays rolling averages for the **Last Beat**, **Last 10 Beats**, and **Last 32 Beats**, as well as a rounded **Estimated BPM**. You can use the audio seek buttons (`|<<`, `<< 30`, `<< 3`, `>> 3`, `>> 30`) or `Reset` at any time. Keep tapping until **Estimated BPM** remains constant, then click `Done`.
+  - If you know the song's BPM, you can enter it directly. Otherwise, click `Measure...` to open the interactive BPM measurement tool. While the audio plays, click the `Beat` button (or press `Enter`) along to every beat of the song. The tool displays rolling averages for the *Last Beat*, *Last 10 Beats*, and *Last 32 Beats*, as well as a rounded Estimated BPM. You can use the audio seek buttons (`|<<`, `<< 30`, `<< 3`, `>> 3`, `>> 30`) or `Reset` at any time. Keep tapping until Estimated BPM remains constant, then click `Done`.
   > **NOTE:** Only songs with constant BPM are supported. If a song has variable BPM, it will **not** work correctly in Band BoomBox.
-- **Offset** *(Required)*: The time in seconds (must be at least `1.0` second) where the first playable beat of the song (Beat 0) begins.
-  - Click `Measure...` to open the time measurement tool. Use the rewind and fast-forward buttons (`|<<`, `<< 30`, `<< 3`, `>> 3`, `>> 30`) to find the exact moment the song's first playable beat starts, then click `Set`.
-- **Audio Start** *(Required)*: The time in seconds where audio playback begins when the song starts in-game (must be at least `0.0` and no greater than *Offset*). Setting this a few seconds before *Offset* gives players time to get ready before the first note arrives.
+- **Offset** *(Required)*: The time in seconds where the first playable beat of the song (Beat 0) begins. It is recommended to set this at least 3 seconds into the audio track. This field must be set as accurately as possible to ensure that notes are in sync with the music during gameplay.
+- **Audio Start** *(Required)*: The time in seconds where audio playback begins when the song starts in-game.  Setting this a few seconds before *Offset* gives players time to get ready before the first note arrives.
   - When the `Auto` checkbox is checked (default), Audio Start is automatically calculated as 4 measures (16 beats) before Offset (or `0.0` if that would be negative). Uncheck `Auto` if you prefer to enter a custom value or set it manually with `Measure...`.
-- **Length** *(Required)*: The time in seconds where the playable segment of the song ends (must be at least `10.0` seconds and greater than *Offset*).
-  - Clicking `Measure...` starts audio playback 30 seconds before the end of the track so you can quickly locate the point where gameplay should end and click `Set`.
-- **Beats In Measure** *(Required)*: The number of beats in each measure (time signature numerator). Defaults to `4`.
+- **Length** *(Required)*: The time in seconds where the playable segment of the song ends.
+- Clicking `Measure..` next to the Offset, Audio Start, or Length fields opens an interactive audio playback tool that allows you to seek through the track and set the value by clicking `Set` at the desired moment. The seek buttons (`|<<`, `<< 30`, `<< 3`, `>> 3`, `>> 30`) jump backward or forward in the track by the specified number of seconds.
+- **Beats In Measure** *(Required)*: The number of beats in each measure (time signature numerator). Defaults to `4`, which implies a 4/4 time signature.
 
 #### Fine Tuning Timing
 
@@ -85,7 +84,7 @@ The Fine Tune screen generates a stream of test notes on every beat. Hit the not
 - **Adjusting Offset**:
   - If your hits are consistently Early, decrease the Offset (`-0.1` or `-0.01`, or press `LB`).
   - If your hits are consistently Late, increase the Offset (`+0.01` or `+0.1`, or press `RB`).
-  - You can also enable `Auto Adjust Offset` to have the editor automatically nudge the **Offset** based on your hit deviations as you play.
+  - You can also enable `Auto Adjust Offset` to have the editor automatically nudge the Offset based on your hit deviations as you play.
 - **Adjusting BPM**:
   - If your hits start out *Perfect!* near the beginning of the song but gradually drift *Early* or *Late* as the song progresses, adjust the BPM (`-1`, `-0.1`, `+0.1`, `+1`).
 - **Scroll Speed & Playback**:
