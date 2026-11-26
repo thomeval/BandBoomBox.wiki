@@ -91,11 +91,11 @@ Team scores are stored separately depending on how many players were in the sess
 
 | Category | Icon |  Players | Max Team Stars |
 |----------|-----|--------:|---------------:|
-| Solo | . | 1 | ![6 Stars](Img/Stars/Stars-6.png) 6 |
-| Duet | . | 2 | ![6 Stars](Img/Stars/Stars-7.png)  7 |
-| Squad | . | 3-4 | ![6 Stars](Img/Stars/Stars-8.png)  8 |
-| Crowd | . | 5-8 | ![6 Stars](Img/Stars/Stars-9.png)  9 |
-| Legion | . | 9+ | ![6 Stars](Img/Stars/Stars-10.png)  10 |
+| Solo | ![Solo](Img/ScoreCategories/ScoreCategory-Solo.png) | 1 | ![6 Stars](Img/Stars/Stars-6.png) 6 |
+| Duet | ![Duet](Img/ScoreCategories/ScoreCategory-Duet.png) | 2 | ![6 Stars](Img/Stars/Stars-7.png)  7 |
+| Squad | ![Squad](Img/ScoreCategories/ScoreCategory-Squad.png) | 3-4 | ![6 Stars](Img/Stars/Stars-8.png)  8 |
+| Crowd | ![Crowd](Img/ScoreCategories/ScoreCategory-Crowd.png) | 5-8 | ![6 Stars](Img/Stars/Stars-9.png)  9 |
+| Legion | ![Legion](Img/ScoreCategories/ScoreCategory-Legion.png) | 9+ | ![6 Stars](Img/Stars/Stars-10.png)  10 |
 
 In the Song Select screen, only team scores matching the current category (based on the number of players currently joined in) will be displayed.
 

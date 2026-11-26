@@ -222,7 +222,7 @@ Expert | 10 | 2.01 | 2.50
 
 ![BandBoomBox_ExpertTripleNotes](Img/OCS/OCS-ExpertTripleNotes.png)
 
-* This rule also applies to Transfers. Avoid having two Holds and a Release note at the same time (or similar).
+* This rule also applies to Hold Releases, as well as Transfers. Avoid having two notes plus a Release note at the same time (or similar).
 
 ![BandBoomBox_ThreeLaneA](Img/OCS/OCS-ExpertBadTransfer.png)
 
