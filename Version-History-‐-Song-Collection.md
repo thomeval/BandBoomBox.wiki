@@ -1,4 +1,4 @@
-## v12 (Unreleased)
+## v12
 - This release introduces a new artist to the game (Kyle Ward, also known as KaW, ☺, Oscillator X, inspector K)!
   - KaW - Esperanza (thomeval)
   - ☺ - Xuxa (thomeval)
