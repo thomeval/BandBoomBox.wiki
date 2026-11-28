@@ -12,11 +12,11 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
 
 <table>
 <tr>
-    <td><img src="Img/Notes/NoteIcon-A.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-B.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-X.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-Y.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-AnyB.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-A.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-B.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-X.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Y.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-AnyB.png" height="75"/> </td>
 </tr>
 <tr>
     <td>A</td>
@@ -26,11 +26,11 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
     <td>AnyB</td>
 </tr>
 <tr>
-    <td><img src="Img/Notes/NoteIcon-Down.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-Right.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-Left.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-Up.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-AnyD.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Down.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Right.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Left.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-Up.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-AnyD.png" height="75"/> </td>
 </tr>
 <tr>
     <td>Down</td>
@@ -40,9 +40,9 @@ Note that the OCS is a set of guidelines, not rules. That means you are welcome 
     <td>AnyD</td>
 </tr>
 <tr>
-    <td><img src="Img/Notes/NoteIcon-LB.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-RB.png" height="100"/> </td>
-    <td><img src="Img/Notes/NoteIcon-AnyT.png" height="100"/> </td>
+    <td><img src="Img/Notes/NoteIcon-LB.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-RB.png" height="75"/> </td>
+    <td><img src="Img/Notes/NoteIcon-AnyT.png" height="75"/> </td>
 </tr>
 <tr>
     <td>LB</td>
@@ -175,8 +175,10 @@ Expert | 10 | 2.01 | 2.50
 
 * Transfers are allowed, but they should be used sparingly, with plenty of gap on either side to allow players to focus on hitting them.
 * Even though four note types are available, avoid using all four note types in a row. For example, the sequence below should be simplified like this:
-![BandBoomBox_MediumComplex](Img/OCS/OCS-MediumComplex.png) Original (avoid)
-![BandBoomBox_MediumSimplified](Img/OCS/OCS-MediumSimplified.png) Simplified (recommended)
+![BandBoomBox_MediumComplex](Img/OCS/OCS-MediumComplex.png)<br/> 
+Original (avoid)
+![BandBoomBox_MediumSimplified](Img/OCS/OCS-MediumSimplified.png) <br/>
+Simplified (recommended)
 
 * Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these should consist of simple, easy to hit sequences.
 
@@ -196,12 +198,10 @@ Expert | 10 | 2.01 | 2.50
 
 * A sequence of 1/2 beat notes should have at most three notes, and should not use more than two different buttons. If a sequence has more than three notes, simplify it by removing some. Which notes should be removed will vary depending on what "feels" better to play.
 
-![MildSequenceBad](Img/OCS/OCS-MildSequenceBad.png) 
-
+![MildSequenceBad](Img/OCS/OCS-MildSequenceBad.png)  <br/>
 (Avoid)
 
-![MildSequenceGood](Img/OCS/OCS-MildSequenceSimplified.png)
-
+![MildSequenceGood](Img/OCS/OCS-MildSequenceSimplified.png) <br/>
 (Good)
 
 ### Hard
@@ -209,8 +209,26 @@ Expert | 10 | 2.01 | 2.50
 ![NoteExamples_Hard](Img/Notes/NoteExamples_Hard.png)
 
 * Transfers are allowed, as are more complicated patterns directly before or after them. 
-* Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these can use more complicated sequences than Medium charts.
-* Note density: Hard charts should typically have small chains of 1/2 beat notes on songs with an average BPM. A good rule of thumb is to split chains with 7 or more 1/2 beat notes into two. Occasional 1/3 beat notes are allowed as well if they follow the song's rhythm, but these should be used sparingly.
+* Two notes at the same time are acceptable, as long as they avoid excessive One Hand Tapping. When having multiple double notes in a row, these can use more complicated sequences than Medium or Mild charts.
+* Note density: Hard charts should typically have small chains of 1/2 beat notes on songs with an average BPM. A good rule of thumb is to only have chains of at most 7 notes. Split chains longer than this into two by adding a gap. Occasional 1/3 beat notes are allowed as well if they follow the song's rhythm, but these should be used rarely.
+  * Each chain of 1/2 beat notes should only use at most four different buttons. If a chain has more than four buttons, simplify it by using the same button multiple times. For example:
+
+  ![HardChainComplex](Img/OCS/OCS-HardChainComplex.png) <br/>
+  (Avoid)
+
+  ![HardChainSimplified](Img/OCS/OCS-HardChainSimplified.png) <br/>
+  (Good)
+
+  * In addition to the above guideline, avoid cycling between all four buttons rapidly in a chain. For example:
+
+  ![HardChainBad](Img/OCS/OCS-HardChain4Colour.png) <br/>
+  (Avoid)
+
+  ![HardChainGoodColour1](Img/OCS/OCS-HardChainGoodColour1.png) <br/>
+  (Good)
+
+  ![HardChainGoodColour2](Img/OCS/OCS-HardChainGoodColour2.png) <br/>
+  (Good)
 
 ### Expert
 * Expert difficulty uses ten note types: Left, Down, Up, Right, A, B, X, Y, LB and RB. Expert charts should use all three lanes.
