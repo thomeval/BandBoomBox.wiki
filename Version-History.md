@@ -1,3 +1,13 @@
+## v1.8.2 (Unreleased)
+- Added two new pages to the game's wiki:
+  - One Hand Tapping
+  - Creating Custom Songs (Part 1)
+- Numerous updates and improvements to existing wiki pages.
+- Added a new "Open Wiki Documentation" option to the Editor Main Menu, which opens the game's wiki in the default web browser.
+- Added a wallpaper sized background image for the game. It can be found in the BandBoomBox_Data\StreamingAssets\Icons subfolder.
+- ACE: Added more variations for the Paste command (Paste Swapped Hands, Paste Rotated 90 Degrees).
+- ACE: Fixed issue where "Play from Beginning" keyboard / controller shortcut would cause the Shift/RT modifier to get stuck after exiting Playback mode.
+
 ## v1.8.1
 - ACE: Added an AutoFill option to the Modify menu, which clears the currently selected region and populates it with generated note patterns. Four patterns are available: Beginner, Medium 4ths, Mild 4ths and Hard 4ths.
 - ACE: Expand to Expert transform will no longer move notes to the inside of Hold notes on the top lane.
