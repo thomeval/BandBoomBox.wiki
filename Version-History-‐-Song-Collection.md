@@ -1,3 +1,10 @@
+## v13 
+- Added four more songs from Kyle Ward:
+  - Oscillator X - Style On My Speed Dial (Geryon)
+  - Oscillator X - Dance All Night (Geryon)
+  - ☺ - Destiny (Geryon)
+  - Inspector K - Incognito (Geryon)
+
 ## v12
 - This release introduces a new artist to the game (Kyle Ward, also known as KaW, ☺, Oscillator X, inspector K)!
   - KaW - Esperanza (thomeval)
