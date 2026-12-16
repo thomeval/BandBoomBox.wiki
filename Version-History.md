@@ -1,4 +1,4 @@
-## v1.8.2 (Unreleased)
+## v1.8.2
 - Added two new pages to the game's wiki:
   - One Hand Tapping
   - Creating Custom Songs (Part 1)
