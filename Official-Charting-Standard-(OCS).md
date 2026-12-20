@@ -155,6 +155,12 @@ Expert | 10 | 2.01 | 2.50
   | 16 | 5.51 | 6.20
   | 17 | 6.21 | 6.90
 
+## General Guidelines
+
+* When charting a song, always try to follow the song's melody and rhythm as closely as possible. The chart should feel like a natural extension of the song, rather than something that was arbitrarily added on top of it.
+* One of the main factors that determines a chart's difficulty is its note density, measured in average Notes Per Second (NPS). When charting a song, try to avoid having sections with a sudden spike in average NPS. This includes having charts where the end of the song is significantly more difficult than the rest of the song. Instead, try to have a consistent difficulty throughout the song where it makes sense.
+  * On the other hand, having sections with a sudden drop in average NPS is acceptable, as it is fairly common for songs to have less intense sections, such as a bridge or a breakdown. However, avoid having sections that are completely empty, unless the song itself has a long pause in the music.
+
 ## Guidelines per Difficulty
 
 ### Beginner

@@ -1,10 +1,24 @@
+## v1.8.3 (Unreleased)
+- Autoplay players now have adjustable skill levels, which affects how accurately they hit notes. This can be set to any grade from "C" to "Perfect" in the Player Options screen. Note that this setting only affects Autoplay players, and does not affect the skill level of any human players.
+- Added a shortcut to select "Ready" in the Player Join screen. This can now be done by pressing Turbo.
+- Added a shortcut to select "Save" in the Chart Editor menu. This can now be done by pressing Turbo.
+- The Save Data folder has been moved to a new location, and is no longer mixed in with the primary custom Songs folder located there. The new location is:
+  - Windows: `C:\Users\[Your Username]\Documents\Band BoomBox\SaveData`
+  - Linux: `~/My Games/Band BoomBox/SaveData`
+  - Save Data located in the old location (Settings, Profiles, Controls, Team Scores) should be migrated automatically to the new location when the game is first started after this update. If you have any issues with this, please check the previous locations and move them manually if necessary:
+    - Windows: `C:\Users\[Your Username]\Documents\My Games\Band BoomBox`
+    - Linux: `~/My Games/Band BoomBox`
+  - This change was made to improve compatibility with cloud backup services, such as Quiver Launcher, which would otherwise sync the entire Songs folder to the cloud as well as Save Data.
+  - The primary Songs folder for new players is now the one located next to the SaveData folder. Existing installations will be kept as they are.
+  - ACE: Added "Select All" (Ctrl + A) and "Select None" (Ctrl + Shift + A) keyboard shortcuts.
+
 ## v1.8.2
 - Added two new pages to the game's wiki:
   - One Hand Tapping
   - Creating Custom Songs (Part 1)
 - Numerous updates and improvements to existing wiki pages.
 - Added a new "Open Wiki Documentation" option to the Editor Main Menu, which opens the game's wiki in the default web browser.
-- Added a wallpaper sized background image for the game. It can be found in the BandBoomBox_Data\StreamingAssets\Icons subfolder.
+- Added a wallpaper sized background image for the game. It can be found in the `BandBoomBox_Data\StreamingAssets\Icons` subfolder.
 - ACE: Added more variations for the Paste command (Paste Swapped Hands, Paste Rotated 90 Degrees).
 - ACE: Fixed issue where "Play from Beginning" keyboard / controller shortcut would cause the Shift/RT modifier to get stuck after exiting Playback mode.
 
@@ -16,7 +30,7 @@
 - Multiplier meter now updates faster when above 20x.
 - Fixed Autoplay not working at all for Beginner charts, and causing issues for other Autoplay players when a Beginner player is present.
 - When using Autoplay, individual scores are no longer considered invalid for non-Autoplay players in the same session, provided that they have Ally Boosts turned off.
-- Added documentation for the .sjson file format.
+- Added documentation for the `.sjson` file format.
 - Fixed "ChartGroups" and "IsMultiGroup" properties being incorrectly saved to .sjson files despite being read-only.
 
 ## v1.8.0
@@ -315,3 +329,4 @@ Fixed Max Combo text colour when no Team High Score exists for a song.
 
 ## v1.0.0
 - Initial Release
+
