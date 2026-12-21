@@ -9,8 +9,8 @@
     - Windows: `C:\Users\[Your Username]\Documents\My Games\Band BoomBox`
     - Linux: `~/My Games/Band BoomBox`
   - This change was made to improve compatibility with cloud backup services, such as Quiver Launcher, which would otherwise sync the entire Songs folder to the cloud as well as Save Data.
-  - The primary Songs folder for new players is now the one located next to the SaveData folder. Existing installations will be kept as they are.
-  - ACE: Added "Select All" (Ctrl + A) and "Select None" (Ctrl + Shift + A) keyboard shortcuts.
+- The primary Songs folder for new players is now the one located next to the SaveData folder. Existing installations will be kept as they are.
+- ACE: Added "Select All" (Ctrl + A) and "Select None" (Ctrl + Shift + A) keyboard shortcuts.
 
 ## v1.8.2
 - Added two new pages to the game's wiki:
