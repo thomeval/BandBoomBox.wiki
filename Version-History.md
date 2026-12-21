@@ -1,4 +1,4 @@
-## v1.8.3 (Unreleased)
+## v1.8.3
 - Autoplay players now have adjustable skill levels, which affects how accurately they hit notes. This can be set to any grade from "C" to "Perfect" in the Player Options screen. Note that this setting only affects Autoplay players, and does not affect the skill level of any human players.
 - Added a shortcut to select "Ready" in the Player Join screen. This can now be done by pressing Turbo.
 - Added a shortcut to select "Save" in the Chart Editor menu. This can now be done by pressing Turbo.
